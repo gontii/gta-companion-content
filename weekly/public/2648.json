@@ -5,11 +5,11 @@
   "startsOn": "2026-11-26",
   "endsOn": "2026-12-02",
   "status": "active",
-  "verifiedAt": "2026-11-27T12:05:00.037Z",
-  "confirmedAt": "2026-11-27T12:05:00.037Z",
+  "verifiedAt": "2026-12-02T23:00:00.043Z",
+  "confirmedAt": "2026-12-02T23:00:00.043Z",
   "startsAt": "2026-11-26T10:00:00.000Z",
   "expiresAt": "2026-12-03T10:00:00.000Z",
-  "revision": "f6e7e3eef51bac9b989b538d8e1d4d4e1cca206d39044908b9cccb5971c4e666",
+  "revision": "3c69698457d702f25cba08ac0f86578411d4d15ea3391e7747a0270d7a6ebea5",
   "platforms": [
     "PC Enhanced",
     "PS5",
@@ -19,22 +19,6 @@
     {
       "id": "bonuses",
       "items": [
-        {
-          "id": "auto-04dc820fd80adf0816",
-          "name": "Stunt Race Series",
-          "status": "confirmed",
-          "offer": "Stunt Race Series — 3X GTA$ & RP",
-          "requirements": "3X GTA$ & RP",
-          "startsOn": "2026-11-12",
-          "endsOn": "2026-12-02",
-          "startsAt": "2026-11-12T10:00:00.000Z",
-          "expiresAt": "2026-12-02T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1"
-          ]
-        },
         {
           "id": "auto-1b976e34342af0f6f9",
           "name": "The Project Breakaway File",
@@ -48,73 +32,8 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-2",
-            "ref-3"
-          ]
-        },
-        {
-          "id": "auto-2592275a3e223e7ffd",
-          "name": "Freemode Challenges",
-          "status": "confirmed",
-          "offer": "Freemode Challenges — 4X GTA$ & RP",
-          "requirements": "4X GTA$ & RP",
-          "startsOn": "2026-11-12",
-          "endsOn": "2026-12-02",
-          "startsAt": "2026-11-12T10:00:00.000Z",
-          "expiresAt": "2026-12-02T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1"
-          ]
-        },
-        {
-          "id": "auto-43609dadb3636d4962",
-          "name": "Community Series",
-          "status": "confirmed",
-          "offer": "Community Series — 3X GTA$ & RP",
-          "requirements": "Legion Square → series marker, or phone → Quick Join. Use the Community Series marker or your phone’s Quick Join selection. Select the current Community Race Series when the offer names races; other community-created jobs do not automatically qualify for that bonus.",
-          "startsOn": "2026-11-12",
-          "endsOn": "2026-12-02",
-          "startsAt": "2026-11-12T10:00:00.000Z",
-          "expiresAt": "2026-12-02T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
             "ref-1",
-            "ref-4"
-          ]
-        },
-        {
-          "id": "auto-512afaa2b9b0288cde",
-          "name": "All Contact Missions",
-          "status": "confirmed",
-          "offer": "All Contact Missions — 2X GTA$ & RP",
-          "requirements": "2X GTA$ & RP",
-          "startsOn": "2026-11-12",
-          "endsOn": "2026-12-02",
-          "startsAt": "2026-11-12T10:00:00.000Z",
-          "expiresAt": "2026-12-02T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1"
-          ]
-        },
-        {
-          "id": "auto-ee89b4c3491be55e0a",
-          "name": "Sumo (Remix)",
-          "status": "confirmed",
-          "offer": "Sumo (Remix) — 2X GTA$ & RP",
-          "requirements": "2X GTA$ & RP",
-          "startsOn": "2026-11-12",
-          "endsOn": "2026-12-02",
-          "startsAt": "2026-11-12T10:00:00.000Z",
-          "expiresAt": "2026-12-02T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1"
+            "ref-2"
           ]
         }
       ]
@@ -136,11 +55,11 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
+            "ref-1",
             "ref-2",
             "ref-3",
-            "ref-5",
-            "ref-6",
-            "ref-7"
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -156,9 +75,9 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-5",
-            "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -174,9 +93,9 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-5",
-            "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -192,8 +111,8 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-2",
-            "ref-3"
+            "ref-1",
+            "ref-2"
           ]
         }
       ]
@@ -214,8 +133,8 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-2",
-            "ref-8"
+            "ref-1",
+            "ref-6"
           ]
         },
         {
@@ -231,8 +150,8 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-2",
-            "ref-8"
+            "ref-1",
+            "ref-6"
           ]
         },
         {
@@ -248,8 +167,8 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-2",
-            "ref-8"
+            "ref-1",
+            "ref-6"
           ]
         },
         {
@@ -265,8 +184,8 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-2",
-            "ref-8"
+            "ref-1",
+            "ref-6"
           ]
         },
         {
@@ -282,8 +201,8 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-2",
-            "ref-8"
+            "ref-1",
+            "ref-6"
           ]
         },
         {
@@ -299,8 +218,8 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-2",
-            "ref-8"
+            "ref-1",
+            "ref-6"
           ]
         },
         {
@@ -316,11 +235,11 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-9",
+            "ref-7",
+            "ref-2",
             "ref-3",
-            "ref-5",
-            "ref-6",
-            "ref-7"
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -336,8 +255,8 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-2",
-            "ref-8"
+            "ref-1",
+            "ref-6"
           ]
         },
         {
@@ -353,8 +272,8 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-2",
-            "ref-8"
+            "ref-1",
+            "ref-6"
           ]
         }
       ]
@@ -375,8 +294,8 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-2",
-            "ref-3"
+            "ref-1",
+            "ref-2"
           ]
         },
         {
@@ -392,8 +311,8 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-2",
-            "ref-3"
+            "ref-1",
+            "ref-2"
           ]
         }
       ]
@@ -414,10 +333,10 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-8",
-            "ref-5",
             "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -433,10 +352,10 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-8",
-            "ref-5",
             "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -452,10 +371,10 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-8",
-            "ref-5",
             "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -471,10 +390,10 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-8",
-            "ref-5",
             "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -490,10 +409,10 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-8",
-            "ref-5",
             "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -509,10 +428,10 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-8",
-            "ref-5",
             "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -528,8 +447,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-10",
-            "ref-11"
+            "ref-8",
+            "ref-9"
           ]
         },
         {
@@ -545,8 +464,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-12",
-            "ref-11"
+            "ref-10",
+            "ref-9"
           ]
         },
         {
@@ -562,8 +481,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-13",
-            "ref-11"
+            "ref-11",
+            "ref-9"
           ]
         },
         {
@@ -579,8 +498,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-14",
-            "ref-11"
+            "ref-12",
+            "ref-9"
           ]
         },
         {
@@ -596,8 +515,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-15",
-            "ref-11"
+            "ref-13",
+            "ref-9"
           ]
         },
         {
@@ -613,8 +532,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-16",
-            "ref-11"
+            "ref-14",
+            "ref-9"
           ]
         },
         {
@@ -630,8 +549,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-17",
-            "ref-11"
+            "ref-15",
+            "ref-9"
           ]
         },
         {
@@ -647,8 +566,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-18",
-            "ref-11"
+            "ref-16",
+            "ref-9"
           ]
         },
         {
@@ -664,8 +583,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-19",
-            "ref-11"
+            "ref-17",
+            "ref-9"
           ]
         },
         {
@@ -681,8 +600,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-20",
-            "ref-11"
+            "ref-18",
+            "ref-9"
           ]
         },
         {
@@ -698,8 +617,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-21",
-            "ref-11"
+            "ref-19",
+            "ref-9"
           ]
         },
         {
@@ -715,8 +634,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-22",
-            "ref-11"
+            "ref-20",
+            "ref-9"
           ]
         },
         {
@@ -732,8 +651,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-23",
-            "ref-11"
+            "ref-21",
+            "ref-9"
           ]
         },
         {
@@ -749,8 +668,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-24",
-            "ref-11"
+            "ref-22",
+            "ref-9"
           ]
         },
         {
@@ -766,8 +685,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-25",
-            "ref-11"
+            "ref-23",
+            "ref-9"
           ]
         },
         {
@@ -783,8 +702,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-26",
-            "ref-11"
+            "ref-24",
+            "ref-9"
           ]
         },
         {
@@ -800,25 +719,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-27",
-            "ref-11"
-          ]
-        },
-        {
-          "id": "auto-eda3b9f1820b55e2d6",
-          "name": "Contact Missions",
-          "status": "confirmed",
-          "offer": "Contact Missions — 4X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
-          "requirements": "Active GTA+ membership required. 4X GTA$ & RP",
-          "startsOn": "2026-11-12",
-          "endsOn": "2026-12-02",
-          "startsAt": "2026-11-12T10:00:00.000Z",
-          "expiresAt": "2026-12-02T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": true,
-          "sourceIds": [
-            "ref-28",
-            "ref-11"
+            "ref-25",
+            "ref-9"
           ]
         },
         {
@@ -834,8 +736,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-29",
-            "ref-11"
+            "ref-26",
+            "ref-9"
           ]
         }
       ]
@@ -856,10 +758,10 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-8",
-            "ref-5",
             "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -875,10 +777,10 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-8",
-            "ref-5",
             "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -894,10 +796,10 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-8",
-            "ref-5",
             "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -913,10 +815,10 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-8",
-            "ref-5",
             "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -932,10 +834,10 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-8",
-            "ref-5",
             "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -951,10 +853,10 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-8",
-            "ref-5",
             "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -970,10 +872,10 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-8",
-            "ref-5",
             "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -989,10 +891,10 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-8",
-            "ref-5",
             "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         },
         {
@@ -1008,10 +910,10 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-8",
-            "ref-5",
             "ref-6",
-            "ref-7"
+            "ref-3",
+            "ref-4",
+            "ref-5"
           ]
         }
       ]
@@ -1020,177 +922,159 @@
   "sources": [
     {
       "id": "ref-1",
-      "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "title": "Source",
+      "url": "https://rockstarreport.com/news/gta-online-november-26-weekly-update",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-2",
       "title": "Source",
-      "url": "https://rockstarreport.com/news/gta-online-november-26-weekly-update",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "url": "https://gtaside.com/tips/gta5/weekly-update/",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-3",
-      "title": "Source",
-      "url": "https://gtaside.com/tips/gta5/weekly-update/",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "title": "GTA Online game settings (PS5) via RDO.GG",
+      "url": "https://api.rdo.gg/tunables/gta/ps5/73016D29FA4083C0A846A4DB084C5AF145C1E062.json",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-4",
-      "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/newswire/article/39985174okk573/bag-3x-gta-and-rp-on-drift-and-drag-races-ahead-of-next-week-s-big-gta",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "title": "GTA Online game settings (Xbox Series X|S) via RDO.GG",
+      "url": "https://api.rdo.gg/tunables/gta/xboxsx/4546F7E86A1E6D4BC8E9559E6AF65CF8140D7279.json",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-5",
-      "title": "GTA Online game settings (PS5) via RDO.GG",
-      "url": "https://api.rdo.gg/tunables/gta/ps5/73016D29FA4083C0A846A4DB084C5AF145C1E062.json",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "title": "GTA Online game settings (PC Enhanced) via RDO.GG",
+      "url": "https://api.rdo.gg/tunables/gta/pcrosalt/2629685E617D438DD9E2F521E961D9F5D4780BB8.json",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-6",
-      "title": "GTA Online game settings (Xbox Series X|S) via RDO.GG",
-      "url": "https://api.rdo.gg/tunables/gta/xboxsx/4546F7E86A1E6D4BC8E9559E6AF65CF8140D7279.json",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "title": "r/gtaonline",
+      "url": "https://www.reddit.com/r/gtaonline/comments/1y66ftm/weekly_bonuses_and_discounts_november_26th_to/",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-7",
-      "title": "GTA Online game settings (PC Enhanced) via RDO.GG",
-      "url": "https://api.rdo.gg/tunables/gta/pcrosalt/2629685E617D438DD9E2F521E961D9F5D4780BB8.json",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "title": "GTABase",
+      "url": "https://www.gtabase.com/vehicles/grand-theft-auto-v/chavos-v6",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-8",
-      "title": "r/gtaonline",
-      "url": "https://www.reddit.com/r/gtaonline/comments/1y66ftm/weekly_bonuses_and_discounts_november_26th_to/",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=9k447",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-9",
-      "title": "GTABase",
-      "url": "https://www.gtabase.com/vehicles/grand-theft-auto-v/chavos-v6",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "title": "Source",
+      "url": "https://gta.wiki/w/GTA%2B_November_2026",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-10",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=9k447",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=o3kk8",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-11",
-      "title": "Source",
-      "url": "https://gta.wiki/w/GTA%2B_November_2026",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=3944a",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-12",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=o3kk8",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=9k497",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-13",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=3944a",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=k4598",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-14",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=9k497",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=89ao7",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-15",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=k4598",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=17k2k",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-16",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=89ao7",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=5144k",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-17",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=17k2k",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=akoo3",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-18",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=5144k",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=7547o",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-19",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=akoo3",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=25445",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-20",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=7547o",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=o3k48",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-21",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=25445",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=89aa7",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-22",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=o3k48",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=254a5",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-23",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=89aa7",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=k4558",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-24",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=254a5",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=4k249",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-25",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=k4558",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=514kk",
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     },
     {
       "id": "ref-26",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=4k249",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
-    },
-    {
-      "id": "ref-27",
-      "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=514kk",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
-    },
-    {
-      "id": "ref-28",
-      "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=4k229",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
-    },
-    {
-      "id": "ref-29",
-      "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/gta-plus/benefits?info=7544o",
-      "verifiedAt": "2026-11-27T12:05:00.037Z"
+      "verifiedAt": "2026-12-02T23:00:00.043Z"
     }
   ]
 }

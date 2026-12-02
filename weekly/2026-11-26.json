@@ -9,10 +9,7 @@
   "precision": "date",
   "timingConfidence": "estimated",
   "quickTake": [
-    "Stunt Race Series — 3X GTA$ & RP",
-    "The Project Breakaway File — Earn 2X GTA$ on this week’s FIB Priority File.",
-    "Freemode Challenges — 4X GTA$ & RP",
-    "Community Series — 3X GTA$ & RP"
+    "The Project Breakaway File — Earn 2X GTA$ on this week’s FIB Priority File."
   ],
   "quickTakeEntries": [
     {
@@ -38,6 +35,7 @@
       "eligibility": "all",
       "platform": "all",
       "sourceUrl": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
+      "progressGroup": "none",
       "itemIds": [
         "auto-04dc820fd80adf0816"
       ]
@@ -85,6 +83,7 @@
       "eligibility": "all",
       "platform": "all",
       "sourceUrl": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
+      "progressGroup": "none",
       "itemIds": [
         "auto-2592275a3e223e7ffd"
       ]
@@ -112,40 +111,13 @@
       "eligibility": "all",
       "platform": "all",
       "sourceUrl": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
+      "progressGroup": "none",
       "itemIds": [
         "auto-43609dadb3636d4962"
       ]
     }
   ],
   "beginnerPath": [
-    {
-      "id": "bp-auto-04dc820fd80adf0816",
-      "label": "Stunt Race Series — 3X GTA$ & RP",
-      "factKey": "bonuses:stunt race series:all:all",
-      "startsAt": "2026-11-12T10:00:00.000Z",
-      "expiresAt": "2026-12-02T23:00:00.000Z",
-      "originalZone": "Europe/Warsaw",
-      "precision": "date",
-      "timingConfidence": "estimated",
-      "confidence": "official",
-      "sources": [
-        {
-          "url": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-          "kind": "rockstar",
-          "scope": "weekly",
-          "publishedOn": "2026-11-05"
-        }
-      ],
-      "entity": "Stunt Race Series",
-      "offer": "3X GTA$ & RP",
-      "eligibility": "all",
-      "platform": "all",
-      "sourceUrl": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-      "itemIds": [
-        "auto-04dc820fd80adf0816"
-      ],
-      "progressGroup": "none"
-    },
     {
       "id": "bp-auto-1b976e34342af0f6f9",
       "label": "The Project Breakaway File — Earn 2X GTA$ on this week’s FIB Priority File.",
@@ -166,86 +138,9 @@
         "auto-1b976e34342af0f6f9"
       ],
       "progressGroup": "none"
-    },
-    {
-      "id": "bp-auto-2592275a3e223e7ffd",
-      "label": "Freemode Challenges — 4X GTA$ & RP",
-      "factKey": "bonuses:freemode challenges:all:all",
-      "startsAt": "2026-11-12T10:00:00.000Z",
-      "expiresAt": "2026-12-02T23:00:00.000Z",
-      "originalZone": "Europe/Warsaw",
-      "precision": "date",
-      "timingConfidence": "estimated",
-      "confidence": "official",
-      "sources": [
-        {
-          "url": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-          "kind": "rockstar",
-          "scope": "weekly",
-          "publishedOn": "2026-11-05"
-        }
-      ],
-      "entity": "Freemode Challenges",
-      "offer": "4X GTA$ & RP",
-      "eligibility": "all",
-      "platform": "all",
-      "sourceUrl": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-      "itemIds": [
-        "auto-2592275a3e223e7ffd"
-      ],
-      "progressGroup": "none"
-    },
-    {
-      "id": "bp-auto-43609dadb3636d4962",
-      "label": "Community Series — 3X GTA$ & RP",
-      "factKey": "bonuses:community series:all:all",
-      "startsAt": "2026-11-12T10:00:00.000Z",
-      "expiresAt": "2026-12-02T23:00:00.000Z",
-      "originalZone": "Europe/Warsaw",
-      "precision": "date",
-      "timingConfidence": "estimated",
-      "confidence": "official",
-      "sources": [
-        {
-          "url": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-          "kind": "rockstar",
-          "scope": "weekly",
-          "publishedOn": "2026-11-05"
-        }
-      ],
-      "entity": "Community Series",
-      "offer": "3X GTA$ & RP",
-      "eligibility": "all",
-      "platform": "all",
-      "sourceUrl": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-      "itemIds": [
-        "auto-43609dadb3636d4962"
-      ],
-      "progressGroup": "none"
     }
   ],
   "locations": [
-    {
-      "id": "auto-location-community-series",
-      "activity": "Community Series",
-      "name": "Community Series matchmaking",
-      "area": "Legion Square → series marker, or phone → Quick Join",
-      "note": "Use the Community Series marker or your phone’s Quick Join selection. Select the current Community Race Series when the offer names races; other community-created jobs do not automatically qualify for that bonus.\n\nThis week: Community Series — 3X GTA$ & RP",
-      "itemIds": [
-        "auto-43609dadb3636d4962"
-      ],
-      "sources": [
-        {
-          "kind": "rockstar",
-          "url": "https://www.rockstargames.com/newswire/article/39985174okk573/bag-3x-gta-and-rp-on-drift-and-drag-races-ahead-of-next-week-s-big-gta"
-        }
-      ],
-      "startsAt": "2026-11-12T10:00:00.000Z",
-      "expiresAt": "2026-12-02T23:00:00.000Z",
-      "originalZone": "Europe/Warsaw",
-      "precision": "date",
-      "timingConfidence": "estimated"
-    },
     {
       "id": "auto-location-prize-ride",
       "activity": "Prize Ride",
@@ -299,31 +194,6 @@
       "completeness": "complete",
       "items": [
         {
-          "id": "auto-04dc820fd80adf0816",
-          "label": "Stunt Race Series — 3X GTA$ & RP",
-          "factKey": "bonuses:stunt race series:all:all",
-          "startsAt": "2026-11-12T10:00:00.000Z",
-          "expiresAt": "2026-12-02T23:00:00.000Z",
-          "originalZone": "Europe/Warsaw",
-          "precision": "date",
-          "timingConfidence": "estimated",
-          "confidence": "official",
-          "sources": [
-            {
-              "url": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-              "kind": "rockstar",
-              "scope": "weekly",
-              "publishedOn": "2026-11-05"
-            }
-          ],
-          "entity": "Stunt Race Series",
-          "offer": "3X GTA$ & RP",
-          "eligibility": "all",
-          "platform": "all",
-          "sourceUrl": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-          "progressGroup": "none"
-        },
-        {
           "id": "auto-1b976e34342af0f6f9",
           "label": "The Project Breakaway File — Earn 2X GTA$ on this week’s FIB Priority File.",
           "factKey": "bonuses:the project breakaway file:all:all",
@@ -339,106 +209,6 @@
           "eligibility": "all",
           "platform": "all",
           "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2648#sources",
-          "progressGroup": "none"
-        },
-        {
-          "id": "auto-2592275a3e223e7ffd",
-          "label": "Freemode Challenges — 4X GTA$ & RP",
-          "factKey": "bonuses:freemode challenges:all:all",
-          "startsAt": "2026-11-12T10:00:00.000Z",
-          "expiresAt": "2026-12-02T23:00:00.000Z",
-          "originalZone": "Europe/Warsaw",
-          "precision": "date",
-          "timingConfidence": "estimated",
-          "confidence": "official",
-          "sources": [
-            {
-              "url": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-              "kind": "rockstar",
-              "scope": "weekly",
-              "publishedOn": "2026-11-05"
-            }
-          ],
-          "entity": "Freemode Challenges",
-          "offer": "4X GTA$ & RP",
-          "eligibility": "all",
-          "platform": "all",
-          "sourceUrl": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-          "progressGroup": "none"
-        },
-        {
-          "id": "auto-43609dadb3636d4962",
-          "label": "Community Series — 3X GTA$ & RP",
-          "factKey": "bonuses:community series:all:all",
-          "startsAt": "2026-11-12T10:00:00.000Z",
-          "expiresAt": "2026-12-02T23:00:00.000Z",
-          "originalZone": "Europe/Warsaw",
-          "precision": "date",
-          "timingConfidence": "estimated",
-          "confidence": "official",
-          "sources": [
-            {
-              "url": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-              "kind": "rockstar",
-              "scope": "weekly",
-              "publishedOn": "2026-11-05"
-            }
-          ],
-          "entity": "Community Series",
-          "offer": "3X GTA$ & RP",
-          "eligibility": "all",
-          "platform": "all",
-          "sourceUrl": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-          "progressGroup": "none"
-        },
-        {
-          "id": "auto-512afaa2b9b0288cde",
-          "label": "All Contact Missions — 2X GTA$ & RP",
-          "factKey": "bonuses:all contact missions:all:all",
-          "startsAt": "2026-11-12T10:00:00.000Z",
-          "expiresAt": "2026-12-02T23:00:00.000Z",
-          "originalZone": "Europe/Warsaw",
-          "precision": "date",
-          "timingConfidence": "estimated",
-          "confidence": "official",
-          "sources": [
-            {
-              "url": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-              "kind": "rockstar",
-              "scope": "weekly",
-              "publishedOn": "2026-11-05"
-            }
-          ],
-          "entity": "All Contact Missions",
-          "offer": "2X GTA$ & RP",
-          "eligibility": "all",
-          "platform": "all",
-          "sourceUrl": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-          "progressGroup": "none"
-        },
-        {
-          "id": "auto-ee89b4c3491be55e0a",
-          "label": "Sumo (Remix) — 2X GTA$ & RP",
-          "factKey": "bonuses:sumo remix:all:all",
-          "startsAt": "2026-11-12T10:00:00.000Z",
-          "expiresAt": "2026-12-02T23:00:00.000Z",
-          "originalZone": "Europe/Warsaw",
-          "precision": "date",
-          "timingConfidence": "estimated",
-          "confidence": "official",
-          "sources": [
-            {
-              "url": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-              "kind": "rockstar",
-              "scope": "weekly",
-              "publishedOn": "2026-11-05"
-            }
-          ],
-          "entity": "Sumo (Remix)",
-          "offer": "2X GTA$ & RP",
-          "eligibility": "all",
-          "platform": "all",
-          "sourceUrl": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
           "progressGroup": "none"
         }
       ]
@@ -1440,30 +1210,6 @@
           "progressGroup": "none"
         },
         {
-          "id": "auto-eda3b9f1820b55e2d6",
-          "label": "Contact Missions — 4X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
-          "factKey": "gta-plus:contact missions:gta-plus:enhanced",
-          "startsAt": "2026-11-12T10:00:00.000Z",
-          "expiresAt": "2026-12-02T23:00:00.000Z",
-          "originalZone": "Europe/Warsaw",
-          "precision": "date",
-          "timingConfidence": "estimated",
-          "confidence": "official",
-          "sources": [
-            {
-              "kind": "rockstar",
-              "scope": "membership",
-              "url": "https://www.rockstargames.com/gta-plus/benefits?info=4k229"
-            }
-          ],
-          "entity": "Contact Missions",
-          "offer": "4X GTA$ & RP",
-          "eligibility": "gta-plus",
-          "platform": "enhanced",
-          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=4k229",
-          "progressGroup": "none"
-        },
-        {
           "id": "auto-fc448f134f410290a2",
           "label": "Grotti Itali RSX — FREE; claim at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
           "factKey": "gta-plus:grotti itali rsx:gta-plus:enhanced",
@@ -1600,12 +1346,12 @@
     }
   ],
   "sourceUrl": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
-  "nextBoundaryAt": "2026-12-02T23:00:00.000Z",
+  "nextBoundaryAt": "2026-12-03T10:00:00.000Z",
   "completeness": "complete",
   "missingAreas": [],
   "resolvedAreas": 11,
   "requiredAreas": 11,
   "completenessNote": "Weekly update 2026-11-26: 11/11 required areas confirmed or explicitly absent.",
-  "revision": "f6e7e3eef51bac9b989b538d8e1d4d4e1cca206d39044908b9cccb5971c4e666",
-  "generatedAt": "2026-11-27T12:05:00.037Z"
+  "revision": "3c69698457d702f25cba08ac0f86578411d4d15ea3391e7747a0270d7a6ebea5",
+  "generatedAt": "2026-12-02T23:00:00.043Z"
 }
