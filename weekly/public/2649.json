@@ -1,0 +1,912 @@
+{
+  "schemaVersion": 1,
+  "issue": "2649",
+  "weekId": "2026-12-03",
+  "startsOn": "2026-12-03",
+  "endsOn": "2026-12-09",
+  "status": "active",
+  "verifiedAt": "2026-12-03T10:00:00.036Z",
+  "confirmedAt": "2026-12-03T10:00:00.036Z",
+  "startsAt": "2026-12-03T10:00:00.000Z",
+  "expiresAt": "2026-12-10T10:00:00.000Z",
+  "revision": "9ff81aa119c72fdd92242eedf2a58efd7aa8f091f2dbc1fd017e54e397fe7aeb",
+  "platforms": [
+    "PC Enhanced",
+    "PS5",
+    "Xbox Series X|S"
+  ],
+  "sections": [
+    {
+      "id": "bonuses",
+      "items": [
+        {
+          "id": "auto-0a3e8e0d4e50743c92",
+          "name": "Money Laundering Missions",
+          "status": "confirmed",
+          "offer": "Money Laundering Missions — 3X GTA$ & RP",
+          "requirements": "3X GTA$ & RP",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-22ee02c96bea162092",
+          "name": "All FIB Files",
+          "status": "confirmed",
+          "offer": "All FIB Files — 2X GTA$ & RP",
+          "requirements": "2X GTA$ & RP",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-6c5d8ad51b1be13a99",
+          "name": "Operation Paper Trail",
+          "status": "confirmed",
+          "offer": "Operation Paper Trail — 3X GTA$ & RP",
+          "requirements": "3X GTA$ & RP",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-c04f29f677b8a78337",
+          "name": "Community Combat Series",
+          "status": "confirmed",
+          "offer": "Community Combat Series — 2X GTA$ & RP",
+          "requirements": "2X GTA$ & RP",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rewards",
+      "items": [
+        {
+          "id": "pending-rewards",
+          "name": "Rewards and requirements details",
+          "status": "pending",
+          "offer": null,
+          "requirements": null,
+          "startsOn": null,
+          "endsOn": null,
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "discounts",
+      "items": [
+        {
+          "id": "auto-1ad8f6cf0ecd591e85",
+          "name": "Vulcar Warrener HKR",
+          "status": "confirmed",
+          "offer": "Vulcar Warrener HKR — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-232874358ef6a01a93",
+          "name": "Ocelot Penetrator",
+          "status": "confirmed",
+          "offer": "Ocelot Penetrator — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-33dc3625ada4ec0b67",
+          "name": "Progen Itali GTB",
+          "status": "confirmed",
+          "offer": "Progen Itali GTB — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-4202069c3dd1651d60",
+          "name": "BF Surfer Custom",
+          "status": "confirmed",
+          "offer": "BF Surfer Custom — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-5d9d941a4431724ca6",
+          "name": "Übermacht Cypher",
+          "status": "confirmed",
+          "offer": "Übermacht Cypher — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-73e7248a2842ce3d95",
+          "name": "Coil Raiden",
+          "status": "confirmed",
+          "offer": "Coil Raiden — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-816d830bf1787515ee",
+          "name": "Albany V-STR",
+          "status": "confirmed",
+          "offer": "Albany V-STR — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-8c4deb14ede0fef98a",
+          "name": "Garment Factory",
+          "status": "confirmed",
+          "offer": "Garment Factory — 40% off",
+          "requirements": "40% off",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-a51e5fdb822d5ef69f",
+          "name": "Benefactor Turreted Limo",
+          "status": "confirmed",
+          "offer": "Benefactor Turreted Limo — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-d8dad63a5365493943",
+          "name": "Grotti Stinger GT",
+          "status": "confirmed",
+          "offer": "Grotti Stinger GT — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-fe180234d9364d32f2",
+          "name": "Declasse Yosemite 1500",
+          "status": "confirmed",
+          "offer": "Declasse Yosemite 1500 — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "items": [
+        {
+          "id": "pending-events",
+          "name": "Ongoing events details",
+          "status": "pending",
+          "offer": null,
+          "requirements": null,
+          "startsOn": null,
+          "endsOn": null,
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "gta-plus",
+      "items": [
+        {
+          "id": "auto-0356322179b0ef1744",
+          "name": "Pop Art Revere Collar",
+          "status": "confirmed",
+          "offer": "Pop Art Revere Collar — FREE; automatically added to your wardrobe. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. FREE; automatically added to your wardrobe.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-3",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-053a452d1209ae0fb6",
+          "name": "Staff Sourced Special Cargo",
+          "status": "confirmed",
+          "offer": "Staff Sourced Special Cargo — 2X sourcing speed for Warehouse staff. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 2X sourcing speed for Warehouse staff.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-5",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-35f3a1d7ced9023c5f",
+          "name": "Warehouses and Vehicle Warehouses",
+          "status": "confirmed",
+          "offer": "Warehouses and Vehicle Warehouses — 60% off; purchase via the SecuroServ computer in your Executive Office. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 60% off; purchase via the SecuroServ computer in your Executive Office.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-6",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-3e3b3c329c2b301719",
+          "name": "Obey 10F",
+          "status": "confirmed",
+          "offer": "Obey 10F — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 20% off at The Vinewood Car Club.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-7",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-3edb208f57110fbe62",
+          "name": "Pegassi Ignus Pursuit",
+          "status": "confirmed",
+          "offer": "Pegassi Ignus Pursuit — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 20% off at The Vinewood Car Club.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-8",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-508933ead5d2573fc8",
+          "name": "Pegassi Zentorno",
+          "status": "confirmed",
+          "offer": "Pegassi Zentorno — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 20% off at The Vinewood Car Club.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-9",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-52db019793fb85a418",
+          "name": "Declasse Vigero ZX",
+          "status": "confirmed",
+          "offer": "Declasse Vigero ZX — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 20% off at The Vinewood Car Club.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-10",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-660eba02f7638f61cf",
+          "name": "White Prismatic Pearl Chameleon Paint and Wheel Paint",
+          "status": "confirmed",
+          "offer": "White Prismatic Pearl Chameleon Paint and Wheel Paint — FREE; select the Chameleon paints at an Auto Shop or Vehicle Workshop with an eligible vehicle. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. FREE; select the Chameleon paints at an Auto Shop or Vehicle Workshop with an eligible vehicle.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-11",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-67497a7fae31e9891e",
+          "name": "Import/Export Sell Missions",
+          "status": "confirmed",
+          "offer": "Import/Export Sell Missions — 2X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 2X GTA$ & RP",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-12",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-73bf7033d17f3d039f",
+          "name": "Pegassi Tezeract",
+          "status": "confirmed",
+          "offer": "Pegassi Tezeract — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 20% off at The Vinewood Car Club.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-13",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-75edb967e96a9c4f61",
+          "name": "Blagueurs Baseball Bat and Snakeskin Knife Weapon Finishes",
+          "status": "confirmed",
+          "offer": "Blagueurs Baseball Bat and Snakeskin Knife Weapon Finishes — FREE weapon finishes; claim at the Gun Van. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. FREE weapon finishes; claim at the Gun Van.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-14",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-89922f720d40b3a0cc",
+          "name": "Declasse Scramjet",
+          "status": "confirmed",
+          "offer": "Declasse Scramjet — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 20% off at The Vinewood Car Club.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-15",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-958290d8458b8da532",
+          "name": "Sod Off Painting",
+          "status": "confirmed",
+          "offer": "Sod Off Painting — FREE; automatically added to Mansion Decorations. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. FREE; automatically added to Mansion Decorations.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-16",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-98448add22b9c2395f",
+          "name": "Grotti Stinger TT",
+          "status": "confirmed",
+          "offer": "Grotti Stinger TT — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 20% off at The Vinewood Car Club.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-17",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-a0abd41614989d44f0",
+          "name": "Body Armor and Ammo",
+          "status": "confirmed",
+          "offer": "Body Armor and Ammo — 75% off, including Mk II Ammo; Ammu-Nation and Gun Van. Stacks with existing Gun Van markdowns. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 75% off, including Mk II Ammo; Ammu-Nation and Gun Van. Stacks with existing Gun Van markdowns.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-18",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-bd8ae065c217a92981",
+          "name": "Pegassi Weaponized Ignus",
+          "status": "confirmed",
+          "offer": "Pegassi Weaponized Ignus — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 20% off at The Vinewood Car Club.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-19",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-e88883eefd453563b4",
+          "name": "Bravado Banshee GTS",
+          "status": "confirmed",
+          "offer": "Bravado Banshee GTS — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 20% off at The Vinewood Car Club.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-20",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-eda3b9f1820b55e2d6",
+          "name": "Contact Missions",
+          "status": "confirmed",
+          "offer": "Contact Missions — 2X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 2X GTA$ & RP",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-21",
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-fc448f134f410290a2",
+          "name": "Grotti Itali RSX",
+          "status": "confirmed",
+          "offer": "Grotti Itali RSX — FREE; claim at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. FREE; claim at The Vinewood Car Club.",
+          "startsOn": "2026-11-05",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-22",
+            "ref-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rotations",
+      "items": [
+        {
+          "id": "auto-2b1711070e480ff2a4",
+          "name": "Proximity Mines",
+          "status": "confirmed",
+          "offer": "Proximity Mines — In stock",
+          "requirements": "Daily rotating stop in Southern San Andreas. The stock below belongs to this week; the parking spot changes daily. Today’s exact stop is not verified in this guide. Without GTA+, the van icon appears when you are nearby; GTA+ members can locate it on the map. Approach the open rear doors to browse weapons and compare the price shown for your membership. See This Week → Gun Van for the current stock and discounts.",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-4f21e1197e5805f694",
+          "name": "Tactical SMG",
+          "status": "confirmed",
+          "offer": "Tactical SMG — 30% off at the Gun Van",
+          "requirements": "30% off at the Gun Van",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-8b7a42c6fb65b1af8d",
+          "name": "Compact EMP Launcher",
+          "status": "confirmed",
+          "offer": "Compact EMP Launcher — In stock",
+          "requirements": "In stock",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-9b1d541f06294fccd7",
+          "name": "Knife",
+          "status": "confirmed",
+          "offer": "Knife — FREE",
+          "requirements": "FREE",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-cae4fa84f2ab2246b6",
+          "name": "Baseball Bat",
+          "status": "confirmed",
+          "offer": "Baseball Bat — FREE",
+          "requirements": "FREE",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-e3f5f6fd44a4f09615",
+          "name": "Sticky Bombs",
+          "status": "confirmed",
+          "offer": "Sticky Bombs — In stock",
+          "requirements": "In stock",
+          "startsOn": "2026-12-03",
+          "endsOn": "2026-12-09",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "pending-gun-van-stock",
+          "name": "Missing: gun-van-gta-plus",
+          "status": "pending",
+          "offer": null,
+          "requirements": null,
+          "startsOn": null,
+          "endsOn": null,
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": []
+        },
+        {
+          "id": "pending-prize-vehicles",
+          "name": "Missing: podium, prize-ride",
+          "status": "pending",
+          "offer": null,
+          "requirements": null,
+          "startsOn": null,
+          "endsOn": null,
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "title": "RockstarINTEL",
+      "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-2",
+      "title": "IGrandTheftAuto",
+      "url": "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-3-2026",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-3",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=9k447",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-4",
+      "title": "Source",
+      "url": "https://gta.wiki/w/GTA%2B_November_2026",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-5",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=o3kk8",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-6",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=3944a",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-7",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=9k497",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-8",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=k4598",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-9",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=89ao7",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-10",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=17k2k",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-11",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=5144k",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-12",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=akoo3",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-13",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=7547o",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-14",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=25445",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-15",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=o3k48",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-16",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=89aa7",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-17",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=254a5",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-18",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=k4558",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-19",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=4k249",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-20",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=514kk",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-21",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=4k229",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    },
+    {
+      "id": "ref-22",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=7544o",
+      "verifiedAt": "2026-12-03T10:00:00.036Z"
+    }
+  ]
+}
