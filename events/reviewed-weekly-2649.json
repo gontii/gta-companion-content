@@ -1,0 +1,394 @@
+[
+  {
+    "section": "challenge",
+    "entity": "FIB Files",
+    "offer": "Complete 5 FIB Files to earn GTA$100,000.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "kind": "gtaboss",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://rockstarreport.com/news/gta-online-december-3-paper-trail-fib-files-bonuses",
+        "kind": "rockstarreport",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://www.reddit.com/r/gtaonline/comments/1yb9icn/weekly_bonuses_and_discounts_december_3rd_to/",
+        "kind": "reddit",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://api.rdo.gg/tunables/gta/ps5/163966FBABF9A6AE14DA219E9144C5D73C94D98E.json",
+        "kind": "game-settings",
+        "scope": "weekly",
+        "publishedOn": "2026-12-03"
+      }
+    ],
+    "confidence": "corroborated",
+    "targetCount": 5,
+    "itemId": "weekly-objective-99"
+  },
+  {
+    "section": "free-vehicles",
+    "entity": "Kortz Center Heist no-death reward",
+    "offer": "Earn an extra GTA$400,000 for completing the heist without dying.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+        "kind": "intel",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://rockstarreport.com/news/gta-online-december-3-paper-trail-fib-files-bonuses",
+        "kind": "rockstarreport",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Compact EMP Launcher",
+    "offer": "20% off at the Gun Van.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+        "kind": "intel",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "kind": "gtaboss",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Compact Rifle",
+    "offer": "20% off at the Gun Van.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+        "kind": "intel",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "kind": "gtaboss",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "MG",
+    "offer": "20% off at the Gun Van.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+        "kind": "intel",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "kind": "gtaboss",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Machete",
+    "offer": "20% off at the Gun Van.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+        "kind": "intel",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "kind": "gtaboss",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Proximity Mines",
+    "offer": "20% off at the Gun Van.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+        "kind": "intel",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "kind": "gtaboss",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Sticky Bombs",
+    "offer": "20% off at the Gun Van.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+        "kind": "intel",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "kind": "gtaboss",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Molotovs",
+    "offer": "20% off at the Gun Van.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+        "kind": "intel",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "kind": "gtaboss",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "El Strickler",
+    "offer": "30% off at the Gun Van.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+        "kind": "intel",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://www.reddit.com/r/gtaonline/comments/1yb9icn/weekly_bonuses_and_discounts_december_3rd_to/",
+        "kind": "reddit",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://gtadb.net/gta-online/weapons/el-strickler-gta-online/",
+        "kind": "gtadb",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Body Armor",
+    "offer": "80% off at the Gun Van with the monthly GTA+ armor discount applied.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+        "kind": "intel",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://www.reddit.com/r/gtaonline/comments/1yb9icn/weekly_bonuses_and_discounts_december_3rd_to/",
+        "kind": "reddit",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "The Black Box File",
+    "offer": "This week's FIB Priority File.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+        "kind": "intel",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "kind": "gtaboss",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "The Kortz Center Heist",
+    "offer": "Primary targets: Teckels, A Cast of Characters, and Mi O Melee. The first-completion bonus has reset.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+        "kind": "intel",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://rockstarreport.com/news/gta-online-december-3-paper-trail-fib-files-bonuses",
+        "kind": "rockstarreport",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "Salvage Yard Robberies",
+    "offer": "The McTony Robbery: Albany Hermes. The Podium Robbery: Benefactor Stirling GT. The Gangbanger Robbery: Lampadati Corsita.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+        "kind": "intel",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "kind": "gtaboss",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "Time Trial",
+    "offer": "This week's course is Raton Canyon.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+        "kind": "intel",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://www.reddit.com/r/gtaonline/comments/1yb9icn/weekly_bonuses_and_discounts_december_3rd_to/",
+        "kind": "reddit",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "HSW Time Trial",
+    "offer": "This week's route runs from Terminal to Chiliad Mountain State Wilderness.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "all",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+        "kind": "intel",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://www.reddit.com/r/gtaonline/comments/1yb9icn/weekly_bonuses_and_discounts_december_3rd_to/",
+        "kind": "reddit",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "Premium Race",
+    "offer": "Art to Art is this week's Premium Race. Motorcycles only.",
+    "startsOn": "2026-12-03",
+    "endsOn": "2026-12-09",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+        "kind": "intel",
+        "scope": "weekly"
+      },
+      {
+        "url": "https://www.reddit.com/r/gtaonline/comments/1yb9icn/weekly_bonuses_and_discounts_december_3rd_to/",
+        "kind": "reddit",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  }
+]
