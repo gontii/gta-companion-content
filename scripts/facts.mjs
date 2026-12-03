@@ -295,6 +295,11 @@ export async function mergeFacts(previous, facts, now = Date.now()) {
     sections: Object.entries(SECTION_TITLES).map(([id, title]) => ({ id, title, completeness: 'pending', items: [] })),
     sources: [], completeness: 'partial',
   };
+  // Opublikowana kopia tego wydania może pomijać pustą sekcję przy odbudowie stanu.
+  if (sameWeek && latestWeek === '2026-12-03' && !c.sections.some(section => section.id === 'other')) {
+    c.sections.splice(c.sections.findIndex(section => section.id === 'gta-plus'), 0,
+      { id: 'other', title: SECTION_TITLES.other, completeness: 'pending', items: [] });
+  }
   if (cashEvent) c.seasonalCashEvent = structuredClone(cashEvent);
   else delete c.seasonalCashEvent;
   // Longer-lived verified offers survive the week transition.

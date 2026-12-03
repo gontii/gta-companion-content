@@ -254,6 +254,10 @@ export class PublicationEngine {
             if (target) target.completeness = section.completeness;
           }
         }
+        // Jednorazowy wyjątek redakcyjny. Stan pokrycia nadal uwzględnia pustą sekcję.
+        if (projected.weekId === '2026-12-03') {
+          projected.sections = projected.sections.filter(section => section.id !== 'other' || section.items.length > 0);
+        }
         delete projected.generatedAt; delete projected.revision;
         const revision = await hash([projected, { publicProjection: 2 }]);
         const publication = await this.store.get('publication');
