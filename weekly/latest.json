@@ -240,6 +240,36 @@
   ],
   "locations": [
     {
+      "id": "auto-location-prize-ride",
+      "activity": "Prize Ride",
+      "name": "Los Santos Car Meet",
+      "area": "Cypress Flats → LS Car Meet map icon",
+      "note": "Enter the Car Meet and check Prize Ride Challenge in the Interaction Menu. Join the required LS Car Meet race series and check your progress after each result. Consecutive-day requirements need separate qualifying days; collect the reward from the Prize Ride menu after completion.\n\nThis week: Vapid Clique Wagon — Prize Ride: Place in the top 3 in a race in the LS Car Meet Series on 4 consecutive days to claim the Vapid Clique Wagon.",
+      "itemIds": [
+        "auto-55e978eacba549f07a"
+      ],
+      "startsAt": "2026-12-03T10:00:00.000Z",
+      "expiresAt": "2026-12-10T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated"
+    },
+    {
+      "id": "auto-location-podium",
+      "activity": "Casino Podium",
+      "name": "The Diamond Casino & Resort",
+      "area": "East Vinewood → Casino map icon",
+      "note": "Enter the casino and use the Lucky Wheel in the main lobby. The podium car is a chance reward, not a guaranteed free claim. Check the wheel for your next available spin; availability can depend on your region.\n\nThis week: Grotti Itali GTO — Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+      "itemIds": [
+        "auto-87829fc99bd5f7efae"
+      ],
+      "startsAt": "2026-12-03T10:00:00.000Z",
+      "expiresAt": "2026-12-10T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated"
+    },
+    {
       "id": "auto-location-gun-van",
       "activity": "Gun Van",
       "name": "Mobile weapons dealer",
@@ -366,14 +396,71 @@
     {
       "id": "challenge",
       "title": "Weekly challenge",
-      "completeness": "pending",
-      "items": []
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "weekly-objective-99",
+          "label": "FIB Files — Complete 5 FIB Files.",
+          "factKey": "challenge:fib files:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "FIB Files",
+          "offer": "Complete 5 FIB Files.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2649#sources",
+          "targetCount": 5,
+          "progressGroup": "extra"
+        }
+      ]
     },
     {
       "id": "free-vehicles",
       "title": "Free rewards & prize vehicles",
-      "completeness": "pending",
-      "items": []
+      "completeness": "partial",
+      "items": [
+        {
+          "id": "auto-55e978eacba549f07a",
+          "label": "Vapid Clique Wagon — Prize Ride: Place in the top 3 in a race in the LS Car Meet Series on 4 consecutive days to claim the Vapid Clique Wagon.",
+          "factKey": "free-vehicles:vapid clique wagon:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "Vapid Clique Wagon",
+          "offer": "Prize Ride: Place in the top 3 in a race in the LS Car Meet Series on 4 consecutive days to claim the Vapid Clique Wagon.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2649#sources",
+          "progressGroup": "extra"
+        },
+        {
+          "id": "auto-87829fc99bd5f7efae",
+          "label": "Grotti Itali GTO — Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+          "factKey": "free-vehicles:grotti itali gto:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "Grotti Itali GTO",
+          "offer": "Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2649#sources",
+          "progressGroup": "none"
+        }
+      ]
     },
     {
       "id": "discounts",
@@ -1393,16 +1480,13 @@
   "nextBoundaryAt": "2026-12-09T23:00:00.000Z",
   "completeness": "partial",
   "missingAreas": [
-    "challenge",
     "rewards",
-    "podium",
-    "prize-ride",
     "gun-van-gta-plus",
     "other"
   ],
-  "resolvedAreas": 5,
+  "resolvedAreas": 8,
   "requiredAreas": 11,
-  "completenessNote": "Partial weekly update 2026-12-03: 5/11 areas. Missing: challenge, rewards, podium, prize-ride, gun-van-gta-plus, other.",
-  "revision": "9ff81aa119c72fdd92242eedf2a58efd7aa8f091f2dbc1fd017e54e397fe7aeb",
-  "generatedAt": "2026-12-03T10:00:00.036Z"
+  "completenessNote": "Partial weekly update 2026-12-03: 8/11 areas. Missing: rewards, gun-van-gta-plus, other.",
+  "revision": "7cb1a1ead85f33a18145df7db5afe311db3de38984f5984ea6418cc978eeda6b",
+  "generatedAt": "2026-12-03T10:16:15.038Z"
 }
