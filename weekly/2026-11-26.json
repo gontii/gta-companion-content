@@ -191,7 +191,7 @@
     {
       "id": "bonuses",
       "title": "Best bonuses",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-1b976e34342af0f6f9",
@@ -216,7 +216,7 @@
     {
       "id": "challenge",
       "title": "Weekly challenge",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "weekly-objective-65",
@@ -242,7 +242,7 @@
     {
       "id": "free-vehicles",
       "title": "Free rewards & prize vehicles",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-0c6415a11601bad700",
@@ -303,7 +303,7 @@
     {
       "id": "discounts",
       "title": "Discounts & Offers",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-2d632cd942f180a3a2",
@@ -478,7 +478,7 @@
     {
       "id": "gun-van",
       "title": "Gun Van",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-03bd3c46116069c214",
@@ -755,7 +755,7 @@
     {
       "id": "other",
       "title": "Other weekly items",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-0806f1d0dea30af444",
@@ -798,7 +798,7 @@
     {
       "id": "gta-plus",
       "title": "GTA+ benefits",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-0356322179b0ef1744",
@@ -1346,12 +1346,8 @@
     }
   ],
   "sourceUrl": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
+  "completeness": "partial",
   "nextBoundaryAt": "2026-12-03T10:00:00.000Z",
-  "completeness": "complete",
-  "missingAreas": [],
-  "resolvedAreas": 11,
-  "requiredAreas": 11,
-  "completenessNote": "Weekly update 2026-11-26: 11/11 required areas confirmed or explicitly absent.",
-  "revision": "3c69698457d702f25cba08ac0f86578411d4d15ea3391e7747a0270d7a6ebea5",
-  "generatedAt": "2026-12-02T23:00:00.043Z"
+  "revision": "193d97e9342be7e3148cc5db032f5c48b300869e950e9917d4324abf3cfcc767",
+  "generatedAt": "2026-12-03T00:01:15.046Z"
 }
