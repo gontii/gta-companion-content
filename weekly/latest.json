@@ -1346,8 +1346,38 @@
     }
   ],
   "sourceUrl": "https://www.rockstargames.com/newswire/article/4k17a844oakk5o/take-down-the-kortz-center-and-more-high-value-targets-in-this-week-s",
+  "withheldBonuses": [
+    {
+      "entity": "Operation Paper Trail",
+      "offer": "3X GTA$ & RP",
+      "startsOn": "2026-12-03",
+      "endsOn": "2026-12-09",
+      "reason": "future"
+    },
+    {
+      "entity": "All FIB Files",
+      "offer": "2X GTA$ & RP",
+      "startsOn": "2026-12-03",
+      "endsOn": "2026-12-09",
+      "reason": "future"
+    },
+    {
+      "entity": "Community Combat Series",
+      "offer": "2X GTA$ & RP",
+      "startsOn": "2026-12-03",
+      "endsOn": "2026-12-09",
+      "reason": "future"
+    },
+    {
+      "entity": "Money Laundering Missions",
+      "offer": "3X GTA$ & RP",
+      "startsOn": "2026-12-03",
+      "endsOn": "2026-12-09",
+      "reason": "future"
+    }
+  ],
   "completeness": "partial",
   "nextBoundaryAt": "2026-12-03T10:00:00.000Z",
-  "revision": "193d97e9342be7e3148cc5db032f5c48b300869e950e9917d4324abf3cfcc767",
-  "generatedAt": "2026-12-03T00:01:15.046Z"
+  "revision": "6f4329bd1676f02ffe1fd70ba3bb87c0e4a69801974ce4d24eebd5343a981b9a",
+  "generatedAt": "2026-12-03T08:46:15.074Z"
 }
