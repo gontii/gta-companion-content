@@ -886,6 +886,12 @@
               "kind": "intel",
               "scope": "weekly",
               "publishedOn": "2026-12-02"
+            },
+            {
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
+              "kind": "gtabase",
+              "scope": "weekly",
+              "publishedOn": "2026-12-03"
             }
           ],
           "entity": "Tactical SMG",
@@ -984,6 +990,12 @@
               "kind": "intel",
               "scope": "weekly",
               "publishedOn": "2026-12-02"
+            },
+            {
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
+              "kind": "gtabase",
+              "scope": "weekly",
+              "publishedOn": "2026-12-03"
             }
           ],
           "entity": "Knife",
@@ -1057,6 +1069,12 @@
               "kind": "intel",
               "scope": "weekly",
               "publishedOn": "2026-12-02"
+            },
+            {
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
+              "kind": "gtabase",
+              "scope": "weekly",
+              "publishedOn": "2026-12-03"
             }
           ],
           "entity": "Baseball Bat",
@@ -1765,6 +1783,12 @@
       "scope": "weekly"
     },
     {
+      "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
+      "kind": "gtabase",
+      "scope": "weekly",
+      "publishedOn": "2026-12-03"
+    },
+    {
       "kind": "rockstar",
       "scope": "membership",
       "url": "https://www.rockstargames.com/gta-plus/benefits?info=9k447"
@@ -1867,6 +1891,6 @@
   "resolvedAreas": 11,
   "requiredAreas": 11,
   "completenessNote": "Weekly update 2026-12-03: 11/11 required areas confirmed or explicitly absent.",
-  "revision": "33c4dec22438630fd2988d958c38957a776b457b2d2f0573c111a20323937b8a",
-  "generatedAt": "2026-12-03T13:36:15.112Z"
+  "revision": "d611feb65855d134016d93d78d7b6cba5d99b3b61dfc3c61339be50e2c2f8973",
+  "generatedAt": "2026-12-04T04:50:01.162Z"
 }
