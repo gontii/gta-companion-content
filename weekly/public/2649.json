@@ -5,11 +5,11 @@
   "startsOn": "2026-12-03",
   "endsOn": "2026-12-09",
   "status": "active",
-  "verifiedAt": "2026-12-04T23:05:00.422Z",
-  "confirmedAt": "2026-12-04T23:05:00.422Z",
+  "verifiedAt": "2026-12-04T23:21:15.462Z",
+  "confirmedAt": "2026-12-04T23:21:15.462Z",
   "startsAt": "2026-12-03T10:00:00.000Z",
   "expiresAt": "2026-12-10T10:00:00.000Z",
-  "revision": "33c4dec22438630fd2988d958c38957a776b457b2d2f0573c111a20323937b8a",
+  "revision": "d611feb65855d134016d93d78d7b6cba5d99b3b61dfc3c61339be50e2c2f8973",
   "platforms": [
     "PC Enhanced",
     "PS5",
@@ -636,8 +636,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-10",
-            "ref-11"
+            "ref-11",
+            "ref-12"
           ]
         },
         {
@@ -653,8 +653,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-12",
-            "ref-11"
+            "ref-13",
+            "ref-12"
           ]
         },
         {
@@ -670,8 +670,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-13",
-            "ref-11"
+            "ref-14",
+            "ref-12"
           ]
         },
         {
@@ -687,8 +687,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-14",
-            "ref-11"
+            "ref-15",
+            "ref-12"
           ]
         },
         {
@@ -704,8 +704,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-15",
-            "ref-11"
+            "ref-16",
+            "ref-12"
           ]
         },
         {
@@ -721,8 +721,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-16",
-            "ref-11"
+            "ref-17",
+            "ref-12"
           ]
         },
         {
@@ -738,8 +738,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-17",
-            "ref-11"
+            "ref-18",
+            "ref-12"
           ]
         },
         {
@@ -755,8 +755,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-18",
-            "ref-11"
+            "ref-19",
+            "ref-12"
           ]
         },
         {
@@ -772,8 +772,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-19",
-            "ref-11"
+            "ref-20",
+            "ref-12"
           ]
         },
         {
@@ -789,8 +789,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-20",
-            "ref-11"
+            "ref-21",
+            "ref-12"
           ]
         },
         {
@@ -806,8 +806,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-21",
-            "ref-11"
+            "ref-22",
+            "ref-12"
           ]
         },
         {
@@ -823,8 +823,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-22",
-            "ref-11"
+            "ref-23",
+            "ref-12"
           ]
         },
         {
@@ -840,8 +840,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-23",
-            "ref-11"
+            "ref-24",
+            "ref-12"
           ]
         },
         {
@@ -857,8 +857,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-24",
-            "ref-11"
+            "ref-25",
+            "ref-12"
           ]
         },
         {
@@ -874,8 +874,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-25",
-            "ref-11"
+            "ref-26",
+            "ref-12"
           ]
         },
         {
@@ -891,8 +891,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-26",
-            "ref-11"
+            "ref-27",
+            "ref-12"
           ]
         },
         {
@@ -908,8 +908,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-27",
-            "ref-11"
+            "ref-28",
+            "ref-12"
           ]
         },
         {
@@ -925,8 +925,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-28",
-            "ref-11"
+            "ref-29",
+            "ref-12"
           ]
         },
         {
@@ -942,8 +942,8 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-29",
-            "ref-11"
+            "ref-30",
+            "ref-12"
           ]
         }
       ]
@@ -982,7 +982,7 @@
           "gtaPlus": false,
           "sourceIds": [
             "ref-1",
-            "ref-2"
+            "ref-10"
           ]
         },
         {
@@ -1016,7 +1016,7 @@
           "gtaPlus": false,
           "sourceIds": [
             "ref-1",
-            "ref-2"
+            "ref-10"
           ]
         },
         {
@@ -1033,7 +1033,7 @@
           "gtaPlus": false,
           "sourceIds": [
             "ref-1",
-            "ref-2"
+            "ref-10"
           ]
         },
         {
@@ -1061,175 +1061,181 @@
       "id": "ref-1",
       "title": "RockstarINTEL",
       "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-2",
       "title": "IGrandTheftAuto",
       "url": "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-3-2026",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-3",
       "title": "GTA Boss",
       "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-4",
       "title": "Source",
       "url": "https://rockstarreport.com/news/gta-online-december-3-paper-trail-fib-files-bonuses",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-5",
       "title": "r/gtaonline",
       "url": "https://www.reddit.com/r/gtaonline/comments/1yb9icn/weekly_bonuses_and_discounts_december_3rd_to/",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-6",
       "title": "GTA Online game settings (PS5) via RDO.GG",
       "url": "https://api.rdo.gg/tunables/gta/ps5/163966FBABF9A6AE14DA219E9144C5D73C94D98E.json",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-7",
       "title": "GTA Online game settings (Xbox Series X|S) via RDO.GG",
       "url": "https://api.rdo.gg/tunables/gta/xboxsx/B884188F70B317A26FFE09ED00488C92F5E2CA6D.json",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-8",
       "title": "GTA Online game settings (PC Enhanced) via RDO.GG",
       "url": "https://api.rdo.gg/tunables/gta/pcrosalt/B40D1634BE270BEEA174BA4D5ACA0D79FD5AB31B.json",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-9",
       "title": "Source",
       "url": "https://gtadb.net/gta-online/weapons/el-strickler-gta-online/",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-10",
-      "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=9k447",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "title": "GTABase",
+      "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-11",
-      "title": "Source",
-      "url": "https://gta.wiki/w/GTA%2B_November_2026",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=9k447",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-12",
-      "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=o3kk8",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "title": "Source",
+      "url": "https://gta.wiki/w/GTA%2B_November_2026",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-13",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=3944a",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=o3kk8",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-14",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=9k497",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=3944a",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-15",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=k4598",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=9k497",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-16",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=89ao7",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=k4598",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-17",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=17k2k",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=89ao7",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-18",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=5144k",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=17k2k",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-19",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=akoo3",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=5144k",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-20",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=7547o",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=akoo3",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-21",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=25445",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=7547o",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-22",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=o3k48",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=25445",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-23",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=89aa7",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=o3k48",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-24",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=254a5",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=89aa7",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-25",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=k4558",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=254a5",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-26",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=4k249",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=k4558",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-27",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=514kk",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=4k249",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-28",
       "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/gta-plus/benefits?info=4k229",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=514kk",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     },
     {
       "id": "ref-29",
       "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=4k229",
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
+    },
+    {
+      "id": "ref-30",
+      "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/gta-plus/benefits?info=7544o",
-      "verifiedAt": "2026-12-04T23:05:00.422Z"
+      "verifiedAt": "2026-12-04T23:21:15.462Z"
     }
   ]
 }
