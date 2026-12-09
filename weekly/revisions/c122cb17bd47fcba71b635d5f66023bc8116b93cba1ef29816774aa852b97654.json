@@ -1,0 +1,1878 @@
+{
+  "schemaVersion": 2,
+  "weekId": "2026-12-03",
+  "range": "2026-12-03 – 2026-12-09",
+  "headline": "This week in GTA Online",
+  "startsAt": "2026-12-03T10:00:00.000Z",
+  "expiresAt": "2026-12-10T10:00:00.000Z",
+  "originalZone": "Europe/Warsaw",
+  "precision": "date",
+  "timingConfidence": "estimated",
+  "quickTake": [
+    "Money Laundering Missions — 3X GTA$ & RP",
+    "All FIB Files — 2X GTA$ & RP",
+    "Operation Paper Trail — 3X GTA$ & RP",
+    "Community Combat Series — 2X GTA$ & RP"
+  ],
+  "quickTakeEntries": [
+    {
+      "id": "auto-0a3e8e0d4e50743c92",
+      "label": "Money Laundering Missions — 3X GTA$ & RP",
+      "factKey": "bonuses:money laundering missions:all:all",
+      "startsAt": "2026-12-03T10:00:00.000Z",
+      "expiresAt": "2026-12-10T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [
+        {
+          "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "kind": "intel",
+          "scope": "weekly",
+          "publishedOn": "2026-12-02"
+        }
+      ],
+      "entity": "Money Laundering Missions",
+      "offer": "3X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+      "itemIds": [
+        "auto-0a3e8e0d4e50743c92"
+      ]
+    },
+    {
+      "id": "auto-22ee02c96bea162092",
+      "label": "All FIB Files — 2X GTA$ & RP",
+      "factKey": "bonuses:all fib files:all:all",
+      "startsAt": "2026-12-03T10:00:00.000Z",
+      "expiresAt": "2026-12-10T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [
+        {
+          "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "kind": "intel",
+          "scope": "weekly",
+          "publishedOn": "2026-12-02"
+        }
+      ],
+      "entity": "All FIB Files",
+      "offer": "2X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+      "itemIds": [
+        "auto-22ee02c96bea162092"
+      ]
+    },
+    {
+      "id": "auto-6c5d8ad51b1be13a99",
+      "label": "Operation Paper Trail — 3X GTA$ & RP",
+      "factKey": "bonuses:operation paper trail:all:all",
+      "startsAt": "2026-12-03T10:00:00.000Z",
+      "expiresAt": "2026-12-10T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [
+        {
+          "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "kind": "intel",
+          "scope": "weekly",
+          "publishedOn": "2026-12-02"
+        }
+      ],
+      "entity": "Operation Paper Trail",
+      "offer": "3X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+      "itemIds": [
+        "auto-6c5d8ad51b1be13a99"
+      ]
+    },
+    {
+      "id": "auto-c04f29f677b8a78337",
+      "label": "Community Combat Series — 2X GTA$ & RP",
+      "factKey": "bonuses:community combat series:all:all",
+      "startsAt": "2026-12-03T10:00:00.000Z",
+      "expiresAt": "2026-12-10T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [
+        {
+          "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "kind": "intel",
+          "scope": "weekly",
+          "publishedOn": "2026-12-02"
+        }
+      ],
+      "entity": "Community Combat Series",
+      "offer": "2X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+      "itemIds": [
+        "auto-c04f29f677b8a78337"
+      ]
+    }
+  ],
+  "beginnerPath": [
+    {
+      "id": "bp-auto-0a3e8e0d4e50743c92",
+      "label": "Money Laundering Missions — 3X GTA$ & RP",
+      "factKey": "bonuses:money laundering missions:all:all",
+      "startsAt": "2026-12-03T10:00:00.000Z",
+      "expiresAt": "2026-12-10T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [
+        {
+          "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "kind": "intel",
+          "scope": "weekly",
+          "publishedOn": "2026-12-02"
+        }
+      ],
+      "entity": "Money Laundering Missions",
+      "offer": "3X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+      "itemIds": [
+        "auto-0a3e8e0d4e50743c92"
+      ],
+      "progressGroup": "none"
+    },
+    {
+      "id": "bp-auto-22ee02c96bea162092",
+      "label": "All FIB Files — 2X GTA$ & RP",
+      "factKey": "bonuses:all fib files:all:all",
+      "startsAt": "2026-12-03T10:00:00.000Z",
+      "expiresAt": "2026-12-10T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [
+        {
+          "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "kind": "intel",
+          "scope": "weekly",
+          "publishedOn": "2026-12-02"
+        }
+      ],
+      "entity": "All FIB Files",
+      "offer": "2X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+      "itemIds": [
+        "auto-22ee02c96bea162092"
+      ],
+      "progressGroup": "none"
+    },
+    {
+      "id": "bp-auto-6c5d8ad51b1be13a99",
+      "label": "Operation Paper Trail — 3X GTA$ & RP",
+      "factKey": "bonuses:operation paper trail:all:all",
+      "startsAt": "2026-12-03T10:00:00.000Z",
+      "expiresAt": "2026-12-10T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [
+        {
+          "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "kind": "intel",
+          "scope": "weekly",
+          "publishedOn": "2026-12-02"
+        }
+      ],
+      "entity": "Operation Paper Trail",
+      "offer": "3X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+      "itemIds": [
+        "auto-6c5d8ad51b1be13a99"
+      ],
+      "progressGroup": "none"
+    },
+    {
+      "id": "bp-auto-c04f29f677b8a78337",
+      "label": "Community Combat Series — 2X GTA$ & RP",
+      "factKey": "bonuses:community combat series:all:all",
+      "startsAt": "2026-12-03T10:00:00.000Z",
+      "expiresAt": "2026-12-10T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [
+        {
+          "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "kind": "intel",
+          "scope": "weekly",
+          "publishedOn": "2026-12-02"
+        }
+      ],
+      "entity": "Community Combat Series",
+      "offer": "2X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+      "itemIds": [
+        "auto-c04f29f677b8a78337"
+      ],
+      "progressGroup": "none"
+    }
+  ],
+  "locations": [
+    {
+      "id": "auto-location-prize-ride",
+      "activity": "Prize Ride",
+      "name": "Los Santos Car Meet",
+      "area": "Cypress Flats → LS Car Meet map icon",
+      "note": "Enter the Car Meet and check Prize Ride Challenge in the Interaction Menu. Join the required LS Car Meet race series and check your progress after each result. Consecutive-day requirements need separate qualifying days; collect the reward from the Prize Ride menu after completion.\n\nThis week: Vapid Clique Wagon — Prize Ride: Place in the top 3 in a race in the LS Car Meet Series on 4 consecutive days to claim the Vapid Clique Wagon.",
+      "itemIds": [
+        "auto-55e978eacba549f07a"
+      ],
+      "startsAt": "2026-12-03T10:00:00.000Z",
+      "expiresAt": "2026-12-10T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated"
+    },
+    {
+      "id": "auto-location-podium",
+      "activity": "Casino Podium",
+      "name": "The Diamond Casino & Resort",
+      "area": "East Vinewood → Casino map icon",
+      "note": "Enter the casino and use the Lucky Wheel in the main lobby. The podium car is a chance reward, not a guaranteed free claim. Check the wheel for your next available spin; availability can depend on your region.\n\nThis week: Grotti Itali GTO — Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+      "itemIds": [
+        "auto-87829fc99bd5f7efae"
+      ],
+      "startsAt": "2026-12-03T10:00:00.000Z",
+      "expiresAt": "2026-12-10T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated"
+    },
+    {
+      "id": "auto-location-gun-van",
+      "activity": "Gun Van",
+      "name": "Mobile weapons dealer",
+      "area": "Daily rotating stop in Southern San Andreas",
+      "note": "The stock below belongs to this week; the parking spot changes daily. Today’s exact stop is not verified in this guide. Without GTA+, the van icon appears when you are nearby; GTA+ members can locate it on the map. Approach the open rear doors to browse weapons and compare the price shown for your membership.\n\nSee This Week → Gun Van for the current stock and discounts.",
+      "itemIds": [
+        "auto-01be00a864bb5c1989"
+      ],
+      "startsAt": "2026-12-03T10:00:00.000Z",
+      "expiresAt": "2026-12-10T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bonuses",
+      "title": "Best bonuses",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-0a3e8e0d4e50743c92",
+          "label": "Money Laundering Missions — 3X GTA$ & RP",
+          "factKey": "bonuses:money laundering missions:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "Money Laundering Missions",
+          "offer": "3X GTA$ & RP",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-22ee02c96bea162092",
+          "label": "All FIB Files — 2X GTA$ & RP",
+          "factKey": "bonuses:all fib files:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "All FIB Files",
+          "offer": "2X GTA$ & RP",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-6c5d8ad51b1be13a99",
+          "label": "Operation Paper Trail — 3X GTA$ & RP",
+          "factKey": "bonuses:operation paper trail:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "Operation Paper Trail",
+          "offer": "3X GTA$ & RP",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-c04f29f677b8a78337",
+          "label": "Community Combat Series — 2X GTA$ & RP",
+          "factKey": "bonuses:community combat series:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "Community Combat Series",
+          "offer": "2X GTA$ & RP",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Weekly challenge",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "weekly-objective-99",
+          "label": "FIB Files — Complete 5 FIB Files to earn GTA$100,000.",
+          "factKey": "challenge:fib files:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "FIB Files",
+          "offer": "Complete 5 FIB Files to earn GTA$100,000.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2649#sources",
+          "targetCount": 5,
+          "progressGroup": "extra"
+        }
+      ]
+    },
+    {
+      "id": "free-vehicles",
+      "title": "Free rewards & prize vehicles",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-55e978eacba549f07a",
+          "label": "Vapid Clique Wagon — Prize Ride: Place in the top 3 in a race in the LS Car Meet Series on 4 consecutive days to claim the Vapid Clique Wagon.",
+          "factKey": "free-vehicles:vapid clique wagon:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "Vapid Clique Wagon",
+          "offer": "Prize Ride: Place in the top 3 in a race in the LS Car Meet Series on 4 consecutive days to claim the Vapid Clique Wagon.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2649#sources",
+          "progressGroup": "extra"
+        },
+        {
+          "id": "auto-7d0a314514c8f92188",
+          "label": "Kortz Center Heist no-death reward — Earn an extra GTA$400,000 for completing the heist without dying.",
+          "factKey": "free-vehicles:kortz center heist no death reward:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Kortz Center Heist no-death reward",
+          "offer": "Earn an extra GTA$400,000 for completing the heist without dying.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-87829fc99bd5f7efae",
+          "label": "Grotti Itali GTO — Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+          "factKey": "free-vehicles:grotti itali gto:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "Grotti Itali GTO",
+          "offer": "Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2649#sources",
+          "progressGroup": "none"
+        }
+      ]
+    },
+    {
+      "id": "discounts",
+      "title": "Discounts & Offers",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-1ad8f6cf0ecd591e85",
+          "label": "Vulcar Warrener HKR — 30% off",
+          "factKey": "discounts:vulcar warrener hkr:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "Vulcar Warrener HKR",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-232874358ef6a01a93",
+          "label": "Ocelot Penetrator — 30% off",
+          "factKey": "discounts:ocelot penetrator:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "Ocelot Penetrator",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-33dc3625ada4ec0b67",
+          "label": "Progen Itali GTB — 30% off",
+          "factKey": "discounts:progen itali gtb:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "Progen Itali GTB",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-4202069c3dd1651d60",
+          "label": "BF Surfer Custom — 30% off",
+          "factKey": "discounts:bf surfer custom:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "BF Surfer Custom",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-5d9d941a4431724ca6",
+          "label": "Übermacht Cypher — 30% off",
+          "factKey": "discounts:bermacht cypher:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "Übermacht Cypher",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-73e7248a2842ce3d95",
+          "label": "Coil Raiden — 30% off",
+          "factKey": "discounts:coil raiden:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "Coil Raiden",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-816d830bf1787515ee",
+          "label": "Albany V-STR — 30% off",
+          "factKey": "discounts:albany v str:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "Albany V-STR",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-8c4deb14ede0fef98a",
+          "label": "Garment Factory — 40% off",
+          "factKey": "discounts:garment factory:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "Garment Factory",
+          "offer": "40% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-a51e5fdb822d5ef69f",
+          "label": "Benefactor Turreted Limo — 30% off",
+          "factKey": "discounts:benefactor turreted limo:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "Benefactor Turreted Limo",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-d8dad63a5365493943",
+          "label": "Grotti Stinger GT — 30% off",
+          "factKey": "discounts:grotti stinger gt:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "Grotti Stinger GT",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-fe180234d9364d32f2",
+          "label": "Declasse Yosemite 1500 — 30% off",
+          "factKey": "discounts:declasse yosemite 1500:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "Declasse Yosemite 1500",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        }
+      ]
+    },
+    {
+      "id": "gun-van",
+      "title": "Gun Van",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-01be00a864bb5c1989",
+          "label": "MG — 20% off at the Gun Van. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:mg:gta-plus:enhanced",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "MG",
+          "offer": "20% off at the Gun Van.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-020f300973803ef18a",
+          "label": "El Strickler — 30% off at the Gun Van. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:el strickler:gta-plus:enhanced",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "El Strickler",
+          "offer": "30% off at the Gun Van.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-16566ad93e3297d7d4",
+          "label": "Molotovs — 20% off at the Gun Van. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:molotovs:gta-plus:enhanced",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Molotovs",
+          "offer": "20% off at the Gun Van.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-2b1711070e480ff2a4",
+          "label": "Proximity Mines — In stock",
+          "factKey": "gun-van:proximity mines:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "Proximity Mines",
+          "offer": "In stock",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-4f21e1197e5805f694",
+          "label": "Tactical SMG — 30% off at the Gun Van",
+          "factKey": "gun-van:tactical smg:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
+              "kind": "gtabase",
+              "scope": "weekly",
+              "publishedOn": "2026-12-03"
+            }
+          ],
+          "entity": "Tactical SMG",
+          "offer": "30% off at the Gun Van",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-838e63a0ad409f9c0a",
+          "label": "Machete — 20% off at the Gun Van. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:machete:gta-plus:enhanced",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Machete",
+          "offer": "20% off at the Gun Van.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-8b7a42c6fb65b1af8d",
+          "label": "Compact EMP Launcher — In stock",
+          "factKey": "gun-van:compact emp launcher:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "Compact EMP Launcher",
+          "offer": "In stock",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-9424b3b046a6ba8f63",
+          "label": "Proximity Mines — 20% off at the Gun Van. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:proximity mines:gta-plus:enhanced",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Proximity Mines",
+          "offer": "20% off at the Gun Van.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-9b1d541f06294fccd7",
+          "label": "Knife — FREE",
+          "factKey": "gun-van:knife:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
+              "kind": "gtabase",
+              "scope": "weekly",
+              "publishedOn": "2026-12-03"
+            }
+          ],
+          "entity": "Knife",
+          "offer": "FREE",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
+          "progressGroup": "primary"
+        },
+        {
+          "id": "auto-b0deea33fb9299d3e6",
+          "label": "Compact EMP Launcher — 20% off at the Gun Van. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:compact emp launcher:gta-plus:enhanced",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Compact EMP Launcher",
+          "offer": "20% off at the Gun Van.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-b773f6ba9d3b0d25ce",
+          "label": "Body Armor — 80% off at the Gun Van with the monthly GTA+ armor discount applied. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:body armor:gta-plus:enhanced",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Body Armor",
+          "offer": "80% off at the Gun Van with the monthly GTA+ armor discount applied.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-cae4fa84f2ab2246b6",
+          "label": "Baseball Bat — FREE",
+          "factKey": "gun-van:baseball bat:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
+              "kind": "gtabase",
+              "scope": "weekly",
+              "publishedOn": "2026-12-03"
+            }
+          ],
+          "entity": "Baseball Bat",
+          "offer": "FREE",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
+          "progressGroup": "primary"
+        },
+        {
+          "id": "auto-d1fd1aca578cb0a7d4",
+          "label": "Sticky Bombs — 20% off at the Gun Van. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:sticky bombs:gta-plus:enhanced",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Sticky Bombs",
+          "offer": "20% off at the Gun Van.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-e3f5f6fd44a4f09615",
+          "label": "Sticky Bombs — In stock",
+          "factKey": "gun-van:sticky bombs:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-02"
+            }
+          ],
+          "entity": "Sticky Bombs",
+          "offer": "In stock",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-fea1dfbc7694949d80",
+          "label": "Compact Rifle — 20% off at the Gun Van. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:compact rifle:gta-plus:enhanced",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Compact Rifle",
+          "offer": "20% off at the Gun Van.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other weekly items",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-0806f1d0dea30af444",
+          "label": "Salvage Yard Robberies — The McTony Robbery: Albany Hermes. The Podium Robbery: Benefactor Stirling GT. The Gangbanger Robbery: Lampadati Corsita.",
+          "factKey": "other:salvage yard robberies:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Salvage Yard Robberies",
+          "offer": "The McTony Robbery: Albany Hermes. The Podium Robbery: Benefactor Stirling GT. The Gangbanger Robbery: Lampadati Corsita.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-91a29621d957156f53",
+          "label": "HSW Time Trial — This week's route runs from Terminal to Chiliad Mountain State Wilderness. (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "other:hsw time trial:all:enhanced",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "HSW Time Trial",
+          "offer": "This week's route runs from Terminal to Chiliad Mountain State Wilderness.",
+          "eligibility": "all",
+          "platform": "enhanced",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-95df89508ed8acb4ed",
+          "label": "The Black Box File — This week's FIB Priority File.",
+          "factKey": "other:the black box file:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "The Black Box File",
+          "offer": "This week's FIB Priority File.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-c6afb210df51601e81",
+          "label": "Time Trial — This week's course is Raton Canyon.",
+          "factKey": "other:time trial:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Time Trial",
+          "offer": "This week's course is Raton Canyon.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-e288fd93d5ca6f5ad9",
+          "label": "The Kortz Center Heist — Primary targets: Teckels, A Cast of Characters, and Mi O Melee. The first-completion bonus has reset.",
+          "factKey": "other:the kortz center heist:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "The Kortz Center Heist",
+          "offer": "Primary targets: Teckels, A Cast of Characters, and Mi O Melee. The first-completion bonus has reset.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-ec8054ade3d8f76d4c",
+          "label": "Premium Race — Art to Art is this week's Premium Race. Motorcycles only.",
+          "factKey": "other:premium race:all:all",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-10T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+              "kind": "intel",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Premium Race",
+          "offer": "Art to Art is this week's Premium Race. Motorcycles only.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "progressGroup": "none"
+        }
+      ]
+    },
+    {
+      "id": "gta-plus",
+      "title": "GTA+ benefits",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-0356322179b0ef1744",
+          "label": "Pop Art Revere Collar — FREE; automatically added to your wardrobe. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:pop art revere collar:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=9k447"
+            }
+          ],
+          "entity": "Pop Art Revere Collar",
+          "offer": "FREE; automatically added to your wardrobe.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=9k447",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-053a452d1209ae0fb6",
+          "label": "Staff Sourced Special Cargo — 2X sourcing speed for Warehouse staff. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:staff sourced special cargo:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=o3kk8"
+            }
+          ],
+          "entity": "Staff Sourced Special Cargo",
+          "offer": "2X sourcing speed for Warehouse staff.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=o3kk8",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-35f3a1d7ced9023c5f",
+          "label": "Warehouses and Vehicle Warehouses — 60% off; purchase via the SecuroServ computer in your Executive Office. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:warehouses and vehicle warehouses:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=3944a"
+            }
+          ],
+          "entity": "Warehouses and Vehicle Warehouses",
+          "offer": "60% off; purchase via the SecuroServ computer in your Executive Office.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=3944a",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-3e3b3c329c2b301719",
+          "label": "Obey 10F — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:obey 10f:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=9k497"
+            }
+          ],
+          "entity": "Obey 10F",
+          "offer": "20% off at The Vinewood Car Club.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=9k497",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-3edb208f57110fbe62",
+          "label": "Pegassi Ignus Pursuit — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:pegassi ignus pursuit:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=k4598"
+            }
+          ],
+          "entity": "Pegassi Ignus Pursuit",
+          "offer": "20% off at The Vinewood Car Club.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=k4598",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-508933ead5d2573fc8",
+          "label": "Pegassi Zentorno — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:pegassi zentorno:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=89ao7"
+            }
+          ],
+          "entity": "Pegassi Zentorno",
+          "offer": "20% off at The Vinewood Car Club.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=89ao7",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-52db019793fb85a418",
+          "label": "Declasse Vigero ZX — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:declasse vigero zx:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=17k2k"
+            }
+          ],
+          "entity": "Declasse Vigero ZX",
+          "offer": "20% off at The Vinewood Car Club.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=17k2k",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-660eba02f7638f61cf",
+          "label": "White Prismatic Pearl Chameleon Paint and Wheel Paint — FREE; select the Chameleon paints at an Auto Shop or Vehicle Workshop with an eligible vehicle. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:white prismatic pearl chameleon paint and wheel paint:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=5144k"
+            }
+          ],
+          "entity": "White Prismatic Pearl Chameleon Paint and Wheel Paint",
+          "offer": "FREE; select the Chameleon paints at an Auto Shop or Vehicle Workshop with an eligible vehicle.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=5144k",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-67497a7fae31e9891e",
+          "label": "Import/Export Sell Missions — 2X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:import export sell missions:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=akoo3"
+            }
+          ],
+          "entity": "Import/Export Sell Missions",
+          "offer": "2X GTA$ & RP",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=akoo3",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-73bf7033d17f3d039f",
+          "label": "Pegassi Tezeract — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:pegassi tezeract:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=7547o"
+            }
+          ],
+          "entity": "Pegassi Tezeract",
+          "offer": "20% off at The Vinewood Car Club.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=7547o",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-75edb967e96a9c4f61",
+          "label": "Blagueurs Baseball Bat and Snakeskin Knife Weapon Finishes — FREE weapon finishes; claim at the Gun Van. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:blagueurs baseball bat and snakeskin knife weapon finishes:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=25445"
+            }
+          ],
+          "entity": "Blagueurs Baseball Bat and Snakeskin Knife Weapon Finishes",
+          "offer": "FREE weapon finishes; claim at the Gun Van.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=25445",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-11-05"
+        },
+        {
+          "id": "auto-89922f720d40b3a0cc",
+          "label": "Declasse Scramjet — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:declasse scramjet:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=o3k48"
+            }
+          ],
+          "entity": "Declasse Scramjet",
+          "offer": "20% off at The Vinewood Car Club.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=o3k48",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-958290d8458b8da532",
+          "label": "Sod Off Painting — FREE; automatically added to Mansion Decorations. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:sod off painting:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=89aa7"
+            }
+          ],
+          "entity": "Sod Off Painting",
+          "offer": "FREE; automatically added to Mansion Decorations.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=89aa7",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-98448add22b9c2395f",
+          "label": "Grotti Stinger TT — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:grotti stinger tt:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=254a5"
+            }
+          ],
+          "entity": "Grotti Stinger TT",
+          "offer": "20% off at The Vinewood Car Club.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=254a5",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-a0abd41614989d44f0",
+          "label": "Body Armor and Ammo — 75% off, including Mk II Ammo; Ammu-Nation and Gun Van. Stacks with existing Gun Van markdowns. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:body armor and ammo:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=k4558"
+            }
+          ],
+          "entity": "Body Armor and Ammo",
+          "offer": "75% off, including Mk II Ammo; Ammu-Nation and Gun Van. Stacks with existing Gun Van markdowns.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=k4558",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-bd8ae065c217a92981",
+          "label": "Pegassi Weaponized Ignus — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:pegassi weaponized ignus:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=4k249"
+            }
+          ],
+          "entity": "Pegassi Weaponized Ignus",
+          "offer": "20% off at The Vinewood Car Club.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=4k249",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-e88883eefd453563b4",
+          "label": "Bravado Banshee GTS — 20% off at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:bravado banshee gts:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=514kk"
+            }
+          ],
+          "entity": "Bravado Banshee GTS",
+          "offer": "20% off at The Vinewood Car Club.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=514kk",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-eda3b9f1820b55e2d6",
+          "label": "Contact Missions — 2X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:contact missions:gta-plus:enhanced",
+          "startsAt": "2026-12-03T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=4k229"
+            }
+          ],
+          "entity": "Contact Missions",
+          "offer": "2X GTA$ & RP",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=4k229",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-fc448f134f410290a2",
+          "label": "Grotti Itali RSX — FREE; claim at The Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:grotti itali rsx:gta-plus:enhanced",
+          "startsAt": "2026-11-05T10:00:00.000Z",
+          "expiresAt": "2026-12-09T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "membership",
+              "url": "https://www.rockstargames.com/gta-plus/benefits?info=7544o"
+            }
+          ],
+          "entity": "Grotti Itali RSX",
+          "offer": "FREE; claim at The Vinewood Car Club.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/gta-plus/benefits?info=7544o",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-11-05"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+      "kind": "intel",
+      "scope": "weekly"
+    },
+    {
+      "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
+      "kind": "gtabase",
+      "scope": "weekly",
+      "publishedOn": "2026-12-03"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=9k447"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=o3kk8"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=3944a"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=9k497"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=k4598"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=89ao7"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=17k2k"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=5144k"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=akoo3"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=7547o"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=25445"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=o3k48"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=89aa7"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=254a5"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=k4558"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=4k249"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=514kk"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=4k229"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "membership",
+      "url": "https://www.rockstargames.com/gta-plus/benefits?info=7544o"
+    }
+  ],
+  "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+  "nextBoundaryAt": "2026-12-09T23:00:00.000Z",
+  "completeness": "complete",
+  "missingAreas": [],
+  "resolvedAreas": 11,
+  "requiredAreas": 11,
+  "completenessNote": "Weekly update 2026-12-03: 11/11 required areas confirmed or explicitly absent.",
+  "revision": "c122cb17bd47fcba71b635d5f66023bc8116b93cba1ef29816774aa852b97654",
+  "generatedAt": "2026-12-09T21:20:00.082Z"
+}

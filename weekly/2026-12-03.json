@@ -882,12 +882,6 @@
           "confidence": "corroborated",
           "sources": [
             {
-              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
-              "kind": "intel",
-              "scope": "weekly",
-              "publishedOn": "2026-12-02"
-            },
-            {
               "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
               "kind": "gtabase",
               "scope": "weekly",
@@ -898,7 +892,7 @@
           "offer": "30% off at the Gun Van",
           "eligibility": "all",
           "platform": "all",
-          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
           "progressGroup": "none"
         },
         {
@@ -986,12 +980,6 @@
           "confidence": "corroborated",
           "sources": [
             {
-              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
-              "kind": "intel",
-              "scope": "weekly",
-              "publishedOn": "2026-12-02"
-            },
-            {
               "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
               "kind": "gtabase",
               "scope": "weekly",
@@ -1002,7 +990,7 @@
           "offer": "FREE",
           "eligibility": "all",
           "platform": "all",
-          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
           "progressGroup": "primary"
         },
         {
@@ -1065,12 +1053,6 @@
           "confidence": "corroborated",
           "sources": [
             {
-              "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
-              "kind": "intel",
-              "scope": "weekly",
-              "publishedOn": "2026-12-02"
-            },
-            {
               "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
               "kind": "gtabase",
               "scope": "weekly",
@@ -1081,7 +1063,7 @@
           "offer": "FREE",
           "eligibility": "all",
           "platform": "all",
-          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
           "progressGroup": "primary"
         },
         {
@@ -1891,6 +1873,6 @@
   "resolvedAreas": 11,
   "requiredAreas": 11,
   "completenessNote": "Weekly update 2026-12-03: 11/11 required areas confirmed or explicitly absent.",
-  "revision": "d611feb65855d134016d93d78d7b6cba5d99b3b61dfc3c61339be50e2c2f8973",
-  "generatedAt": "2026-12-04T23:21:15.462Z"
+  "revision": "c122cb17bd47fcba71b635d5f66023bc8116b93cba1ef29816774aa852b97654",
+  "generatedAt": "2026-12-09T21:20:00.082Z"
 }
