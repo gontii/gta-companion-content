@@ -1,0 +1,573 @@
+{
+  "schemaVersion": 2,
+  "weekId": "2026-12-10",
+  "range": "2026-12-10 – 2026-12-16",
+  "headline": "This week in GTA Online",
+  "startsAt": "2026-12-10T10:00:00.000Z",
+  "expiresAt": "2026-12-17T10:00:00.000Z",
+  "originalZone": "Europe/Warsaw",
+  "precision": "date",
+  "timingConfidence": "estimated",
+  "quickTake": [
+    "Flight School Lessons — 2X GTA$ & RP",
+    "Stockpile — 2X GTA$ & RP",
+    "Community Race Series — 2X GTA$ & RP",
+    "Air Freight Cargo Sell Missions — 2X GTA$ & RP"
+  ],
+  "quickTakeEntries": [
+    {
+      "id": "auto-236afebee55ac03c20",
+      "label": "Flight School Lessons — 2X GTA$ & RP",
+      "factKey": "bonuses:flight school lessons:all:all",
+      "startsAt": "2026-12-10T10:00:00.000Z",
+      "expiresAt": "2026-12-17T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [],
+      "entity": "Flight School Lessons",
+      "offer": "2X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+      "itemIds": [
+        "auto-236afebee55ac03c20"
+      ]
+    },
+    {
+      "id": "auto-2810af7f1750c80d92",
+      "label": "Stockpile — 2X GTA$ & RP",
+      "factKey": "bonuses:stockpile:all:all",
+      "startsAt": "2026-12-10T10:00:00.000Z",
+      "expiresAt": "2026-12-17T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [],
+      "entity": "Stockpile",
+      "offer": "2X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+      "itemIds": [
+        "auto-2810af7f1750c80d92"
+      ]
+    },
+    {
+      "id": "auto-2d6081813d30c5f7e2",
+      "label": "Community Race Series — 2X GTA$ & RP",
+      "factKey": "bonuses:community race series:all:all",
+      "startsAt": "2026-12-10T10:00:00.000Z",
+      "expiresAt": "2026-12-17T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [],
+      "entity": "Community Race Series",
+      "offer": "2X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+      "itemIds": [
+        "auto-2d6081813d30c5f7e2"
+      ]
+    },
+    {
+      "id": "auto-44d7b74d894ce93376",
+      "label": "Air Freight Cargo Sell Missions — 2X GTA$ & RP",
+      "factKey": "bonuses:air freight cargo sell missions:all:all",
+      "startsAt": "2026-12-10T10:00:00.000Z",
+      "expiresAt": "2026-12-17T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "official",
+      "sources": [
+        {
+          "kind": "rockstar",
+          "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+          "scope": "weekly"
+        },
+        {
+          "kind": "gtabase",
+          "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "scope": "weekly"
+        }
+      ],
+      "entity": "Air Freight Cargo Sell Missions",
+      "offer": "2X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+      "itemIds": [
+        "auto-44d7b74d894ce93376"
+      ]
+    }
+  ],
+  "beginnerPath": [
+    {
+      "id": "bp-auto-236afebee55ac03c20",
+      "label": "Flight School Lessons — 2X GTA$ & RP",
+      "factKey": "bonuses:flight school lessons:all:all",
+      "startsAt": "2026-12-10T10:00:00.000Z",
+      "expiresAt": "2026-12-17T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [],
+      "entity": "Flight School Lessons",
+      "offer": "2X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+      "itemIds": [
+        "auto-236afebee55ac03c20"
+      ],
+      "progressGroup": "none"
+    },
+    {
+      "id": "bp-auto-2810af7f1750c80d92",
+      "label": "Stockpile — 2X GTA$ & RP",
+      "factKey": "bonuses:stockpile:all:all",
+      "startsAt": "2026-12-10T10:00:00.000Z",
+      "expiresAt": "2026-12-17T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [],
+      "entity": "Stockpile",
+      "offer": "2X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+      "itemIds": [
+        "auto-2810af7f1750c80d92"
+      ],
+      "progressGroup": "none"
+    },
+    {
+      "id": "bp-auto-2d6081813d30c5f7e2",
+      "label": "Community Race Series — 2X GTA$ & RP",
+      "factKey": "bonuses:community race series:all:all",
+      "startsAt": "2026-12-10T10:00:00.000Z",
+      "expiresAt": "2026-12-17T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [],
+      "entity": "Community Race Series",
+      "offer": "2X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+      "itemIds": [
+        "auto-2d6081813d30c5f7e2"
+      ],
+      "progressGroup": "none"
+    },
+    {
+      "id": "bp-auto-44d7b74d894ce93376",
+      "label": "Air Freight Cargo Sell Missions — 2X GTA$ & RP",
+      "factKey": "bonuses:air freight cargo sell missions:all:all",
+      "startsAt": "2026-12-10T10:00:00.000Z",
+      "expiresAt": "2026-12-17T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "official",
+      "sources": [
+        {
+          "kind": "rockstar",
+          "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+          "scope": "weekly"
+        },
+        {
+          "kind": "gtabase",
+          "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "scope": "weekly"
+        }
+      ],
+      "entity": "Air Freight Cargo Sell Missions",
+      "offer": "2X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+      "itemIds": [
+        "auto-44d7b74d894ce93376"
+      ],
+      "progressGroup": "none"
+    }
+  ],
+  "locations": [
+    {
+      "id": "auto-location-community-series",
+      "activity": "Community Series",
+      "name": "Community Series matchmaking",
+      "area": "Legion Square → series marker, or phone → Quick Join",
+      "note": "Use the Community Series marker or your phone’s Quick Join selection. Select the current Community Race Series when the offer names races; other community-created jobs do not automatically qualify for that bonus.\n\nThis week: Community Race Series — 2X GTA$ & RP",
+      "itemIds": [
+        "auto-2d6081813d30c5f7e2"
+      ],
+      "sources": [
+        {
+          "kind": "rockstar",
+          "url": "https://www.rockstargames.com/newswire/article/39985174okk573/bag-3x-gta-and-rp-on-drift-and-drag-races-ahead-of-next-week-s-big-gta"
+        }
+      ],
+      "startsAt": "2026-12-10T10:00:00.000Z",
+      "expiresAt": "2026-12-17T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated"
+    },
+    {
+      "id": "auto-location-prize-ride",
+      "activity": "Prize Ride",
+      "name": "Los Santos Car Meet",
+      "area": "Cypress Flats → LS Car Meet map icon",
+      "note": "Enter the Car Meet and check Prize Ride Challenge in the Interaction Menu. Join the required LS Car Meet race series and check your progress after each result. Consecutive-day requirements need separate qualifying days; collect the reward from the Prize Ride menu after completion.\n\nThis week: Truffade Z-Type — Prize Ride",
+      "itemIds": [
+        "auto-d99200555f93628551"
+      ],
+      "startsAt": "2026-12-10T10:00:00.000Z",
+      "expiresAt": "2026-12-17T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated"
+    },
+    {
+      "id": "auto-location-podium",
+      "activity": "Casino Podium",
+      "name": "The Diamond Casino & Resort",
+      "area": "East Vinewood → Casino map icon",
+      "note": "Enter the casino and use the Lucky Wheel in the main lobby. The podium car is a chance reward, not a guaranteed free claim. Check the wheel for your next available spin; availability can depend on your region.\n\nThis week: Lampadati Tigon — Podium Vehicle",
+      "itemIds": [
+        "auto-9e450528626b227b06"
+      ],
+      "startsAt": "2026-12-10T10:00:00.000Z",
+      "expiresAt": "2026-12-17T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bonuses",
+      "title": "Best bonuses",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-236afebee55ac03c20",
+          "label": "Flight School Lessons — 2X GTA$ & RP",
+          "factKey": "bonuses:flight school lessons:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "Flight School Lessons",
+          "offer": "2X GTA$ & RP",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2650#sources",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-2810af7f1750c80d92",
+          "label": "Stockpile — 2X GTA$ & RP",
+          "factKey": "bonuses:stockpile:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "Stockpile",
+          "offer": "2X GTA$ & RP",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2650#sources",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-2d6081813d30c5f7e2",
+          "label": "Community Race Series — 2X GTA$ & RP",
+          "factKey": "bonuses:community race series:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "Community Race Series",
+          "offer": "2X GTA$ & RP",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2650#sources",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-44d7b74d894ce93376",
+          "label": "Air Freight Cargo Sell Missions — 2X GTA$ & RP",
+          "factKey": "bonuses:air freight cargo sell missions:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+              "scope": "weekly"
+            },
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Air Freight Cargo Sell Missions",
+          "offer": "2X GTA$ & RP",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-8d32418b1e1c723ca7",
+          "label": "Junk Energy Skydives — 4X GTA$ & RP",
+          "factKey": "bonuses:junk energy skydives:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+              "scope": "weekly"
+            },
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Junk Energy Skydives",
+          "offer": "4X GTA$ & RP",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-e6d7982ec7364447d0",
+          "label": "LSA Operations — 2X GTA$ & RP",
+          "factKey": "bonuses:lsa operations:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "LSA Operations",
+          "offer": "2X GTA$ & RP",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2650#sources",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-ff3ef00d15ecbb2593",
+          "label": "Project Overthrow Missions — 3X GTA$ & RP",
+          "factKey": "bonuses:project overthrow missions:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+              "scope": "weekly"
+            },
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Project Overthrow Missions",
+          "offer": "3X GTA$ & RP",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+          "progressGroup": "none"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Weekly challenge",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-9de7820328161f4802",
+          "label": "Project Overthrow Missions — Complete 1 Project Overthrow Mission to earn GTA$100,000.",
+          "factKey": "challenge:project overthrow missions:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Project Overthrow Missions",
+          "offer": "Complete 1 Project Overthrow Mission to earn GTA$100,000.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "extra"
+        }
+      ]
+    },
+    {
+      "id": "free-vehicles",
+      "title": "Free rewards & prize vehicles",
+      "completeness": "partial",
+      "items": [
+        {
+          "id": "auto-9e450528626b227b06",
+          "label": "Lampadati Tigon — Podium Vehicle",
+          "factKey": "free-vehicles:lampadati tigon:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "Lampadati Tigon",
+          "offer": "Podium Vehicle",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2650#sources",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-d99200555f93628551",
+          "label": "Truffade Z-Type — Prize Ride",
+          "factKey": "free-vehicles:truffade z type:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "Truffade Z-Type",
+          "offer": "Prize Ride",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2650#sources",
+          "progressGroup": "none"
+        }
+      ]
+    },
+    {
+      "id": "discounts",
+      "title": "Discounts & Offers",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-46f5faebfdc7354da6",
+          "label": "Mammoth Avenger — 40% off",
+          "factKey": "discounts:mammoth avenger:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "Mammoth Avenger",
+          "offer": "40% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2650#sources",
+          "progressGroup": "none"
+        }
+      ]
+    },
+    {
+      "id": "gun-van",
+      "title": "Gun Van",
+      "completeness": "pending",
+      "items": []
+    },
+    {
+      "id": "other",
+      "title": "Other weekly items",
+      "completeness": "pending",
+      "items": []
+    },
+    {
+      "id": "gta-plus",
+      "title": "GTA+ benefits",
+      "completeness": "pending",
+      "items": []
+    }
+  ],
+  "sources": [
+    {
+      "kind": "rockstar",
+      "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+      "scope": "weekly"
+    },
+    {
+      "kind": "gtabase",
+      "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+      "scope": "weekly"
+    }
+  ],
+  "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+  "nextBoundaryAt": "2026-12-17T10:00:00.000Z",
+  "completeness": "partial",
+  "missingAreas": [
+    "rewards",
+    "gun-van-stock",
+    "gun-van-discounts",
+    "gun-van-gta-plus",
+    "other",
+    "gta-plus"
+  ],
+  "resolvedAreas": 5,
+  "requiredAreas": 11,
+  "completenessNote": "Partial weekly update 2026-12-10: 5/11 areas. Missing: rewards, gun-van-stock, gun-van-discounts, gun-van-gta-plus, other, gta-plus.",
+  "revision": "2f96e8f313d4e966dd31eaf25e3d8c1313b6224bd69fd84d0b95a7eeb5f4b67c",
+  "generatedAt": "2026-12-10T10:45:00.096Z"
+}
