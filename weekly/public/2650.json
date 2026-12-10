@@ -5,11 +5,11 @@
   "startsOn": "2026-12-10",
   "endsOn": "2026-12-16",
   "status": "active",
-  "verifiedAt": "2026-12-10T10:45:00.096Z",
-  "confirmedAt": "2026-12-10T10:45:00.096Z",
+  "verifiedAt": "2026-12-10T16:05:00.050Z",
+  "confirmedAt": "2026-12-10T16:05:00.050Z",
   "startsAt": "2026-12-10T10:00:00.000Z",
   "expiresAt": "2026-12-17T10:00:00.000Z",
-  "revision": "2f96e8f313d4e966dd31eaf25e3d8c1313b6224bd69fd84d0b95a7eeb5f4b67c",
+  "revision": "ec6a3e8032fdaecd39a877137d3f847837c474b86d6727a33dd9b7f9815293a6",
   "platforms": [
     "PC Enhanced",
     "PS5",
@@ -223,16 +223,123 @@
       "id": "events",
       "items": [
         {
-          "id": "pending-events",
-          "name": "Ongoing events details",
-          "status": "pending",
-          "offer": null,
-          "requirements": null,
-          "startsOn": null,
-          "endsOn": null,
+          "id": "auto-1b61a9f6bedf988eca",
+          "name": "The Gangbanger Robbery",
+          "status": "confirmed",
+          "offer": "The Gangbanger Robbery — Salvage Yard target: Albany Brigham",
+          "requirements": "Salvage Yard target: Albany Brigham",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
           "claim": null,
           "gtaPlus": false,
-          "sourceIds": []
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-31a4d595ea2d46e03f",
+          "name": "The Cargo Ship Robbery",
+          "status": "confirmed",
+          "offer": "The Cargo Ship Robbery — Salvage Yard target: Bravado Gauntlet Hellfire",
+          "requirements": "Salvage Yard target: Bravado Gauntlet Hellfire",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-5550e07741e18ddc76",
+          "name": "Down Chiliad",
+          "status": "confirmed",
+          "offer": "Down Chiliad — Time Trial",
+          "requirements": "Time Trial",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-6605883d5e3c624f99",
+          "name": "The Duggan Robbery",
+          "status": "confirmed",
+          "offer": "The Duggan Robbery — Salvage Yard target: Vysser Neo",
+          "requirements": "Salvage Yard target: Vysser Neo",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-88ba240a75863a9699",
+          "name": "Cutting Coroners",
+          "status": "confirmed",
+          "offer": "Cutting Coroners — Premium Race (Supers)",
+          "requirements": "Premium Race (Supers)",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-89c0b0053f39113b6c",
+          "name": "Pacific Bluffs to Mount Gordo",
+          "status": "confirmed",
+          "offer": "Pacific Bluffs to Mount Gordo — HSW Time Trial (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "HSW Time Trial",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-92a8dba99148060d5e",
+          "name": "The Brute Force File",
+          "status": "confirmed",
+          "offer": "The Brute Force File — FIB Priority File",
+          "requirements": "FIB Priority File",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
         }
       ]
     },
@@ -240,16 +347,157 @@
       "id": "gta-plus",
       "items": [
         {
-          "id": "pending-gta-plus",
-          "name": "GTA+ member benefits details",
-          "status": "pending",
-          "offer": null,
-          "requirements": null,
-          "startsOn": null,
-          "endsOn": null,
+          "id": "auto-16566ad93e3297d7d4",
+          "name": "Molotovs",
+          "status": "confirmed",
+          "offer": "Molotovs — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at the Gun Van for GTA+ members.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
           "claim": null,
           "gtaPlus": true,
-          "sourceIds": []
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-1c4d64223957a6c339",
+          "name": "Tear Gas",
+          "status": "confirmed",
+          "offer": "Tear Gas — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at the Gun Van for GTA+ members.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-2ac8f548885be82c5d",
+          "name": "Micro SMG",
+          "status": "confirmed",
+          "offer": "Micro SMG — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at the Gun Van for GTA+ members.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-332c681fec462ce620",
+          "name": "Railgun",
+          "status": "confirmed",
+          "offer": "Railgun — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at the Gun Van for GTA+ members.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-65a57ed2397339870c",
+          "name": "Nightstick",
+          "status": "confirmed",
+          "offer": "Nightstick — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at the Gun Van for GTA+ members.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-8d0d19c4b5f20e9ba2",
+          "name": "Combat Shotgun",
+          "status": "confirmed",
+          "offer": "Combat Shotgun — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at the Gun Van for GTA+ members.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-9424b3b046a6ba8f63",
+          "name": "Proximity Mines",
+          "status": "confirmed",
+          "offer": "Proximity Mines — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at the Gun Van for GTA+ members.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-9ce1ca597ab63a43be",
+          "name": "Battle Rifle",
+          "status": "confirmed",
+          "offer": "Battle Rifle — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at the Gun Van for GTA+ members.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-a573eba51ff1e317b6",
+          "name": "RPG",
+          "status": "confirmed",
+          "offer": "RPG — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at the Gun Van for GTA+ members.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
         }
       ]
     },
@@ -257,16 +505,157 @@
       "id": "rotations",
       "items": [
         {
-          "id": "pending-rotations",
-          "name": "Weekly rotations details",
-          "status": "pending",
-          "offer": null,
-          "requirements": null,
-          "startsOn": null,
-          "endsOn": null,
+          "id": "auto-11a7f63585d689f2f0",
+          "name": "Tear Gas",
+          "status": "confirmed",
+          "offer": "Tear Gas — Available at the Gun Van.",
+          "requirements": "Daily rotating stop in Southern San Andreas. The stock below belongs to this week; the parking spot changes daily. Today’s exact stop is not verified in this guide. Without GTA+, the van icon appears when you are nearby; GTA+ members can locate it on the map. Approach the open rear doors to browse weapons and compare the price shown for your membership. See This Week → Gun Van for the current stock and discounts.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
           "claim": null,
           "gtaPlus": false,
-          "sourceIds": []
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-2079ffbee56f8d3836",
+          "name": "Battle Rifle",
+          "status": "confirmed",
+          "offer": "Battle Rifle — 30% off at the Gun Van.",
+          "requirements": "30% off at the Gun Van.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-2b1711070e480ff2a4",
+          "name": "Proximity Mines",
+          "status": "confirmed",
+          "offer": "Proximity Mines — Available at the Gun Van.",
+          "requirements": "Available at the Gun Van.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-3bd40c56d89c281e8d",
+          "name": "Nightstick",
+          "status": "confirmed",
+          "offer": "Nightstick — Available at the Gun Van.",
+          "requirements": "Available at the Gun Van.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-5eab6888aa2fb6395f",
+          "name": "Railgun",
+          "status": "confirmed",
+          "offer": "Railgun — Available at the Gun Van.",
+          "requirements": "Available at the Gun Van.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-8696d77619f969d318",
+          "name": "Molotovs",
+          "status": "confirmed",
+          "offer": "Molotovs — Available at the Gun Van.",
+          "requirements": "Available at the Gun Van.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-886bd962ad25adba3f",
+          "name": "Combat Shotgun",
+          "status": "confirmed",
+          "offer": "Combat Shotgun — Available at the Gun Van.",
+          "requirements": "Available at the Gun Van.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-ca21520bc793fb08e4",
+          "name": "RPG",
+          "status": "confirmed",
+          "offer": "RPG — Available at the Gun Van.",
+          "requirements": "Available at the Gun Van.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-dca635df076b80d7be",
+          "name": "Micro SMG",
+          "status": "confirmed",
+          "offer": "Micro SMG — Available at the Gun Van.",
+          "requirements": "Available at the Gun Van.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-5",
+            "ref-2"
+          ]
         }
       ]
     }
@@ -276,31 +665,31 @@
       "id": "ref-1",
       "title": "GTA Boss",
       "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
-      "verifiedAt": "2026-12-10T10:45:00.096Z"
+      "verifiedAt": "2026-12-10T16:05:00.050Z"
     },
     {
       "id": "ref-2",
       "title": "IGrandTheftAuto",
       "url": "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-10-16-2026",
-      "verifiedAt": "2026-12-10T10:45:00.096Z"
+      "verifiedAt": "2026-12-10T16:05:00.050Z"
     },
     {
       "id": "ref-3",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/39985174okk573/bag-3x-gta-and-rp-on-drift-and-drag-races-ahead-of-next-week-s-big-gta",
-      "verifiedAt": "2026-12-10T10:45:00.096Z"
+      "verifiedAt": "2026-12-10T16:05:00.050Z"
     },
     {
       "id": "ref-4",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
-      "verifiedAt": "2026-12-10T10:45:00.096Z"
+      "verifiedAt": "2026-12-10T16:05:00.050Z"
     },
     {
       "id": "ref-5",
       "title": "GTABase",
       "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
-      "verifiedAt": "2026-12-10T10:45:00.096Z"
+      "verifiedAt": "2026-12-10T16:05:00.050Z"
     }
   ]
 }

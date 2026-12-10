@@ -255,6 +255,21 @@
       "originalZone": "Europe/Warsaw",
       "precision": "date",
       "timingConfidence": "estimated"
+    },
+    {
+      "id": "auto-location-gun-van",
+      "activity": "Gun Van",
+      "name": "Mobile weapons dealer",
+      "area": "Daily rotating stop in Southern San Andreas",
+      "note": "The stock below belongs to this week; the parking spot changes daily. Today’s exact stop is not verified in this guide. Without GTA+, the van icon appears when you are nearby; GTA+ members can locate it on the map. Approach the open rear doors to browse weapons and compare the price shown for your membership.\n\nSee This Week → Gun Van for the current stock and discounts.",
+      "itemIds": [
+        "auto-11a7f63585d689f2f0"
+      ],
+      "startsAt": "2026-12-10T10:00:00.000Z",
+      "expiresAt": "2026-12-17T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated"
     }
   ],
   "sections": [
@@ -526,14 +541,619 @@
     {
       "id": "gun-van",
       "title": "Gun Van",
-      "completeness": "pending",
-      "items": []
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-11a7f63585d689f2f0",
+          "label": "Tear Gas — Available at the Gun Van.",
+          "factKey": "gun-van:tear gas:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Tear Gas",
+          "offer": "Available at the Gun Van.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-16566ad93e3297d7d4",
+          "label": "Molotovs — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:molotovs:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Molotovs",
+          "offer": "Free at the Gun Van for GTA+ members.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-1c4d64223957a6c339",
+          "label": "Tear Gas — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:tear gas:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Tear Gas",
+          "offer": "Free at the Gun Van for GTA+ members.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-2079ffbee56f8d3836",
+          "label": "Battle Rifle — 30% off at the Gun Van.",
+          "factKey": "gun-van:battle rifle:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Battle Rifle",
+          "offer": "30% off at the Gun Van.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-2ac8f548885be82c5d",
+          "label": "Micro SMG — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:micro smg:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Micro SMG",
+          "offer": "Free at the Gun Van for GTA+ members.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-2b1711070e480ff2a4",
+          "label": "Proximity Mines — Available at the Gun Van.",
+          "factKey": "gun-van:proximity mines:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Proximity Mines",
+          "offer": "Available at the Gun Van.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-332c681fec462ce620",
+          "label": "Railgun — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:railgun:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Railgun",
+          "offer": "Free at the Gun Van for GTA+ members.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-3bd40c56d89c281e8d",
+          "label": "Nightstick — Available at the Gun Van.",
+          "factKey": "gun-van:nightstick:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Nightstick",
+          "offer": "Available at the Gun Van.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-5eab6888aa2fb6395f",
+          "label": "Railgun — Available at the Gun Van.",
+          "factKey": "gun-van:railgun:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Railgun",
+          "offer": "Available at the Gun Van.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-65a57ed2397339870c",
+          "label": "Nightstick — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:nightstick:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Nightstick",
+          "offer": "Free at the Gun Van for GTA+ members.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-8696d77619f969d318",
+          "label": "Molotovs — Available at the Gun Van.",
+          "factKey": "gun-van:molotovs:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Molotovs",
+          "offer": "Available at the Gun Van.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-886bd962ad25adba3f",
+          "label": "Combat Shotgun — Available at the Gun Van.",
+          "factKey": "gun-van:combat shotgun:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Combat Shotgun",
+          "offer": "Available at the Gun Van.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-8d0d19c4b5f20e9ba2",
+          "label": "Combat Shotgun — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:combat shotgun:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Combat Shotgun",
+          "offer": "Free at the Gun Van for GTA+ members.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-9424b3b046a6ba8f63",
+          "label": "Proximity Mines — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:proximity mines:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Proximity Mines",
+          "offer": "Free at the Gun Van for GTA+ members.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-9ce1ca597ab63a43be",
+          "label": "Battle Rifle — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:battle rifle:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Battle Rifle",
+          "offer": "Free at the Gun Van for GTA+ members.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-a573eba51ff1e317b6",
+          "label": "RPG — Free at the Gun Van for GTA+ members. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gun-van:rpg:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "RPG",
+          "offer": "Free at the Gun Van for GTA+ members.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-ca21520bc793fb08e4",
+          "label": "RPG — Available at the Gun Van.",
+          "factKey": "gun-van:rpg:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "RPG",
+          "offer": "Available at the Gun Van.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-dca635df076b80d7be",
+          "label": "Micro SMG — Available at the Gun Van.",
+          "factKey": "gun-van:micro smg:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Micro SMG",
+          "offer": "Available at the Gun Van.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "none"
+        }
+      ]
     },
     {
       "id": "other",
       "title": "Other weekly items",
-      "completeness": "pending",
-      "items": []
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-1b61a9f6bedf988eca",
+          "label": "The Gangbanger Robbery — Salvage Yard target: Albany Brigham",
+          "factKey": "other:the gangbanger robbery:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "The Gangbanger Robbery",
+          "offer": "Salvage Yard target: Albany Brigham",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-31a4d595ea2d46e03f",
+          "label": "The Cargo Ship Robbery — Salvage Yard target: Bravado Gauntlet Hellfire",
+          "factKey": "other:the cargo ship robbery:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "The Cargo Ship Robbery",
+          "offer": "Salvage Yard target: Bravado Gauntlet Hellfire",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-5550e07741e18ddc76",
+          "label": "Down Chiliad — Time Trial",
+          "factKey": "other:down chiliad:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Down Chiliad",
+          "offer": "Time Trial",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-6605883d5e3c624f99",
+          "label": "The Duggan Robbery — Salvage Yard target: Vysser Neo",
+          "factKey": "other:the duggan robbery:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "The Duggan Robbery",
+          "offer": "Salvage Yard target: Vysser Neo",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-88ba240a75863a9699",
+          "label": "Cutting Coroners — Premium Race (Supers)",
+          "factKey": "other:cutting coroners:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Cutting Coroners",
+          "offer": "Premium Race (Supers)",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-89c0b0053f39113b6c",
+          "label": "Pacific Bluffs to Mount Gordo — HSW Time Trial (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "other:pacific bluffs to mount gordo:all:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Pacific Bluffs to Mount Gordo",
+          "offer": "HSW Time Trial",
+          "eligibility": "all",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-92a8dba99148060d5e",
+          "label": "The Brute Force File — FIB Priority File",
+          "factKey": "other:the brute force file:all:all",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "The Brute Force File",
+          "offer": "FIB Priority File",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2650#sources",
+          "progressGroup": "none"
+        }
+      ]
     },
     {
       "id": "gta-plus",
@@ -559,15 +1179,11 @@
   "completeness": "partial",
   "missingAreas": [
     "rewards",
-    "gun-van-stock",
-    "gun-van-discounts",
-    "gun-van-gta-plus",
-    "other",
     "gta-plus"
   ],
-  "resolvedAreas": 5,
+  "resolvedAreas": 9,
   "requiredAreas": 11,
-  "completenessNote": "Partial weekly update 2026-12-10: 5/11 areas. Missing: rewards, gun-van-stock, gun-van-discounts, gun-van-gta-plus, other, gta-plus.",
-  "revision": "2f96e8f313d4e966dd31eaf25e3d8c1313b6224bd69fd84d0b95a7eeb5f4b67c",
-  "generatedAt": "2026-12-10T10:45:00.096Z"
+  "completenessNote": "Partial weekly update 2026-12-10: 9/11 areas. Missing: rewards, gta-plus.",
+  "revision": "ec6a3e8032fdaecd39a877137d3f847837c474b86d6727a33dd9b7f9815293a6",
+  "generatedAt": "2026-12-10T16:05:00.050Z"
 }
