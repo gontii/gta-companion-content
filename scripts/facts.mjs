@@ -343,7 +343,7 @@ export async function mergeFacts(previous, facts, now = Date.now()) {
     const label = `${displayEntity} — ${displayOffer}${f.eligibility === 'gta-plus' ? ' (GTA+ only)' : ''}${f.platform === 'enhanced' ? ' (PS5, Xbox Series X|S, PC Enhanced)' : f.platform === 'legacy' ? ' (Legacy)' : ''}`;
     const item = { id, label, factKey: key, ...timing, ...(f.windowPolicy ? { windowPolicy: f.windowPolicy } : {}), confidence: f.confidence, sources: f.sources,
       entity: f.entity, offer: f.offer, eligibility: f.eligibility, platform: f.platform, sourceUrl: f.sources[0].url, evidence: f.evidence, dateEvidence: f.dateEvidence,
-      ...(f.targetCount ? { targetCount: f.targetCount } : {}),
+      ...(Number.isInteger(f.targetCount) && f.targetCount > 1 ? { targetCount: f.targetCount } : {}),
       ...(f.seasonalEventId ? { seasonalEventId: f.seasonalEventId } : {}),
       ...(f.offsetMs !== undefined ? { videoId: f.sources[0].videoId, offsetMs: f.offsetMs } : {}) };
     section.items = section.items.filter(i => i.id !== id);

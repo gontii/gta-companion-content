@@ -156,3 +156,45 @@ test('wygasła dawna sesja nie blokuje odbioru: skrót API i bramka 401 wystarcz
  assert.equal(kv.get('weekly:receipt').verificationMode,'render-digest-v1');
  assert.ok(calls.some(c=>c.url.pathname==='/api/weekly'));assert.ok(calls.every(c=>!new Headers(c.options?.headers).has('authorization')));
 });
+
+test('a single-completion weekly challenge passes the installed app parser', async () => {
+  const challenge = {
+    ...f,
+    section: 'challenge',
+    entity: 'Project Overthrow Missions',
+    offer: 'Complete 1 Project Overthrow Mission to earn GTA$100,000.',
+    startsOn: '2026-12-10',
+    endsOn: '2026-12-16',
+    targetCount: 1,
+  };
+  const at = Date.parse('2026-12-10T10:15:00Z');
+  const app = await snapshot([challenge], at);
+  const bundle = await createBundle(app, null, at);
+  const item = bundle.values[1].sections.find(section => section.id === 'challenge').items[0];
+  assert.equal(item.targetCount, undefined);
+  assert.match(item.label, /Complete 1 Project Overthrow Mission/);
+});
+
+test('rollover records missing coverage without trying to publish an empty edition', async t => {
+  const at = Date.parse('2027-01-07T10:15:00Z');
+  t.mock.method(Date, 'now', () => at);
+  const storage = new Storage();
+  await storage.put('master', JSON.parse(readFileSync(new URL("../weekly/2026-12-03.json", import.meta.url), "utf8")));
+  await storage.put('state', {
+    validationVersion: FACT_VALIDATION_VERSION,
+    nextCheck: { at: at + 60_000 },
+    events: [],
+  });
+  const kv = new Map();
+  const engine = new PublicationEngine({ storage }, {
+    PUBLICATION_MODE: 'publish',
+    CONTENT_KV: {
+      get: async () => null,
+      put: async (key, value) => kv.set(key, JSON.parse(value)),
+    },
+  });
+  await engine.run();
+  assert.equal((await storage.get('state')).lastError, null);
+  assert.equal(kv.get('weekly:receipt').sectionCoverage.weekId, '2027-01-07');
+  assert.equal(kv.has('weekly:latest'), false);
+});

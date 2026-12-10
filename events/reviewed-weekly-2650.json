@@ -1,0 +1,245 @@
+[
+  {
+    "section": "bonuses",
+    "entity": "Junk Energy Skydives",
+    "offer": "4X GTA$ & RP",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+        "scope": "weekly"
+      },
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "bonuses",
+    "entity": "Project Overthrow Missions",
+    "offer": "3X GTA$ & RP",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+        "scope": "weekly"
+      },
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "bonuses",
+    "entity": "Air Freight Cargo Sell Missions",
+    "offer": "2X GTA$ & RP",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+        "scope": "weekly"
+      },
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "bonuses",
+    "entity": "Flight School Lessons",
+    "offer": "2X GTA$ & RP",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtaboss",
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "scope": "weekly"
+      },
+      {
+        "kind": "igta",
+        "url": "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-10-16-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "bonuses",
+    "entity": "LSA Operations",
+    "offer": "2X GTA$ & RP",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtaboss",
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "scope": "weekly"
+      },
+      {
+        "kind": "igta",
+        "url": "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-10-16-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "bonuses",
+    "entity": "Stockpile",
+    "offer": "2X GTA$ & RP",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtaboss",
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "scope": "weekly"
+      },
+      {
+        "kind": "igta",
+        "url": "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-10-16-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "bonuses",
+    "entity": "Community Race Series",
+    "offer": "2X GTA$ & RP",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtaboss",
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "scope": "weekly"
+      },
+      {
+        "kind": "igta",
+        "url": "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-10-16-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "challenge",
+    "entity": "Project Overthrow Missions",
+    "offer": "Complete 1 Project Overthrow Mission to earn GTA$100,000.",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "igta",
+        "url": "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-10-16-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated",
+    "targetCount": 1
+  },
+  {
+    "section": "free-vehicles",
+    "entity": "Lampadati Tigon",
+    "offer": "Podium Vehicle",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtaboss",
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "scope": "weekly"
+      },
+      {
+        "kind": "igta",
+        "url": "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-10-16-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "free-vehicles",
+    "entity": "Truffade Z-Type",
+    "offer": "Prize Ride",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtaboss",
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "scope": "weekly"
+      },
+      {
+        "kind": "igta",
+        "url": "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-10-16-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Mammoth Avenger",
+    "offer": "40% off",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtaboss",
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "scope": "weekly"
+      },
+      {
+        "kind": "igta",
+        "url": "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-10-16-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  }
+]
