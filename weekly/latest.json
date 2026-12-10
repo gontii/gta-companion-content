@@ -289,7 +289,7 @@
     {
       "id": "bonuses",
       "title": "Best bonuses",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-0a3e8e0d4e50743c92",
@@ -396,7 +396,7 @@
     {
       "id": "challenge",
       "title": "Weekly challenge",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "weekly-objective-99",
@@ -422,7 +422,7 @@
     {
       "id": "free-vehicles",
       "title": "Free rewards & prize vehicles",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-55e978eacba549f07a",
@@ -489,7 +489,7 @@
     {
       "id": "discounts",
       "title": "Discounts & Offers",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-1ad8f6cf0ecd591e85",
@@ -771,7 +771,7 @@
     {
       "id": "gun-van",
       "title": "Gun Van",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-01be00a864bb5c1989",
@@ -1144,7 +1144,7 @@
     {
       "id": "other",
       "title": "Other weekly items",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-0806f1d0dea30af444",
@@ -1408,14 +1408,8 @@
     }
   ],
   "sourceUrl": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
-  "nextBoundaryAt": "2026-12-10T10:00:00.000Z",
   "completeness": "partial",
-  "missingAreas": [
-    "gta-plus"
-  ],
-  "resolvedAreas": 10,
-  "requiredAreas": 11,
-  "completenessNote": "Partial weekly update 2026-12-03: 10/11 areas. Missing: gta-plus.",
-  "revision": "acf9e0d84ae099abde2707074d57eb841ca53e002d0b8ad4cbe978a532414a95",
-  "generatedAt": "2026-12-09T23:00:00.045Z"
+  "nextBoundaryAt": "2026-12-10T10:00:00.000Z",
+  "revision": "c471b5e536b091a316df737ae60ec4f0814a6f362882069baef5998f46158089",
+  "generatedAt": "2026-12-10T00:01:15.048Z"
 }

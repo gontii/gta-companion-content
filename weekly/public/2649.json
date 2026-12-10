@@ -5,11 +5,11 @@
   "startsOn": "2026-12-03",
   "endsOn": "2026-12-09",
   "status": "active",
-  "verifiedAt": "2026-12-09T23:00:00.045Z",
-  "confirmedAt": "2026-12-09T23:00:00.045Z",
+  "verifiedAt": "2026-12-10T00:01:15.048Z",
+  "confirmedAt": "2026-12-10T00:01:15.048Z",
   "startsAt": "2026-12-03T10:00:00.000Z",
   "expiresAt": "2026-12-10T10:00:00.000Z",
-  "revision": "acf9e0d84ae099abde2707074d57eb841ca53e002d0b8ad4cbe978a532414a95",
+  "revision": "c471b5e536b091a316df737ae60ec4f0814a6f362882069baef5998f46158089",
   "platforms": [
     "PC Enhanced",
     "PS5",
@@ -729,6 +729,18 @@
             "ref-1",
             "ref-2"
           ]
+        },
+        {
+          "id": "pending-gun-van-stock",
+          "name": "Other Gun Van stock and discounts",
+          "status": "pending",
+          "offer": null,
+          "requirements": null,
+          "startsOn": null,
+          "endsOn": null,
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": []
         }
       ]
     }
@@ -738,61 +750,61 @@
       "id": "ref-1",
       "title": "RockstarINTEL",
       "url": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
-      "verifiedAt": "2026-12-09T23:00:00.045Z"
+      "verifiedAt": "2026-12-10T00:01:15.048Z"
     },
     {
       "id": "ref-2",
       "title": "IGrandTheftAuto",
       "url": "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-3-2026",
-      "verifiedAt": "2026-12-09T23:00:00.045Z"
+      "verifiedAt": "2026-12-10T00:01:15.048Z"
     },
     {
       "id": "ref-3",
       "title": "GTA Boss",
       "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
-      "verifiedAt": "2026-12-09T23:00:00.045Z"
+      "verifiedAt": "2026-12-10T00:01:15.048Z"
     },
     {
       "id": "ref-4",
       "title": "Source",
       "url": "https://rockstarreport.com/news/gta-online-december-3-paper-trail-fib-files-bonuses",
-      "verifiedAt": "2026-12-09T23:00:00.045Z"
+      "verifiedAt": "2026-12-10T00:01:15.048Z"
     },
     {
       "id": "ref-5",
       "title": "r/gtaonline",
       "url": "https://www.reddit.com/r/gtaonline/comments/1yb9icn/weekly_bonuses_and_discounts_december_3rd_to/",
-      "verifiedAt": "2026-12-09T23:00:00.045Z"
+      "verifiedAt": "2026-12-10T00:01:15.048Z"
     },
     {
       "id": "ref-6",
       "title": "GTA Online game settings (PS5) via RDO.GG",
       "url": "https://api.rdo.gg/tunables/gta/ps5/163966FBABF9A6AE14DA219E9144C5D73C94D98E.json",
-      "verifiedAt": "2026-12-09T23:00:00.045Z"
+      "verifiedAt": "2026-12-10T00:01:15.048Z"
     },
     {
       "id": "ref-7",
       "title": "GTA Online game settings (Xbox Series X|S) via RDO.GG",
       "url": "https://api.rdo.gg/tunables/gta/xboxsx/B884188F70B317A26FFE09ED00488C92F5E2CA6D.json",
-      "verifiedAt": "2026-12-09T23:00:00.045Z"
+      "verifiedAt": "2026-12-10T00:01:15.048Z"
     },
     {
       "id": "ref-8",
       "title": "GTA Online game settings (PC Enhanced) via RDO.GG",
       "url": "https://api.rdo.gg/tunables/gta/pcrosalt/B40D1634BE270BEEA174BA4D5ACA0D79FD5AB31B.json",
-      "verifiedAt": "2026-12-09T23:00:00.045Z"
+      "verifiedAt": "2026-12-10T00:01:15.048Z"
     },
     {
       "id": "ref-9",
       "title": "Source",
       "url": "https://gtadb.net/gta-online/weapons/el-strickler-gta-online/",
-      "verifiedAt": "2026-12-09T23:00:00.045Z"
+      "verifiedAt": "2026-12-10T00:01:15.048Z"
     },
     {
       "id": "ref-10",
       "title": "GTABase",
       "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-3-9-operation-paper-trail-and-money-laundering-bonuses-discounts",
-      "verifiedAt": "2026-12-09T23:00:00.045Z"
+      "verifiedAt": "2026-12-10T00:01:15.048Z"
     }
   ]
 }
