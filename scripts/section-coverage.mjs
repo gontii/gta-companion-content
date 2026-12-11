@@ -27,6 +27,9 @@ const text = item => item.label || `${item.entity || ''} — ${item.offer || ''}
 const matches = (area,item) => (!area.match || area.match.test(text(item))) &&
   (!area.exclude || !area.exclude.test(text(item))) &&
   (!area.eligibility || (item.eligibility || (/GTA\+ only|GTA\+ membership required/i.test(text(item))?'gta-plus':'all'))===area.eligibility);
+// Compare corroborated discount identities, not raw candidate counts: the same
+// offer may appear in several source documents.
+const discountIdentity = item => String(item.entity || item.label?.split(' — ')[0] || '').normalize('NFKC').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim() + ':' + (item.eligibility || 'all') + ':' + (item.platform || 'all');
 const absenceNames = {
   bonuses:'bonuses', challenge:'weekly challenge', rewards:'free rewards', podium:'podium vehicle',
   'prize-ride':'Prize Ride', discounts:'discounts', 'gun-van-stock':'Gun Van stock',
@@ -53,11 +56,17 @@ export function collectSectionEvidence(documents,weekId,day) {
   const candidates=Object.fromEntries(REQUIRED_AREAS.map(a=>[a.id,0]));
   const absences=[];
   const coverageGaps=new Set();
+  const discountSources=new Map();
   for(const doc of documents.filter(d=>d.current)) {
     for(const area of doc.coverageGaps || []) if(REQUIRED_AREAS.some(a=>a.id===area)) coverageGaps.add(area);
     for(const fact of doc.facts || []) {
       if(fact.startsOn>day || fact.endsOn<day) continue;
       for(const area of REQUIRED_AREAS) if(area.section===fact.section && matches(area,fact)) candidates[area.id]++;
+      if(fact.section==='discounts' && fact.entity && doc.source?.kind) {
+        const key=discountIdentity(fact);
+        if(!discountSources.has(key)) discountSources.set(key,new Set());
+        discountSources.get(key).add(doc.source.kind);
+      }
     }
     // An omission or an empty extraction is never proof that there is no offer.
     if(doc.period?.startId!==weekId || Date.parse(doc.period.endId)-Date.parse(weekId)!==6*86400000) continue;
@@ -66,7 +75,7 @@ export function collectSectionEvidence(documents,weekId,day) {
       if(sentence.test(doc.text || '')) absences.push({area:area.id,kind:doc.source.kind,url:doc.source.url});
     }
   }
-  return {weekId,candidates,absences,coverageGaps:[...coverageGaps]};
+  return {weekId,candidates,absences,coverageGaps:[...coverageGaps],expectedDiscountKeys:[...discountSources].filter(([,kinds])=>kinds.size>=2).map(([key])=>key)};
 }
 const trustedAbsence = declarations => declarations.some(d=>d.kind==='rockstar') ||
   declarations.some(d=>['intel','gtabase'].includes(d.kind) && declarations.some(other=>other.kind!==d.kind && ['intel','gtabase','igta','gtaboss','reddit'].includes(other.kind)));
@@ -80,7 +89,9 @@ export function inspectSectionCoverage(snapshot,evidence,now,weekId,expectedAt) 
     const declarations=evidence?.weekId===weekId ? (evidence.absences || []).filter(d=>d.area===area.id) : [];
     const candidates=evidence?.weekId===weekId ? evidence.candidates?.[area.id] || 0 : 0;
     const absent=trustedAbsence(declarations);
-    const gap=evidence?.weekId===weekId && evidence.coverageGaps?.includes(area.id);
+    const discountGap=area.id==='discounts' && evidence?.weekId===weekId &&
+      (evidence.expectedDiscountKeys || []).some(key=>!(sections.find(s=>s.id==='discounts')?.items || []).some(item=>active(item) && discountIdentity(item)===key));
+    const gap=discountGap || (evidence?.weekId===weekId && evidence.coverageGaps?.includes(area.id));
     const state=gap || absent && confirmed ? 'unconfirmed' : confirmed ? 'confirmed' : absent ? 'absent' : candidates || declarations.length ? 'unconfirmed' : 'missing';
     return {id:area.id,section:area.section,state,confirmedItems:confirmed,candidateFacts:candidates};
   });

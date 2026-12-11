@@ -93,3 +93,14 @@ test('incomplete edition keeps fifteen-minute source retries after official publ
  assert.equal(state.pending,true);
  assert.ok(state.nextCheck.at<=at+15*60000);
 });
+
+test('discount coverage remains incomplete when a corroborated active discount is omitted',()=>{
+ const discount=entity=>({section:'discounts',entity,offer:'30% off',startsOn:week,endsOn:'2026-10-07',eligibility:'all',platform:'all'});
+ const facts=[discount('Avenger'),discount('Coil Brawler')];
+ const evidence=collectSectionEvidence([doc('intel','',facts),doc('gtabase','',facts)],week,week);
+ const snapshot={weekId:week,sections:[{id:'discounts',items:[item('Avenger — 30% off',{entity:'Avenger'})]}]};
+ const state=()=>inspectSectionCoverage(snapshot,evidence,now,week,expected).areas.find(a=>a.id==='discounts').state;
+ assert.equal(state(),'unconfirmed');
+ snapshot.sections[0].items.push(item('Coil Brawler — 30% off',{entity:'Coil Brawler'}));
+ assert.equal(state(),'confirmed');
+});
