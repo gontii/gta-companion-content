@@ -5,11 +5,11 @@
   "startsOn": "2026-12-10",
   "endsOn": "2026-12-16",
   "status": "active",
-  "verifiedAt": "2026-12-10T16:05:00.050Z",
-  "confirmedAt": "2026-12-10T16:05:00.050Z",
+  "verifiedAt": "2026-12-14T20:20:00.061Z",
+  "confirmedAt": "2026-12-14T20:20:00.061Z",
   "startsAt": "2026-12-10T10:00:00.000Z",
   "expiresAt": "2026-12-17T10:00:00.000Z",
-  "revision": "ec6a3e8032fdaecd39a877137d3f847837c474b86d6727a33dd9b7f9815293a6",
+  "revision": "c9d8533b3694b3aedcba2164da3fe967648fb00c66a4ffeea83d241bb5d6ca16",
   "platforms": [
     "PC Enhanced",
     "PS5",
@@ -182,7 +182,7 @@
           "id": "auto-d99200555f93628551",
           "name": "Truffade Z-Type",
           "status": "confirmed",
-          "offer": "Truffade Z-Type — Prize Ride",
+          "offer": "Truffade Z-Type — Prize Ride: Place top 5 in the LS Car Meet Series.",
           "requirements": "Cypress Flats → LS Car Meet map icon. Enter the Car Meet and check Prize Ride Challenge in the Interaction Menu. Join the required LS Car Meet race series and check your progress after each result. Consecutive-day requirements need separate qualifying days; collect the reward from the Prize Ride menu after completion.",
           "startsOn": "2026-12-10",
           "endsOn": "2026-12-16",
@@ -191,8 +191,8 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-1",
-            "ref-2"
+            "ref-6",
+            "ref-7"
           ]
         }
       ]
@@ -201,11 +201,11 @@
       "id": "discounts",
       "items": [
         {
-          "id": "auto-46f5faebfdc7354da6",
-          "name": "Mammoth Avenger",
+          "id": "auto-001811bd0295cd5de9",
+          "name": "Dinka RT3000",
           "status": "confirmed",
-          "offer": "Mammoth Avenger — 40% off",
-          "requirements": "40% off",
+          "offer": "Dinka RT3000 — 30% off",
+          "requirements": "30% off",
           "startsOn": "2026-12-10",
           "endsOn": "2026-12-16",
           "startsAt": "2026-12-10T10:00:00.000Z",
@@ -213,8 +213,144 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-1",
-            "ref-2"
+            "ref-6",
+            "ref-7"
+          ]
+        },
+        {
+          "id": "auto-12661b0a450bd6acf2",
+          "name": "Fathom FR36",
+          "status": "confirmed",
+          "offer": "Fathom FR36 — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-6",
+            "ref-7"
+          ]
+        },
+        {
+          "id": "auto-214adb0cbbb2f15cb7",
+          "name": "Zirconium Journey II",
+          "status": "confirmed",
+          "offer": "Zirconium Journey II — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-6",
+            "ref-7"
+          ]
+        },
+        {
+          "id": "auto-243e061304d7f56769",
+          "name": "Vapid GB200",
+          "status": "confirmed",
+          "offer": "Vapid GB200 — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-6",
+            "ref-7"
+          ]
+        },
+        {
+          "id": "auto-27a17505e67d48dbcd",
+          "name": "Lampadati Casco",
+          "status": "confirmed",
+          "offer": "Lampadati Casco — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-6",
+            "ref-7"
+          ]
+        },
+        {
+          "id": "auto-46f5faebfdc7354da6",
+          "name": "Mammoth Avenger",
+          "status": "confirmed",
+          "offer": "Mammoth Avenger — 40% off, including upgrades and modifications",
+          "requirements": "40% off, including upgrades and modifications",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-6",
+            "ref-7"
+          ]
+        },
+        {
+          "id": "auto-99fb16ae0f91bf06ca",
+          "name": "Bravado Gauntlet Hellfire",
+          "status": "confirmed",
+          "offer": "Bravado Gauntlet Hellfire — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-6",
+            "ref-7"
+          ]
+        },
+        {
+          "id": "auto-c491e2767c3ff76330",
+          "name": "Lampadati Cinquemila",
+          "status": "confirmed",
+          "offer": "Lampadati Cinquemila — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-6",
+            "ref-7"
+          ]
+        },
+        {
+          "id": "auto-f60d4b77270878d4e8",
+          "name": "Coil Brawler",
+          "status": "confirmed",
+          "offer": "Coil Brawler — 30% off",
+          "requirements": "30% off",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-6",
+            "ref-7"
           ]
         }
       ]
@@ -325,6 +461,23 @@
           ]
         },
         {
+          "id": "auto-9104a925537a45f423",
+          "name": "LS Car Meet Test Rides",
+          "status": "confirmed",
+          "offer": "LS Car Meet Test Rides — Bravado Gauntlet Hellfire; Lampadati Cinquemila; Coil Brawler.",
+          "requirements": "Bravado Gauntlet Hellfire; Lampadati Cinquemila; Coil Brawler.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-6",
+            "ref-7"
+          ]
+        },
+        {
           "id": "auto-92a8dba99148060d5e",
           "name": "The Brute Force File",
           "status": "confirmed",
@@ -339,6 +492,74 @@
           "sourceIds": [
             "ref-1",
             "ref-2"
+          ]
+        },
+        {
+          "id": "auto-c9700fb675a7d44289",
+          "name": "Luxury Autos",
+          "status": "confirmed",
+          "offer": "Luxury Autos — Showroom: Karin Woodlander; Progen Luiva.",
+          "requirements": "Showroom: Karin Woodlander; Progen Luiva.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-6",
+            "ref-7"
+          ]
+        },
+        {
+          "id": "auto-e288fd93d5ca6f5ad9",
+          "name": "The Kortz Center Heist",
+          "status": "confirmed",
+          "offer": "The Kortz Center Heist — Primary targets: Trust; Brother Brother; The Girl With the Pearl Necklace.",
+          "requirements": "Primary targets: Trust; Brother Brother; The Girl With the Pearl Necklace.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-6",
+            "ref-7"
+          ]
+        },
+        {
+          "id": "auto-e90c71a428729d081e",
+          "name": "Hao’s Premium Test Ride",
+          "status": "confirmed",
+          "offer": "Hao’s Premium Test Ride — Benefactor Stirling GT (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Benefactor Stirling GT",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-6",
+            "ref-7"
+          ]
+        },
+        {
+          "id": "auto-f4fedee87347f5308d",
+          "name": "Premium Deluxe Motorsport",
+          "status": "confirmed",
+          "offer": "Premium Deluxe Motorsport — Showroom: Zirconium Journey II; Fathom FR36; Vapid GB200; Dinka RT3000; Lampadati Casco.",
+          "requirements": "Showroom: Zirconium Journey II; Fathom FR36; Vapid GB200; Dinka RT3000; Lampadati Casco.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2026-12-16",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2026-12-17T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-6",
+            "ref-7"
           ]
         }
       ]
@@ -497,6 +718,230 @@
           "sourceIds": [
             "ref-5",
             "ref-2"
+          ]
+        },
+        {
+          "id": "auto-0c4f8e167587c98a19",
+          "name": "Karin Kuruma (Armored)",
+          "status": "confirmed",
+          "offer": "Karin Kuruma (Armored) — Free at the Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at the Vinewood Car Club.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-8"
+          ]
+        },
+        {
+          "id": "auto-2496bf15204ddaa9f2",
+          "name": "Payphone Hits",
+          "status": "confirmed",
+          "offer": "Payphone Hits — 3X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 3X GTA$ & RP",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-8"
+          ]
+        },
+        {
+          "id": "auto-34bac458c97e6720e8",
+          "name": "Security Contracts",
+          "status": "confirmed",
+          "offer": "Security Contracts — 2X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 2X GTA$ & RP",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-8"
+          ]
+        },
+        {
+          "id": "auto-3c3716e75b689b8606",
+          "name": "Red-Nosed Costume",
+          "status": "confirmed",
+          "offer": "Red-Nosed Costume — Free wardrobe reward. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free wardrobe reward.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-8"
+          ]
+        },
+        {
+          "id": "auto-50e526c61fc79ef8fa",
+          "name": "Nutcracker Costume",
+          "status": "confirmed",
+          "offer": "Nutcracker Costume — Free wardrobe reward. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free wardrobe reward.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-8"
+          ]
+        },
+        {
+          "id": "auto-5f0168b6803292bddd",
+          "name": "Eclipse Towers Penthouse Suite 3",
+          "status": "confirmed",
+          "offer": "Eclipse Towers Penthouse Suite 3 — Free through Dynasty 8. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free through Dynasty 8.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-8"
+          ]
+        },
+        {
+          "id": "auto-66f4d2edf6ecb398b7",
+          "name": "Benefactor LRC GT",
+          "status": "confirmed",
+          "offer": "Benefactor LRC GT — Free at the Vinewood Car Club with the limited-time Terroil livery. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at the Vinewood Car Club with the limited-time Terroil livery.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-8"
+          ]
+        },
+        {
+          "id": "auto-8665d88cd85fc6b859",
+          "name": "Turquoise/Red Flip Chameleon Paint",
+          "status": "confirmed",
+          "offer": "Turquoise/Red Flip Chameleon Paint — Free at Auto Shops and mod bays. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at Auto Shops and mod bays.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-8"
+          ]
+        },
+        {
+          "id": "auto-881384aaca1280fff8",
+          "name": "Anodized Blue Pearl Chameleon Wheel Paint",
+          "status": "confirmed",
+          "offer": "Anodized Blue Pearl Chameleon Wheel Paint — Free at Auto Shops and mod bays. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at Auto Shops and mod bays.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-8"
+          ]
+        },
+        {
+          "id": "auto-8a6f3072333f4c3875",
+          "name": "Turquoise/Red Flip Chameleon Wheel Paint",
+          "status": "confirmed",
+          "offer": "Turquoise/Red Flip Chameleon Wheel Paint — Free at Auto Shops and mod bays. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at Auto Shops and mod bays.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-8"
+          ]
+        },
+        {
+          "id": "auto-a2a2458c165338d751",
+          "name": "Blue Camo Yeti Bomber Zipped and Cuffed Sweats",
+          "status": "confirmed",
+          "offer": "Blue Camo Yeti Bomber Zipped and Cuffed Sweats — Free clothing set. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free clothing set.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-8"
+          ]
+        },
+        {
+          "id": "auto-a5aeffc6ed88363f22",
+          "name": "Agency Properties, Upgrades and Modifications",
+          "status": "confirmed",
+          "offer": "Agency Properties, Upgrades and Modifications — 50% off. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 50% off.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-8"
+          ]
+        },
+        {
+          "id": "auto-cbf1c9d58b42dcd3ed",
+          "name": "Vinewood Car Club showroom stock",
+          "status": "confirmed",
+          "offer": "Vinewood Car Club showroom stock — 40% off other showroom vehicles. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 40% off other showroom vehicles.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-8"
+          ]
+        },
+        {
+          "id": "auto-f475099465779b604d",
+          "name": "Freemode Challenges and Events",
+          "status": "confirmed",
+          "offer": "Freemode Challenges and Events — 4X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 4X GTA$ & RP",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-8"
           ]
         }
       ]
@@ -665,31 +1110,49 @@
       "id": "ref-1",
       "title": "GTA Boss",
       "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
-      "verifiedAt": "2026-12-10T16:05:00.050Z"
+      "verifiedAt": "2026-12-14T20:20:00.061Z"
     },
     {
       "id": "ref-2",
       "title": "IGrandTheftAuto",
       "url": "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-10-16-2026",
-      "verifiedAt": "2026-12-10T16:05:00.050Z"
+      "verifiedAt": "2026-12-14T20:20:00.061Z"
     },
     {
       "id": "ref-3",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/39985174okk573/bag-3x-gta-and-rp-on-drift-and-drag-races-ahead-of-next-week-s-big-gta",
-      "verifiedAt": "2026-12-10T16:05:00.050Z"
+      "verifiedAt": "2026-12-14T20:20:00.061Z"
     },
     {
       "id": "ref-4",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
-      "verifiedAt": "2026-12-10T16:05:00.050Z"
+      "verifiedAt": "2026-12-14T20:20:00.061Z"
     },
     {
       "id": "ref-5",
       "title": "GTABase",
       "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
-      "verifiedAt": "2026-12-10T16:05:00.050Z"
+      "verifiedAt": "2026-12-14T20:20:00.061Z"
+    },
+    {
+      "id": "ref-6",
+      "title": "r/gtaonline",
+      "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
+      "verifiedAt": "2026-12-14T20:20:00.061Z"
+    },
+    {
+      "id": "ref-7",
+      "title": "Source",
+      "url": "https://gta.guide/article/aviation-week-2026",
+      "verifiedAt": "2026-12-14T20:20:00.061Z"
+    },
+    {
+      "id": "ref-8",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+      "verifiedAt": "2026-12-14T20:20:00.061Z"
     }
   ]
 }
