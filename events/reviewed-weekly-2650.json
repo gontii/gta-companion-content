@@ -201,20 +201,20 @@
   {
     "section": "free-vehicles",
     "entity": "Truffade Z-Type",
-    "offer": "Prize Ride",
+    "offer": "Prize Ride: Place top 5 in the LS Car Meet Series.",
     "startsOn": "2026-12-10",
     "endsOn": "2026-12-16",
     "eligibility": "all",
     "platform": "all",
     "sources": [
       {
-        "kind": "gtaboss",
-        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
         "scope": "weekly"
       },
       {
-        "kind": "igta",
-        "url": "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-10-16-2026",
+        "kind": "gtaguide",
+        "url": "https://gta.guide/article/aviation-week-2026",
         "scope": "weekly"
       }
     ],
@@ -223,20 +223,20 @@
   {
     "section": "discounts",
     "entity": "Mammoth Avenger",
-    "offer": "40% off",
+    "offer": "40% off, including upgrades and modifications",
     "startsOn": "2026-12-10",
     "endsOn": "2026-12-16",
     "eligibility": "all",
     "platform": "all",
     "sources": [
       {
-        "kind": "gtaboss",
-        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
         "scope": "weekly"
       },
       {
-        "kind": "igta",
-        "url": "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-10-16-2026",
+        "kind": "gtaguide",
+        "url": "https://gta.guide/article/aviation-week-2026",
         "scope": "weekly"
       }
     ],
@@ -791,5 +791,547 @@
       }
     ],
     "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Bravado Gauntlet Hellfire",
+    "offer": "30% off",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "gtaguide",
+        "url": "https://gta.guide/article/aviation-week-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Coil Brawler",
+    "offer": "30% off",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "gtaguide",
+        "url": "https://gta.guide/article/aviation-week-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Dinka RT3000",
+    "offer": "30% off",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "gtaguide",
+        "url": "https://gta.guide/article/aviation-week-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Fathom FR36",
+    "offer": "30% off",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "gtaguide",
+        "url": "https://gta.guide/article/aviation-week-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Lampadati Casco",
+    "offer": "30% off",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "gtaguide",
+        "url": "https://gta.guide/article/aviation-week-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Lampadati Cinquemila",
+    "offer": "30% off",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "gtaguide",
+        "url": "https://gta.guide/article/aviation-week-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Vapid GB200",
+    "offer": "30% off",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "gtaguide",
+        "url": "https://gta.guide/article/aviation-week-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Zirconium Journey II",
+    "offer": "30% off",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "gtaguide",
+        "url": "https://gta.guide/article/aviation-week-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "The Kortz Center Heist",
+    "offer": "Primary targets: Trust; Brother Brother; The Girl With the Pearl Necklace.",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "gtaguide",
+        "url": "https://gta.guide/article/aviation-week-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "Premium Deluxe Motorsport",
+    "offer": "Showroom: Zirconium Journey II; Fathom FR36; Vapid GB200; Dinka RT3000; Lampadati Casco.",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "gtaguide",
+        "url": "https://gta.guide/article/aviation-week-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "Luxury Autos",
+    "offer": "Showroom: Karin Woodlander; Progen Luiva.",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "gtaguide",
+        "url": "https://gta.guide/article/aviation-week-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "LS Car Meet Test Rides",
+    "offer": "Bravado Gauntlet Hellfire; Lampadati Cinquemila; Coil Brawler.",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "gtaguide",
+        "url": "https://gta.guide/article/aviation-week-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "Hao’s Premium Test Ride",
+    "offer": "Benefactor Stirling GT",
+    "startsOn": "2026-12-10",
+    "endsOn": "2026-12-16",
+    "eligibility": "all",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "gtaguide",
+        "url": "https://gta.guide/article/aviation-week-2026",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gta-plus",
+    "entity": "Benefactor LRC GT",
+    "offer": "Free at the Vinewood Car Club with the limited-time Terroil livery.",
+    "startsOn": "2026-12-10",
+    "endsOn": "2027-01-13",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+        "scope": "membership"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "gta-plus",
+    "entity": "Karin Kuruma (Armored)",
+    "offer": "Free at the Vinewood Car Club.",
+    "startsOn": "2026-12-10",
+    "endsOn": "2027-01-13",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+        "scope": "membership"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "gta-plus",
+    "entity": "Eclipse Towers Penthouse Suite 3",
+    "offer": "Free through Dynasty 8.",
+    "startsOn": "2026-12-10",
+    "endsOn": "2027-01-13",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+        "scope": "membership"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "gta-plus",
+    "entity": "Vinewood Car Club showroom stock",
+    "offer": "40% off other showroom vehicles.",
+    "startsOn": "2026-12-10",
+    "endsOn": "2027-01-13",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+        "scope": "membership"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "gta-plus",
+    "entity": "Turquoise/Red Flip Chameleon Paint",
+    "offer": "Free at Auto Shops and mod bays.",
+    "startsOn": "2026-12-10",
+    "endsOn": "2027-01-13",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+        "scope": "membership"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "gta-plus",
+    "entity": "Turquoise/Red Flip Chameleon Wheel Paint",
+    "offer": "Free at Auto Shops and mod bays.",
+    "startsOn": "2026-12-10",
+    "endsOn": "2027-01-13",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+        "scope": "membership"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "gta-plus",
+    "entity": "Anodized Blue Pearl Chameleon Wheel Paint",
+    "offer": "Free at Auto Shops and mod bays.",
+    "startsOn": "2026-12-10",
+    "endsOn": "2027-01-13",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+        "scope": "membership"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "gta-plus",
+    "entity": "Blue Camo Yeti Bomber Zipped and Cuffed Sweats",
+    "offer": "Free clothing set.",
+    "startsOn": "2026-12-10",
+    "endsOn": "2027-01-13",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+        "scope": "membership"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "gta-plus",
+    "entity": "Red-Nosed Costume",
+    "offer": "Free wardrobe reward.",
+    "startsOn": "2026-12-10",
+    "endsOn": "2027-01-13",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+        "scope": "membership"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "gta-plus",
+    "entity": "Nutcracker Costume",
+    "offer": "Free wardrobe reward.",
+    "startsOn": "2026-12-10",
+    "endsOn": "2027-01-13",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+        "scope": "membership"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "gta-plus",
+    "entity": "Agency Properties, Upgrades and Modifications",
+    "offer": "50% off.",
+    "startsOn": "2026-12-10",
+    "endsOn": "2027-01-13",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+        "scope": "membership"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "gta-plus",
+    "entity": "Security Contracts",
+    "offer": "2X GTA$ & RP",
+    "startsOn": "2026-12-10",
+    "endsOn": "2027-01-13",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+        "scope": "membership"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "gta-plus",
+    "entity": "Payphone Hits",
+    "offer": "3X GTA$ & RP",
+    "startsOn": "2026-12-10",
+    "endsOn": "2027-01-13",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+        "scope": "membership"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "gta-plus",
+    "entity": "Freemode Challenges and Events",
+    "offer": "4X GTA$ & RP",
+    "startsOn": "2026-12-10",
+    "endsOn": "2027-01-13",
+    "eligibility": "gta-plus",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+        "scope": "membership"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "free-vehicles",
+    "entity": "Maibatsu MonstroCiti",
+    "offer": "Free claim from Southern San Andreas Super Autos.",
+    "startsOn": "2026-12-17",
+    "endsOn": "2027-01-06",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "official",
+    "windowPolicy": "independent"
   }
 ]
