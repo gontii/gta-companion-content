@@ -264,7 +264,7 @@ export class PublicationEngine {
         // At rollover the last verified offers can all expire before new evidence arrives.
         // Keep the previous publication and record coverage while waiting for sourced offers.
         const hasPublicItems = projected.sections.some(section => section.id !== 'dlc' && section.items.length > 0);
-        if (hasPublicItems && (revision !== publication?.revision || !await this.store.get('bundle-manifest')) &&
+        if (hasPublicItems && Date.parse(projected.expiresAt) > now && (revision !== publication?.revision || !await this.store.get('bundle-manifest')) &&
             this.env.PUBLICATION_MODE === 'publish' && !await this.store.get('pending-bundle')) {
           const snapshot = { ...projected, revision, generatedAt: new Date(now).toISOString() };
           const page = await this.env.CONTENT_KV.get('weekly:public', 'json');
