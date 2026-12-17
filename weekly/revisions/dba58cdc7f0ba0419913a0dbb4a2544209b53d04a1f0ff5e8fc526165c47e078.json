@@ -1,0 +1,729 @@
+{
+  "schemaVersion": 2,
+  "weekId": "2026-12-17",
+  "range": "2026-12-17 – 2026-12-23",
+  "headline": "This week in GTA Online",
+  "startsAt": "2026-12-17T10:00:00.000Z",
+  "expiresAt": "2026-12-24T10:00:00.000Z",
+  "originalZone": "Europe/Warsaw",
+  "precision": "date",
+  "timingConfidence": "estimated",
+  "quickTake": [
+    "Win 5 Adversary Modes — Win 5 Adversary Modes.",
+    "Maibatsu MonstroCiti — Free claim from Southern San Andreas Super Autos.",
+    "Nagasaki Shinobi — Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+    "Ubermacht SC1 — Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1."
+  ],
+  "quickTakeEntries": [
+    {
+      "id": "weekly-objective-39",
+      "label": "Win 5 Adversary Modes — Win 5 Adversary Modes.",
+      "factKey": "challenge:win 5 adversary modes:all:all",
+      "startsAt": "2026-12-17T10:00:00.000Z",
+      "expiresAt": "2026-12-24T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [],
+      "entity": "Win 5 Adversary Modes",
+      "offer": "Win 5 Adversary Modes.",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://api.rdo.gg/tunables/gta/ps5/61580602EBB8BB5477A50A1F850C6901CE47E4A0.json",
+      "targetCount": 5,
+      "itemIds": [
+        "weekly-objective-39"
+      ]
+    },
+    {
+      "id": "auto-70fbd01aca3f16e5ec",
+      "label": "Maibatsu MonstroCiti — Free claim from Southern San Andreas Super Autos.",
+      "factKey": "free-vehicles:maibatsu monstrociti:all:all",
+      "startsAt": "2026-12-17T10:00:00.000Z",
+      "expiresAt": "2027-01-06T23:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "windowPolicy": "independent",
+      "confidence": "official",
+      "sources": [
+        {
+          "kind": "rockstar",
+          "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+          "scope": "weekly"
+        }
+      ],
+      "entity": "Maibatsu MonstroCiti",
+      "offer": "Free claim from Southern San Andreas Super Autos.",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+      "itemIds": [
+        "auto-70fbd01aca3f16e5ec"
+      ]
+    },
+    {
+      "id": "auto-d095c5978ef86891ec",
+      "label": "Nagasaki Shinobi — Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+      "factKey": "free-vehicles:nagasaki shinobi:all:all",
+      "startsAt": "2026-12-17T10:00:00.000Z",
+      "expiresAt": "2026-12-24T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [],
+      "entity": "Nagasaki Shinobi",
+      "offer": "Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://api.rdo.gg/tunables/gta/ps5/61580602EBB8BB5477A50A1F850C6901CE47E4A0.json",
+      "itemIds": [
+        "auto-d095c5978ef86891ec"
+      ]
+    },
+    {
+      "id": "auto-f5d253cde25e6d58a6",
+      "label": "Ubermacht SC1 — Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1.",
+      "factKey": "free-vehicles:ubermacht sc1:all:all",
+      "startsAt": "2026-12-17T10:00:00.000Z",
+      "expiresAt": "2026-12-24T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [],
+      "entity": "Ubermacht SC1",
+      "offer": "Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1.",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://api.rdo.gg/tunables/gta/ps5/61580602EBB8BB5477A50A1F850C6901CE47E4A0.json",
+      "itemIds": [
+        "auto-f5d253cde25e6d58a6"
+      ]
+    }
+  ],
+  "beginnerPath": [
+    {
+      "id": "bp-weekly-objective-39",
+      "label": "Win 5 Adversary Modes — Win 5 Adversary Modes.",
+      "factKey": "challenge:win 5 adversary modes:all:all",
+      "startsAt": "2026-12-17T10:00:00.000Z",
+      "expiresAt": "2026-12-24T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [],
+      "entity": "Win 5 Adversary Modes",
+      "offer": "Win 5 Adversary Modes.",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://api.rdo.gg/tunables/gta/ps5/61580602EBB8BB5477A50A1F850C6901CE47E4A0.json",
+      "targetCount": 5,
+      "itemIds": [
+        "weekly-objective-39"
+      ],
+      "progressGroup": "extra"
+    },
+    {
+      "id": "bp-auto-70fbd01aca3f16e5ec",
+      "label": "Maibatsu MonstroCiti — Free claim from Southern San Andreas Super Autos.",
+      "factKey": "free-vehicles:maibatsu monstrociti:all:all",
+      "startsAt": "2026-12-17T10:00:00.000Z",
+      "expiresAt": "2027-01-06T23:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "windowPolicy": "independent",
+      "confidence": "official",
+      "sources": [
+        {
+          "kind": "rockstar",
+          "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+          "scope": "weekly"
+        }
+      ],
+      "entity": "Maibatsu MonstroCiti",
+      "offer": "Free claim from Southern San Andreas Super Autos.",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+      "itemIds": [
+        "auto-70fbd01aca3f16e5ec"
+      ],
+      "progressGroup": "primary"
+    },
+    {
+      "id": "bp-auto-d095c5978ef86891ec",
+      "label": "Nagasaki Shinobi — Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+      "factKey": "free-vehicles:nagasaki shinobi:all:all",
+      "startsAt": "2026-12-17T10:00:00.000Z",
+      "expiresAt": "2026-12-24T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [],
+      "entity": "Nagasaki Shinobi",
+      "offer": "Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://api.rdo.gg/tunables/gta/ps5/61580602EBB8BB5477A50A1F850C6901CE47E4A0.json",
+      "itemIds": [
+        "auto-d095c5978ef86891ec"
+      ],
+      "progressGroup": "none"
+    },
+    {
+      "id": "bp-auto-f5d253cde25e6d58a6",
+      "label": "Ubermacht SC1 — Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1.",
+      "factKey": "free-vehicles:ubermacht sc1:all:all",
+      "startsAt": "2026-12-17T10:00:00.000Z",
+      "expiresAt": "2026-12-24T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [],
+      "entity": "Ubermacht SC1",
+      "offer": "Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1.",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://api.rdo.gg/tunables/gta/ps5/61580602EBB8BB5477A50A1F850C6901CE47E4A0.json",
+      "itemIds": [
+        "auto-f5d253cde25e6d58a6"
+      ],
+      "progressGroup": "extra"
+    }
+  ],
+  "locations": [
+    {
+      "id": "auto-location-prize-ride",
+      "activity": "Prize Ride",
+      "name": "Los Santos Car Meet",
+      "area": "Cypress Flats → LS Car Meet map icon",
+      "note": "Enter the Car Meet and check Prize Ride Challenge in the Interaction Menu. Join the required LS Car Meet race series and check your progress after each result. Consecutive-day requirements need separate qualifying days; collect the reward from the Prize Ride menu after completion.\n\nThis week: Ubermacht SC1 — Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1.",
+      "itemIds": [
+        "auto-f5d253cde25e6d58a6"
+      ],
+      "startsAt": "2026-12-17T10:00:00.000Z",
+      "expiresAt": "2026-12-24T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated"
+    },
+    {
+      "id": "auto-location-podium",
+      "activity": "Casino Podium",
+      "name": "The Diamond Casino & Resort",
+      "area": "East Vinewood → Casino map icon",
+      "note": "Enter the casino and use the Lucky Wheel in the main lobby. The podium car is a chance reward, not a guaranteed free claim. Check the wheel for your next available spin; availability can depend on your region.\n\nThis week: Nagasaki Shinobi — Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+      "itemIds": [
+        "auto-d095c5978ef86891ec"
+      ],
+      "startsAt": "2026-12-17T10:00:00.000Z",
+      "expiresAt": "2026-12-24T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bonuses",
+      "title": "Best bonuses",
+      "completeness": "pending",
+      "items": []
+    },
+    {
+      "id": "challenge",
+      "title": "Weekly challenge",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "weekly-objective-39",
+          "label": "Win 5 Adversary Modes — Win 5 Adversary Modes.",
+          "factKey": "challenge:win 5 adversary modes:all:all",
+          "startsAt": "2026-12-17T10:00:00.000Z",
+          "expiresAt": "2026-12-24T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "Win 5 Adversary Modes",
+          "offer": "Win 5 Adversary Modes.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2651#sources",
+          "targetCount": 5,
+          "progressGroup": "extra"
+        }
+      ]
+    },
+    {
+      "id": "free-vehicles",
+      "title": "Free rewards & prize vehicles",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-70fbd01aca3f16e5ec",
+          "label": "Maibatsu MonstroCiti — Free claim from Southern San Andreas Super Autos.",
+          "factKey": "free-vehicles:maibatsu monstrociti:all:all",
+          "startsAt": "2026-12-17T10:00:00.000Z",
+          "expiresAt": "2027-01-06T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "windowPolicy": "independent",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Maibatsu MonstroCiti",
+          "offer": "Free claim from Southern San Andreas Super Autos.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+          "progressGroup": "primary"
+        },
+        {
+          "id": "auto-d095c5978ef86891ec",
+          "label": "Nagasaki Shinobi — Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+          "factKey": "free-vehicles:nagasaki shinobi:all:all",
+          "startsAt": "2026-12-17T10:00:00.000Z",
+          "expiresAt": "2026-12-24T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "Nagasaki Shinobi",
+          "offer": "Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2651#sources",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-f5d253cde25e6d58a6",
+          "label": "Ubermacht SC1 — Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1.",
+          "factKey": "free-vehicles:ubermacht sc1:all:all",
+          "startsAt": "2026-12-17T10:00:00.000Z",
+          "expiresAt": "2026-12-24T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [],
+          "entity": "Ubermacht SC1",
+          "offer": "Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2651#sources",
+          "progressGroup": "extra"
+        }
+      ]
+    },
+    {
+      "id": "discounts",
+      "title": "Discounts & Offers",
+      "completeness": "pending",
+      "items": []
+    },
+    {
+      "id": "gun-van",
+      "title": "Gun Van",
+      "completeness": "pending",
+      "items": []
+    },
+    {
+      "id": "other",
+      "title": "Other weekly items",
+      "completeness": "pending",
+      "items": []
+    },
+    {
+      "id": "gta-plus",
+      "title": "GTA+ benefits",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-0c4f8e167587c98a19",
+          "label": "Karin Kuruma (Armored) — Free at the Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:karin kuruma armored:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Karin Kuruma (Armored)",
+          "offer": "Free at the Vinewood Car Club.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-2496bf15204ddaa9f2",
+          "label": "Payphone Hits — 3X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:payphone hits:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Payphone Hits",
+          "offer": "3X GTA$ & RP",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-34bac458c97e6720e8",
+          "label": "Security Contracts — 2X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:security contracts:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Security Contracts",
+          "offer": "2X GTA$ & RP",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-3c3716e75b689b8606",
+          "label": "Red-Nosed Costume — Free wardrobe reward. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:red nosed costume:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Red-Nosed Costume",
+          "offer": "Free wardrobe reward.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-50e526c61fc79ef8fa",
+          "label": "Nutcracker Costume — Free wardrobe reward. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:nutcracker costume:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Nutcracker Costume",
+          "offer": "Free wardrobe reward.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-5f0168b6803292bddd",
+          "label": "Eclipse Towers Penthouse Suite 3 — Free through Dynasty 8. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:eclipse towers penthouse suite 3:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Eclipse Towers Penthouse Suite 3",
+          "offer": "Free through Dynasty 8.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-66f4d2edf6ecb398b7",
+          "label": "Benefactor LRC GT — Free at the Vinewood Car Club with the limited-time Terroil livery. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:benefactor lrc gt:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Benefactor LRC GT",
+          "offer": "Free at the Vinewood Car Club with the limited-time Terroil livery.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-8665d88cd85fc6b859",
+          "label": "Turquoise/Red Flip Chameleon Paint — Free at Auto Shops and mod bays. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:turquoise red flip chameleon paint:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Turquoise/Red Flip Chameleon Paint",
+          "offer": "Free at Auto Shops and mod bays.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-881384aaca1280fff8",
+          "label": "Anodized Blue Pearl Chameleon Wheel Paint — Free at Auto Shops and mod bays. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:anodized blue pearl chameleon wheel paint:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Anodized Blue Pearl Chameleon Wheel Paint",
+          "offer": "Free at Auto Shops and mod bays.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-8a6f3072333f4c3875",
+          "label": "Turquoise/Red Flip Chameleon Wheel Paint — Free at Auto Shops and mod bays. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:turquoise red flip chameleon wheel paint:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Turquoise/Red Flip Chameleon Wheel Paint",
+          "offer": "Free at Auto Shops and mod bays.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-a2a2458c165338d751",
+          "label": "Blue Camo Yeti Bomber Zipped and Cuffed Sweats — Free clothing set. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:blue camo yeti bomber zipped and cuffed sweats:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Blue Camo Yeti Bomber Zipped and Cuffed Sweats",
+          "offer": "Free clothing set.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-a5aeffc6ed88363f22",
+          "label": "Agency Properties, Upgrades and Modifications — 50% off. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:agency properties upgrades and modifications:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Agency Properties, Upgrades and Modifications",
+          "offer": "50% off.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-cbf1c9d58b42dcd3ed",
+          "label": "Vinewood Car Club showroom stock — 40% off other showroom vehicles. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:vinewood car club showroom stock:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Vinewood Car Club showroom stock",
+          "offer": "40% off other showroom vehicles.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-f475099465779b604d",
+          "label": "Freemode Challenges and Events — 4X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:freemode challenges and events:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Freemode Challenges and Events",
+          "offer": "4X GTA$ & RP",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "rockstar",
+      "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+      "scope": "weekly"
+    },
+    {
+      "kind": "rockstar",
+      "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+      "scope": "membership"
+    }
+  ],
+  "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+  "nextBoundaryAt": "2026-12-24T10:00:00.000Z",
+  "completeness": "partial",
+  "missingAreas": [
+    "bonuses",
+    "discounts",
+    "gun-van-stock",
+    "gun-van-discounts",
+    "gun-van-gta-plus",
+    "other"
+  ],
+  "resolvedAreas": 5,
+  "requiredAreas": 11,
+  "completenessNote": "Partial weekly update 2026-12-17: 5/11 areas. Missing: bonuses, discounts, gun-van-stock, gun-van-discounts, gun-van-gta-plus, other.",
+  "revision": "dba58cdc7f0ba0419913a0dbb4a2544209b53d04a1f0ff5e8fc526165c47e078",
+  "generatedAt": "2026-12-17T10:16:15.117Z"
+}

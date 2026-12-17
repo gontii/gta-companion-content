@@ -5,11 +5,11 @@
   "startsOn": "2026-12-17",
   "endsOn": "2026-12-23",
   "status": "active",
-  "verifiedAt": "2026-12-17T10:00:00.116Z",
-  "confirmedAt": "2026-12-17T10:00:00.116Z",
+  "verifiedAt": "2026-12-17T10:16:15.117Z",
+  "confirmedAt": "2026-12-17T10:16:15.117Z",
   "startsAt": "2026-12-17T10:00:00.000Z",
   "expiresAt": "2026-12-24T10:00:00.000Z",
-  "revision": "a1bb1e73ff8b002c77da7620e4a422a2591eabd1a0b9fc19857a0e74fdf3c368",
+  "revision": "dba58cdc7f0ba0419913a0dbb4a2544209b53d04a1f0ff5e8fc526165c47e078",
   "platforms": [
     "PC Enhanced",
     "PS5",
@@ -37,6 +37,25 @@
       "id": "rewards",
       "items": [
         {
+          "id": "weekly-objective-39",
+          "name": "Win 5 Adversary Modes",
+          "status": "confirmed",
+          "offer": "Win 5 Adversary Modes — Win 5 Adversary Modes.",
+          "requirements": "Win 5 Adversary Modes.",
+          "startsOn": "2026-12-17",
+          "endsOn": "2026-12-23",
+          "targetCount": 5,
+          "startsAt": "2026-12-17T10:00:00.000Z",
+          "expiresAt": "2026-12-24T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2",
+            "ref-3"
+          ]
+        },
+        {
           "id": "auto-70fbd01aca3f16e5ec",
           "name": "Maibatsu MonstroCiti",
           "status": "confirmed",
@@ -49,7 +68,43 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-1"
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-d095c5978ef86891ec",
+          "name": "Nagasaki Shinobi",
+          "status": "confirmed",
+          "offer": "Nagasaki Shinobi — Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+          "requirements": "East Vinewood → Casino map icon. Enter the casino and use the Lucky Wheel in the main lobby. The podium car is a chance reward, not a guaranteed free claim. Check the wheel for your next available spin; availability can depend on your region.",
+          "startsOn": "2026-12-17",
+          "endsOn": "2026-12-23",
+          "startsAt": "2026-12-17T10:00:00.000Z",
+          "expiresAt": "2026-12-24T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2",
+            "ref-3"
+          ]
+        },
+        {
+          "id": "auto-f5d253cde25e6d58a6",
+          "name": "Ubermacht SC1",
+          "status": "confirmed",
+          "offer": "Ubermacht SC1 — Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1.",
+          "requirements": "Cypress Flats → LS Car Meet map icon. Enter the Car Meet and check Prize Ride Challenge in the Interaction Menu. Join the required LS Car Meet race series and check your progress after each result. Consecutive-day requirements need separate qualifying days; collect the reward from the Prize Ride menu after completion.",
+          "startsOn": "2026-12-17",
+          "endsOn": "2026-12-23",
+          "startsAt": "2026-12-17T10:00:00.000Z",
+          "expiresAt": "2026-12-24T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2",
+            "ref-3"
           ]
         }
       ]
@@ -104,7 +159,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-2"
+            "ref-5"
           ]
         },
         {
@@ -120,7 +175,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-2"
+            "ref-5"
           ]
         },
         {
@@ -136,7 +191,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-2"
+            "ref-5"
           ]
         },
         {
@@ -152,7 +207,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-2"
+            "ref-5"
           ]
         },
         {
@@ -168,7 +223,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-2"
+            "ref-5"
           ]
         },
         {
@@ -184,7 +239,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-2"
+            "ref-5"
           ]
         },
         {
@@ -200,7 +255,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-2"
+            "ref-5"
           ]
         },
         {
@@ -216,7 +271,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-2"
+            "ref-5"
           ]
         },
         {
@@ -232,7 +287,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-2"
+            "ref-5"
           ]
         },
         {
@@ -248,7 +303,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-2"
+            "ref-5"
           ]
         },
         {
@@ -264,7 +319,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-2"
+            "ref-5"
           ]
         },
         {
@@ -280,7 +335,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-2"
+            "ref-5"
           ]
         },
         {
@@ -296,7 +351,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-2"
+            "ref-5"
           ]
         },
         {
@@ -312,7 +367,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-2"
+            "ref-5"
           ]
         }
       ]
@@ -338,15 +393,33 @@
   "sources": [
     {
       "id": "ref-1",
-      "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
-      "verifiedAt": "2026-12-17T10:00:00.116Z"
+      "title": "GTA Online game settings (PS5) via RDO.GG",
+      "url": "https://api.rdo.gg/tunables/gta/ps5/61580602EBB8BB5477A50A1F850C6901CE47E4A0.json",
+      "verifiedAt": "2026-12-17T10:16:15.117Z"
     },
     {
       "id": "ref-2",
+      "title": "GTA Online game settings (Xbox Series X|S) via RDO.GG",
+      "url": "https://api.rdo.gg/tunables/gta/xboxsx/1AF87F101A580AB72C05311CB0D61827F9AB2353.json",
+      "verifiedAt": "2026-12-17T10:16:15.117Z"
+    },
+    {
+      "id": "ref-3",
+      "title": "GTA Online game settings (PC Enhanced) via RDO.GG",
+      "url": "https://api.rdo.gg/tunables/gta/pcrosalt/857A6AC7E8EFCE021B585B433A25218B53955734.json",
+      "verifiedAt": "2026-12-17T10:16:15.117Z"
+    },
+    {
+      "id": "ref-4",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+      "verifiedAt": "2026-12-17T10:16:15.117Z"
+    },
+    {
+      "id": "ref-5",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
-      "verifiedAt": "2026-12-17T10:00:00.116Z"
+      "verifiedAt": "2026-12-17T10:16:15.117Z"
     }
   ]
 }
