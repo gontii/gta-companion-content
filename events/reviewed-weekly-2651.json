@@ -1,0 +1,26 @@
+[
+  {
+    "section": "challenge",
+    "entity": "Win 5 Adversary Modes",
+    "offer": "Win 5 Adversary Modes to earn GTA$200,000.",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "targetCount": 5,
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  }
+]

@@ -8,7 +8,8 @@ import week2647 from '../events/reviewed-weekly-2647.json' with { type: 'json' }
 import week2648 from '../events/reviewed-weekly-2648.json' with { type: 'json' };
 import week2649 from '../events/reviewed-weekly-2649.json' with { type: 'json' };
 import week2650 from '../events/reviewed-weekly-2650.json' with { type: 'json' };
-const corrections = [...current, ...latest, ...week2644, ...week2645, ...week2646, ...week2647, ...week2648, ...week2649, ...week2650];
+import week2651 from '../events/reviewed-weekly-2651.json' with { type: 'json' };
+const corrections = [...current, ...latest, ...week2644, ...week2645, ...week2646, ...week2647, ...week2648, ...week2649, ...week2650, ...week2651];
 const reviewed = [...previous, ...corrections];
 import { factKey, factWindow, normal } from './facts.mjs';
 
@@ -17,7 +18,8 @@ import { factKey, factWindow, normal } from './facts.mjs';
 export function supplementReviewedFacts(master, facts, now) {
   // Potwierdzona korekta wygrywa z ponowną ekstrakcją tego samego okresu.
   const active = corrections.filter(f => now >= Date.parse(factWindow(f).startsAt) && now < Date.parse(factWindow(f).expiresAt));
-  const corrected = new Set(active.map(f => factKey(f) + ':' + f.startsOn));
+  // Do not restore the superseded Dec 17 extraction after its corrected deadline.
+  const corrected = new Set([...active, ...week2651].map(f => factKey(f) + ':' + f.startsOn));
   facts = facts.filter(f => !corrected.has(factKey(f) + ':' + f.startsOn));
   // Two sources reverse this same Bail Office name. Do not publish it twice.
   facts = facts.filter(f => !(f.section === 'bonuses' && normal(f.entity) === 'bail office standard and most wanted targets' &&
