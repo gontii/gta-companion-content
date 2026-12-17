@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "issue": "2651",
+  "weekId": "2026-12-17",
+  "startsOn": "2026-12-17",
+  "endsOn": "2026-12-23",
+  "status": "active",
+  "verifiedAt": "2026-12-17T10:00:00.116Z",
+  "confirmedAt": "2026-12-17T10:00:00.116Z",
+  "startsAt": "2026-12-17T10:00:00.000Z",
+  "expiresAt": "2026-12-24T10:00:00.000Z",
+  "revision": "a1bb1e73ff8b002c77da7620e4a422a2591eabd1a0b9fc19857a0e74fdf3c368",
+  "platforms": [
+    "PC Enhanced",
+    "PS5",
+    "Xbox Series X|S"
+  ],
+  "sections": [
+    {
+      "id": "bonuses",
+      "items": [
+        {
+          "id": "pending-bonuses",
+          "name": "Bonuses details",
+          "status": "pending",
+          "offer": null,
+          "requirements": null,
+          "startsOn": null,
+          "endsOn": null,
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "rewards",
+      "items": [
+        {
+          "id": "auto-70fbd01aca3f16e5ec",
+          "name": "Maibatsu MonstroCiti",
+          "status": "confirmed",
+          "offer": "Maibatsu MonstroCiti — Free claim from Southern San Andreas Super Autos.",
+          "requirements": "Free claim from Southern San Andreas Super Autos.",
+          "startsOn": "2026-12-17",
+          "endsOn": "2027-01-06",
+          "startsAt": "2026-12-17T10:00:00.000Z",
+          "expiresAt": "2027-01-06T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discounts",
+      "items": [
+        {
+          "id": "pending-discounts",
+          "name": "Discounts details",
+          "status": "pending",
+          "offer": null,
+          "requirements": null,
+          "startsOn": null,
+          "endsOn": null,
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "items": [
+        {
+          "id": "pending-events",
+          "name": "Ongoing events details",
+          "status": "pending",
+          "offer": null,
+          "requirements": null,
+          "startsOn": null,
+          "endsOn": null,
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "gta-plus",
+      "items": [
+        {
+          "id": "auto-0c4f8e167587c98a19",
+          "name": "Karin Kuruma (Armored)",
+          "status": "confirmed",
+          "offer": "Karin Kuruma (Armored) — Free at the Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at the Vinewood Car Club.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-2496bf15204ddaa9f2",
+          "name": "Payphone Hits",
+          "status": "confirmed",
+          "offer": "Payphone Hits — 3X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 3X GTA$ & RP",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-34bac458c97e6720e8",
+          "name": "Security Contracts",
+          "status": "confirmed",
+          "offer": "Security Contracts — 2X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 2X GTA$ & RP",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-3c3716e75b689b8606",
+          "name": "Red-Nosed Costume",
+          "status": "confirmed",
+          "offer": "Red-Nosed Costume — Free wardrobe reward. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free wardrobe reward.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-50e526c61fc79ef8fa",
+          "name": "Nutcracker Costume",
+          "status": "confirmed",
+          "offer": "Nutcracker Costume — Free wardrobe reward. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free wardrobe reward.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-5f0168b6803292bddd",
+          "name": "Eclipse Towers Penthouse Suite 3",
+          "status": "confirmed",
+          "offer": "Eclipse Towers Penthouse Suite 3 — Free through Dynasty 8. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free through Dynasty 8.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-66f4d2edf6ecb398b7",
+          "name": "Benefactor LRC GT",
+          "status": "confirmed",
+          "offer": "Benefactor LRC GT — Free at the Vinewood Car Club with the limited-time Terroil livery. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at the Vinewood Car Club with the limited-time Terroil livery.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-8665d88cd85fc6b859",
+          "name": "Turquoise/Red Flip Chameleon Paint",
+          "status": "confirmed",
+          "offer": "Turquoise/Red Flip Chameleon Paint — Free at Auto Shops and mod bays. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at Auto Shops and mod bays.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-881384aaca1280fff8",
+          "name": "Anodized Blue Pearl Chameleon Wheel Paint",
+          "status": "confirmed",
+          "offer": "Anodized Blue Pearl Chameleon Wheel Paint — Free at Auto Shops and mod bays. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at Auto Shops and mod bays.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-8a6f3072333f4c3875",
+          "name": "Turquoise/Red Flip Chameleon Wheel Paint",
+          "status": "confirmed",
+          "offer": "Turquoise/Red Flip Chameleon Wheel Paint — Free at Auto Shops and mod bays. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free at Auto Shops and mod bays.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-a2a2458c165338d751",
+          "name": "Blue Camo Yeti Bomber Zipped and Cuffed Sweats",
+          "status": "confirmed",
+          "offer": "Blue Camo Yeti Bomber Zipped and Cuffed Sweats — Free clothing set. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. Free clothing set.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-a5aeffc6ed88363f22",
+          "name": "Agency Properties, Upgrades and Modifications",
+          "status": "confirmed",
+          "offer": "Agency Properties, Upgrades and Modifications — 50% off. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 50% off.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-cbf1c9d58b42dcd3ed",
+          "name": "Vinewood Car Club showroom stock",
+          "status": "confirmed",
+          "offer": "Vinewood Car Club showroom stock — 40% off other showroom vehicles. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 40% off other showroom vehicles.",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-f475099465779b604d",
+          "name": "Freemode Challenges and Events",
+          "status": "confirmed",
+          "offer": "Freemode Challenges and Events — 4X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "requirements": "Active GTA+ membership required. 4X GTA$ & RP",
+          "startsOn": "2026-12-10",
+          "endsOn": "2027-01-13",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rotations",
+      "items": [
+        {
+          "id": "pending-rotations",
+          "name": "Weekly rotations details",
+          "status": "pending",
+          "offer": null,
+          "requirements": null,
+          "startsOn": null,
+          "endsOn": null,
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+      "verifiedAt": "2026-12-17T10:00:00.116Z"
+    },
+    {
+      "id": "ref-2",
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+      "verifiedAt": "2026-12-17T10:00:00.116Z"
+    }
+  ]
+}
