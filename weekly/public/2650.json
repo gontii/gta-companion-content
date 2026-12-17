@@ -5,11 +5,11 @@
   "startsOn": "2026-12-10",
   "endsOn": "2026-12-16",
   "status": "active",
-  "verifiedAt": "2026-12-14T20:20:00.061Z",
-  "confirmedAt": "2026-12-14T20:20:00.061Z",
+  "verifiedAt": "2026-12-17T00:05:00.417Z",
+  "confirmedAt": "2026-12-17T00:05:00.417Z",
   "startsAt": "2026-12-10T10:00:00.000Z",
   "expiresAt": "2026-12-17T10:00:00.000Z",
-  "revision": "c9d8533b3694b3aedcba2164da3fe967648fb00c66a4ffeea83d241bb5d6ca16",
+  "revision": "870860641fb21106c31087625b3b4c020e200e1913705de4b7a774171f9853ed",
   "platforms": [
     "PC Enhanced",
     "PS5",
@@ -1101,6 +1101,18 @@
             "ref-5",
             "ref-2"
           ]
+        },
+        {
+          "id": "pending-gun-van-stock",
+          "name": "Other Gun Van stock and discounts",
+          "status": "pending",
+          "offer": null,
+          "requirements": null,
+          "startsOn": null,
+          "endsOn": null,
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": []
         }
       ]
     }
@@ -1110,49 +1122,49 @@
       "id": "ref-1",
       "title": "GTA Boss",
       "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
-      "verifiedAt": "2026-12-14T20:20:00.061Z"
+      "verifiedAt": "2026-12-17T00:05:00.417Z"
     },
     {
       "id": "ref-2",
       "title": "IGrandTheftAuto",
       "url": "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-10-16-2026",
-      "verifiedAt": "2026-12-14T20:20:00.061Z"
+      "verifiedAt": "2026-12-17T00:05:00.417Z"
     },
     {
       "id": "ref-3",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/39985174okk573/bag-3x-gta-and-rp-on-drift-and-drag-races-ahead-of-next-week-s-big-gta",
-      "verifiedAt": "2026-12-14T20:20:00.061Z"
+      "verifiedAt": "2026-12-17T00:05:00.417Z"
     },
     {
       "id": "ref-4",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
-      "verifiedAt": "2026-12-14T20:20:00.061Z"
+      "verifiedAt": "2026-12-17T00:05:00.417Z"
     },
     {
       "id": "ref-5",
       "title": "GTABase",
       "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-10-16-aviation-week-bonuses-discounts",
-      "verifiedAt": "2026-12-14T20:20:00.061Z"
+      "verifiedAt": "2026-12-17T00:05:00.417Z"
     },
     {
       "id": "ref-6",
       "title": "r/gtaonline",
       "url": "https://www.reddit.com/r/gtaonline/comments/1ygzu1q/weekly_bonuses_and_discounts_december_10th_to/",
-      "verifiedAt": "2026-12-14T20:20:00.061Z"
+      "verifiedAt": "2026-12-17T00:05:00.417Z"
     },
     {
       "id": "ref-7",
       "title": "Source",
       "url": "https://gta.guide/article/aviation-week-2026",
-      "verifiedAt": "2026-12-14T20:20:00.061Z"
+      "verifiedAt": "2026-12-17T00:05:00.417Z"
     },
     {
       "id": "ref-8",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
-      "verifiedAt": "2026-12-14T20:20:00.061Z"
+      "verifiedAt": "2026-12-17T00:05:00.417Z"
     }
   ]
 }

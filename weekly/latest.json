@@ -276,7 +276,7 @@
     {
       "id": "bonuses",
       "title": "Best bonuses",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-236afebee55ac03c20",
@@ -442,7 +442,7 @@
     {
       "id": "challenge",
       "title": "Weekly challenge",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-9de7820328161f4802",
@@ -516,7 +516,7 @@
     {
       "id": "discounts",
       "title": "Discounts & Offers",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-001811bd0295cd5de9",
@@ -685,7 +685,7 @@
     {
       "id": "gun-van",
       "title": "Gun Van",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-11a7f63585d689f2f0",
@@ -1133,7 +1133,7 @@
     {
       "id": "other",
       "title": "Other weekly items",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-1b61a9f6bedf988eca",
@@ -1392,7 +1392,7 @@
     {
       "id": "gta-plus",
       "title": "GTA+ benefits",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-0c4f8e167587c98a19",
@@ -1756,14 +1756,8 @@
     }
   ],
   "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
-  "nextBoundaryAt": "2026-12-17T10:00:00.000Z",
   "completeness": "partial",
-  "missingAreas": [
-    "rewards"
-  ],
-  "resolvedAreas": 10,
-  "requiredAreas": 11,
-  "completenessNote": "Partial weekly update 2026-12-10: 10/11 areas. Missing: rewards.",
-  "revision": "c9d8533b3694b3aedcba2164da3fe967648fb00c66a4ffeea83d241bb5d6ca16",
-  "generatedAt": "2026-12-14T20:20:00.061Z"
+  "nextBoundaryAt": "2026-12-17T10:00:00.000Z",
+  "revision": "870860641fb21106c31087625b3b4c020e200e1913705de4b7a774171f9853ed",
+  "generatedAt": "2026-12-17T00:05:00.417Z"
 }
