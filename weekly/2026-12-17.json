@@ -9,7 +9,7 @@
   "precision": "date",
   "timingConfidence": "estimated",
   "quickTake": [
-    "Win 5 Adversary Modes — Win 5 Adversary Modes.",
+    "Win 5 Adversary Modes — Win 5 Adversary Modes to earn GTA$200,000.",
     "Maibatsu MonstroCiti — Free claim from Southern San Andreas Super Autos.",
     "Nagasaki Shinobi — Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
     "Ubermacht SC1 — Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1."
@@ -17,20 +17,32 @@
   "quickTakeEntries": [
     {
       "id": "weekly-objective-39",
-      "label": "Win 5 Adversary Modes — Win 5 Adversary Modes.",
+      "label": "Win 5 Adversary Modes — Win 5 Adversary Modes to earn GTA$200,000.",
       "factKey": "challenge:win 5 adversary modes:all:all",
       "startsAt": "2026-12-17T10:00:00.000Z",
-      "expiresAt": "2026-12-24T10:00:00.000Z",
+      "expiresAt": "2026-12-22T23:00:00.000Z",
       "originalZone": "Europe/Warsaw",
       "precision": "date",
       "timingConfidence": "estimated",
+      "windowPolicy": "independent",
       "confidence": "corroborated",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "gtabase",
+          "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+          "scope": "weekly"
+        },
+        {
+          "kind": "intel",
+          "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+          "scope": "weekly"
+        }
+      ],
       "entity": "Win 5 Adversary Modes",
-      "offer": "Win 5 Adversary Modes.",
+      "offer": "Win 5 Adversary Modes to earn GTA$200,000.",
       "eligibility": "all",
       "platform": "all",
-      "sourceUrl": "https://api.rdo.gg/tunables/gta/ps5/61580602EBB8BB5477A50A1F850C6901CE47E4A0.json",
+      "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
       "targetCount": 5,
       "itemIds": [
         "weekly-objective-39"
@@ -107,20 +119,32 @@
   "beginnerPath": [
     {
       "id": "bp-weekly-objective-39",
-      "label": "Win 5 Adversary Modes — Win 5 Adversary Modes.",
+      "label": "Win 5 Adversary Modes — Win 5 Adversary Modes to earn GTA$200,000.",
       "factKey": "challenge:win 5 adversary modes:all:all",
       "startsAt": "2026-12-17T10:00:00.000Z",
-      "expiresAt": "2026-12-24T10:00:00.000Z",
+      "expiresAt": "2026-12-22T23:00:00.000Z",
       "originalZone": "Europe/Warsaw",
       "precision": "date",
       "timingConfidence": "estimated",
+      "windowPolicy": "independent",
       "confidence": "corroborated",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "gtabase",
+          "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+          "scope": "weekly"
+        },
+        {
+          "kind": "intel",
+          "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+          "scope": "weekly"
+        }
+      ],
       "entity": "Win 5 Adversary Modes",
-      "offer": "Win 5 Adversary Modes.",
+      "offer": "Win 5 Adversary Modes to earn GTA$200,000.",
       "eligibility": "all",
       "platform": "all",
-      "sourceUrl": "https://api.rdo.gg/tunables/gta/ps5/61580602EBB8BB5477A50A1F850C6901CE47E4A0.json",
+      "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
       "targetCount": 5,
       "itemIds": [
         "weekly-objective-39"
@@ -244,20 +268,32 @@
       "items": [
         {
           "id": "weekly-objective-39",
-          "label": "Win 5 Adversary Modes — Win 5 Adversary Modes.",
+          "label": "Win 5 Adversary Modes — Win 5 Adversary Modes to earn GTA$200,000.",
           "factKey": "challenge:win 5 adversary modes:all:all",
           "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-24T10:00:00.000Z",
+          "expiresAt": "2026-12-22T23:00:00.000Z",
           "originalZone": "Europe/Warsaw",
           "precision": "date",
           "timingConfidence": "estimated",
+          "windowPolicy": "independent",
           "confidence": "corroborated",
-          "sources": [],
+          "sources": [
+            {
+              "kind": "gtabase",
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+              "scope": "weekly"
+            },
+            {
+              "kind": "intel",
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+              "scope": "weekly"
+            }
+          ],
           "entity": "Win 5 Adversary Modes",
-          "offer": "Win 5 Adversary Modes.",
+          "offer": "Win 5 Adversary Modes to earn GTA$200,000.",
           "eligibility": "all",
           "platform": "all",
-          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2651#sources",
+          "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
           "targetCount": 5,
           "progressGroup": "extra"
         }
@@ -700,6 +736,16 @@
   ],
   "sources": [
     {
+      "kind": "gtabase",
+      "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+      "scope": "weekly"
+    },
+    {
+      "kind": "intel",
+      "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+      "scope": "weekly"
+    },
+    {
       "kind": "rockstar",
       "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
       "scope": "weekly"
@@ -710,8 +756,8 @@
       "scope": "membership"
     }
   ],
-  "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
-  "nextBoundaryAt": "2026-12-24T10:00:00.000Z",
+  "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+  "nextBoundaryAt": "2026-12-22T23:00:00.000Z",
   "completeness": "partial",
   "missingAreas": [
     "bonuses",
@@ -724,6 +770,6 @@
   "resolvedAreas": 5,
   "requiredAreas": 11,
   "completenessNote": "Partial weekly update 2026-12-17: 5/11 areas. Missing: bonuses, discounts, gun-van-stock, gun-van-discounts, gun-van-gta-plus, other.",
-  "revision": "dba58cdc7f0ba0419913a0dbb4a2544209b53d04a1f0ff5e8fc526165c47e078",
-  "generatedAt": "2026-12-17T10:16:15.117Z"
+  "revision": "5fc46f15dc7cf9e7a37bf2281272a2e245e68f580b0390885294254823ddb34a",
+  "generatedAt": "2026-12-17T21:35:00.899Z"
 }

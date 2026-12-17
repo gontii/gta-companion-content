@@ -5,11 +5,11 @@
   "startsOn": "2026-12-17",
   "endsOn": "2026-12-23",
   "status": "active",
-  "verifiedAt": "2026-12-17T10:16:15.117Z",
-  "confirmedAt": "2026-12-17T10:16:15.117Z",
+  "verifiedAt": "2026-12-17T21:35:00.899Z",
+  "confirmedAt": "2026-12-17T21:35:00.899Z",
   "startsAt": "2026-12-17T10:00:00.000Z",
   "expiresAt": "2026-12-24T10:00:00.000Z",
-  "revision": "dba58cdc7f0ba0419913a0dbb4a2544209b53d04a1f0ff5e8fc526165c47e078",
+  "revision": "5fc46f15dc7cf9e7a37bf2281272a2e245e68f580b0390885294254823ddb34a",
   "platforms": [
     "PC Enhanced",
     "PS5",
@@ -40,19 +40,18 @@
           "id": "weekly-objective-39",
           "name": "Win 5 Adversary Modes",
           "status": "confirmed",
-          "offer": "Win 5 Adversary Modes — Win 5 Adversary Modes.",
-          "requirements": "Win 5 Adversary Modes.",
+          "offer": "Win 5 Adversary Modes — Win 5 Adversary Modes to earn GTA$200,000.",
+          "requirements": "Win 5 Adversary Modes to earn GTA$200,000.",
           "startsOn": "2026-12-17",
-          "endsOn": "2026-12-23",
+          "endsOn": "2026-12-22",
           "targetCount": 5,
           "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-24T10:00:00.000Z",
+          "expiresAt": "2026-12-22T23:00:00.000Z",
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
             "ref-1",
-            "ref-2",
-            "ref-3"
+            "ref-2"
           ]
         },
         {
@@ -68,7 +67,7 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-4"
+            "ref-3"
           ]
         },
         {
@@ -84,9 +83,9 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-1",
-            "ref-2",
-            "ref-3"
+            "ref-4",
+            "ref-5",
+            "ref-6"
           ]
         },
         {
@@ -102,9 +101,9 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-1",
-            "ref-2",
-            "ref-3"
+            "ref-4",
+            "ref-5",
+            "ref-6"
           ]
         }
       ]
@@ -159,7 +158,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-5"
+            "ref-7"
           ]
         },
         {
@@ -175,7 +174,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-5"
+            "ref-7"
           ]
         },
         {
@@ -191,7 +190,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-5"
+            "ref-7"
           ]
         },
         {
@@ -207,7 +206,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-5"
+            "ref-7"
           ]
         },
         {
@@ -223,7 +222,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-5"
+            "ref-7"
           ]
         },
         {
@@ -239,7 +238,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-5"
+            "ref-7"
           ]
         },
         {
@@ -255,7 +254,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-5"
+            "ref-7"
           ]
         },
         {
@@ -271,7 +270,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-5"
+            "ref-7"
           ]
         },
         {
@@ -287,7 +286,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-5"
+            "ref-7"
           ]
         },
         {
@@ -303,7 +302,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-5"
+            "ref-7"
           ]
         },
         {
@@ -319,7 +318,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-5"
+            "ref-7"
           ]
         },
         {
@@ -335,7 +334,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-5"
+            "ref-7"
           ]
         },
         {
@@ -351,7 +350,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-5"
+            "ref-7"
           ]
         },
         {
@@ -367,7 +366,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-5"
+            "ref-7"
           ]
         }
       ]
@@ -393,33 +392,45 @@
   "sources": [
     {
       "id": "ref-1",
-      "title": "GTA Online game settings (PS5) via RDO.GG",
-      "url": "https://api.rdo.gg/tunables/gta/ps5/61580602EBB8BB5477A50A1F850C6901CE47E4A0.json",
-      "verifiedAt": "2026-12-17T10:16:15.117Z"
+      "title": "GTABase",
+      "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+      "verifiedAt": "2026-12-17T21:35:00.899Z"
     },
     {
       "id": "ref-2",
-      "title": "GTA Online game settings (Xbox Series X|S) via RDO.GG",
-      "url": "https://api.rdo.gg/tunables/gta/xboxsx/1AF87F101A580AB72C05311CB0D61827F9AB2353.json",
-      "verifiedAt": "2026-12-17T10:16:15.117Z"
+      "title": "RockstarINTEL",
+      "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+      "verifiedAt": "2026-12-17T21:35:00.899Z"
     },
     {
       "id": "ref-3",
-      "title": "GTA Online game settings (PC Enhanced) via RDO.GG",
-      "url": "https://api.rdo.gg/tunables/gta/pcrosalt/857A6AC7E8EFCE021B585B433A25218B53955734.json",
-      "verifiedAt": "2026-12-17T10:16:15.117Z"
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+      "verifiedAt": "2026-12-17T21:35:00.899Z"
     },
     {
       "id": "ref-4",
-      "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
-      "verifiedAt": "2026-12-17T10:16:15.117Z"
+      "title": "GTA Online game settings (PS5) via RDO.GG",
+      "url": "https://api.rdo.gg/tunables/gta/ps5/61580602EBB8BB5477A50A1F850C6901CE47E4A0.json",
+      "verifiedAt": "2026-12-17T21:35:00.899Z"
     },
     {
       "id": "ref-5",
+      "title": "GTA Online game settings (Xbox Series X|S) via RDO.GG",
+      "url": "https://api.rdo.gg/tunables/gta/xboxsx/1AF87F101A580AB72C05311CB0D61827F9AB2353.json",
+      "verifiedAt": "2026-12-17T21:35:00.899Z"
+    },
+    {
+      "id": "ref-6",
+      "title": "GTA Online game settings (PC Enhanced) via RDO.GG",
+      "url": "https://api.rdo.gg/tunables/gta/pcrosalt/857A6AC7E8EFCE021B585B433A25218B53955734.json",
+      "verifiedAt": "2026-12-17T21:35:00.899Z"
+    },
+    {
+      "id": "ref-7",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
-      "verifiedAt": "2026-12-17T10:16:15.117Z"
+      "verifiedAt": "2026-12-17T21:35:00.899Z"
     }
   ]
 }
