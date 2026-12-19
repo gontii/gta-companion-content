@@ -36,3 +36,24 @@ test('2651 reviewed challenge keeps progress, ends Dec 22 and cannot reappear fr
   const repeated = await mergeFacts(updated, supplementReviewedFacts(updated, [stale, monstro], cutoff), cutoff);
   assert.equal(items(projectContent(repeated, cutoff), 'challenge').length, 0);
 });
+
+import { inspectSectionCoverage } from '../scripts/section-coverage.mjs';
+import { validateSnapshot } from '../scripts/facts.mjs';
+import { readFileSync } from 'node:fs';
+
+test('2651: uzupełnienia pokrywają 11 obszarów i zachowują uprawnienia Gun Van', async () => {
+  const now = Date.parse('2026-12-19T16:00:00Z');
+  const base = JSON.parse(readFileSync(new URL('../weekly/2026-12-17.json', import.meta.url)));
+  const facts = supplementReviewedFacts(base, [], now);
+  const updated = await mergeFacts(base, facts, now);
+  validateSnapshot(updated);
+  const view = compatibleAppSnapshot(projectContent(updated, now));
+  const coverage = inspectSectionCoverage(view, null, now, '2026-12-17', Date.parse('2026-12-17T10:00:00Z'));
+  assert.deepEqual(coverage.unresolved, []);
+  const gun = view.sections.find(s => s.id === 'gun-van').items;
+  assert.ok(gun.some(i => i.eligibility === 'gta-plus' && /Railgun/.test(i.label) && /FREE/.test(i.offer)));
+  assert.ok(!gun.some(i => i.eligibility === 'all' && /Railgun/.test(i.label) && /FREE/.test(i.offer)));
+  assert.ok(facts.filter(f => f.startsOn === '2026-12-17').every(f =>
+    (f.confidence === 'official' && f.sources.some(s => s.kind === 'rockstar')) ||
+    new Set(f.sources.map(s => s.kind)).size >= 2));
+});

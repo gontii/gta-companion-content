@@ -22,5 +22,971 @@
       }
     ],
     "confidence": "corroborated"
+  },
+  {
+    "section": "bonuses",
+    "entity": "Pizza Deliveries",
+    "offer": "5X GTA$ & RP",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "bonuses",
+    "entity": "Snowball Deathmatches",
+    "offer": "3X GTA$ & RP",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "bonuses",
+    "entity": "Cocaine Sell Missions",
+    "offer": "2X GTA$ & RP",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "bonuses",
+    "entity": "Street Dealers",
+    "offer": "2X GTA$",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "BF Dune FAV",
+    "offer": "30% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Classique Broadway",
+    "offer": "30% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Declasse Drift Yosemite",
+    "offer": "30% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Declasse Tulip M-100",
+    "offer": "30% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Grotti Turismo Classic",
+    "offer": "30% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "HVY Nightshark",
+    "offer": "30% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Invetero Coquette D1",
+    "offer": "30% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Maxwell Vagrant",
+    "offer": "30% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Ocelot Ardent",
+    "offer": "30% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Pegassi Tempesta",
+    "offer": "30% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Pfister Neon",
+    "offer": "30% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Schyster Deviant",
+    "offer": "30% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Übermacht Revolter",
+    "offer": "30% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Vapid Trophy Truck",
+    "offer": "30% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "Vapid Winky",
+    "offer": "30% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "discounts",
+    "entity": "HSW Upgrades",
+    "offer": "40% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ymjtse/weekly_bonuses_and_discounts_december_17th_to/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Candy Cane",
+    "offer": "FREE at the Gun Van",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Snowball Launcher",
+    "offer": "FREE at the Gun Van",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Firework Launcher",
+    "offer": "FREE at the Gun Van",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "El Strickler",
+    "offer": "10% off at the Gun Van",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "holdtoreset",
+        "url": "https://holdtoreset.com/gta-online-weekly-reset/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "El Strickler",
+    "offer": "FREE at the Gun Van for GTA+ members",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "gta-plus",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Stun Gun",
+    "offer": "10% off at the Gun Van",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "holdtoreset",
+        "url": "https://holdtoreset.com/gta-online-weekly-reset/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Stun Gun",
+    "offer": "FREE at the Gun Van for GTA+ members",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "gta-plus",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Railgun",
+    "offer": "10% off at the Gun Van",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "holdtoreset",
+        "url": "https://holdtoreset.com/gta-online-weekly-reset/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Railgun",
+    "offer": "FREE at the Gun Van for GTA+ members",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "gta-plus",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Unholy Hellbringer",
+    "offer": "10% off at the Gun Van",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "holdtoreset",
+        "url": "https://holdtoreset.com/gta-online-weekly-reset/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Unholy Hellbringer",
+    "offer": "FREE at the Gun Van for GTA+ members",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "gta-plus",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Up-n-Atomizer",
+    "offer": "10% off at the Gun Van",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "holdtoreset",
+        "url": "https://holdtoreset.com/gta-online-weekly-reset/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Up-n-Atomizer",
+    "offer": "FREE at the Gun Van for GTA+ members",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "gta-plus",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Sticky Bombs",
+    "offer": "10% off at the Gun Van",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "holdtoreset",
+        "url": "https://holdtoreset.com/gta-online-weekly-reset/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Sticky Bombs",
+    "offer": "FREE at the Gun Van for GTA+ members",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "gta-plus",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Molotovs",
+    "offer": "10% off at the Gun Van",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "holdtoreset",
+        "url": "https://holdtoreset.com/gta-online-weekly-reset/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Molotovs",
+    "offer": "FREE at the Gun Van for GTA+ members",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "gta-plus",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Tear Gas",
+    "offer": "10% off at the Gun Van",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      },
+      {
+        "kind": "holdtoreset",
+        "url": "https://holdtoreset.com/gta-online-weekly-reset/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "gun-van",
+    "entity": "Tear Gas",
+    "offer": "FREE at the Gun Van for GTA+ members",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "gta-plus",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "Elysian Island",
+    "offer": "Time Trial",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ymjtse/weekly_bonuses_and_discounts_december_17th_to/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "Crossing Paths",
+    "offer": "Premium Race",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "reddit",
+        "url": "https://www.reddit.com/r/gtaonline/comments/1ymjtse/weekly_bonuses_and_discounts_december_17th_to/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "The Cargo Ship Robbery",
+    "offer": "Claim the Överflöd Autarch with an LS Pounders plate at the Salvage Yard.",
+    "startsOn": "2026-12-17",
+    "endsOn": "2026-12-22",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "gtabase",
+        "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+        "scope": "weekly"
+      },
+      {
+        "kind": "intel",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+        "scope": "weekly"
+      }
+    ],
+    "confidence": "corroborated"
   }
 ]
