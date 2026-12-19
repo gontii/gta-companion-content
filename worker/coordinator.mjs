@@ -1,3 +1,4 @@
+import { scheduleSources } from '../scripts/section-retry.mjs';
 import { createBundle } from '../scripts/publication-bundle.mjs';
 import { rebuildWeeklyLocations } from '../scripts/weekly-locations.mjs';
 import { collectSectionEvidence, inspectSectionCoverage, stampCompleteness, AREA_LABELS } from '../scripts/section-coverage.mjs';
@@ -381,8 +382,7 @@ export class PublicationEngine {
       state.pending = true;
       state.incidents = [{ key: 'updater-error', reason: state.lastError, since: state.lastAttemptAt }];
     } finally {
-      state.nextCheck = nextCheck(now, state.events || [], !!state.pending);
-      if (state.pending) state.nextCheck.at = Math.min(state.nextCheck.at, now + 15 * MINUTE);
+      state.nextCheck = scheduleSources(now, nextCheck(now, state.events || [], !!state.pending), state);
       // Re-project and confirm the publication on a natural alarm at least every
       // 15 minutes. Source checks retain their separate budgeted schedule.
       nextAt = Math.min(state.nextCheck.at, now + 15 * MINUTE);
