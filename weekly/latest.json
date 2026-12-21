@@ -1270,6 +1270,37 @@
           "progressGroup": "none"
         },
         {
+          "id": "auto-7b28067bf63aea87d8",
+          "label": "Widowmaker — In stock",
+          "factKey": "gun-van:widowmaker:all:all",
+          "startsAt": "2026-12-17T10:00:00.000Z",
+          "expiresAt": "2026-12-22T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-16"
+            },
+            {
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+              "kind": "gtabase",
+              "scope": "weekly",
+              "publishedOn": "2026-12-16"
+            }
+          ],
+          "entity": "Widowmaker",
+          "offer": "In stock",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+          "progressGroup": "none"
+        },
+        {
           "id": "auto-7b560b042f42c1d5f9",
           "label": "Stun Gun — 10% off at the Gun Van",
           "factKey": "gun-van:stun gun:all:all",
@@ -2051,6 +2082,6 @@
   "resolvedAreas": 11,
   "requiredAreas": 11,
   "completenessNote": "Weekly update 2026-12-17: 11/11 required areas confirmed or explicitly absent.",
-  "revision": "e98f0251fd11ef299a1fd5fb728b9014c8d76bd13ec548274301d89337a30c45",
-  "generatedAt": "2026-12-19T16:37:10.584Z"
+  "revision": "0f9af6117c007015531050db0bf74c0e2df01106fb5ea345e9decf92cc63ad84",
+  "generatedAt": "2026-12-21T19:05:00.270Z"
 }

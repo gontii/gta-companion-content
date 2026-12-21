@@ -5,11 +5,11 @@
   "startsOn": "2026-12-17",
   "endsOn": "2026-12-23",
   "status": "active",
-  "verifiedAt": "2026-12-19T16:37:10.584Z",
-  "confirmedAt": "2026-12-19T16:37:10.584Z",
+  "verifiedAt": "2026-12-21T19:05:00.270Z",
+  "confirmedAt": "2026-12-21T19:05:00.270Z",
   "startsAt": "2026-12-17T10:00:00.000Z",
   "expiresAt": "2026-12-24T10:00:00.000Z",
-  "revision": "e98f0251fd11ef299a1fd5fb728b9014c8d76bd13ec548274301d89337a30c45",
+  "revision": "0f9af6117c007015531050db0bf74c0e2df01106fb5ea345e9decf92cc63ad84",
   "platforms": [
     "PC Enhanced",
     "PS5",
@@ -951,6 +951,23 @@
           ]
         },
         {
+          "id": "auto-7b28067bf63aea87d8",
+          "name": "Widowmaker",
+          "status": "confirmed",
+          "offer": "Widowmaker — In stock",
+          "requirements": "In stock",
+          "startsOn": "2026-12-17",
+          "endsOn": "2026-12-22",
+          "startsAt": "2026-12-17T10:00:00.000Z",
+          "expiresAt": "2026-12-22T23:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-2",
+            "ref-1"
+          ]
+        },
+        {
           "id": "auto-7b560b042f42c1d5f9",
           "name": "Stun Gun",
           "status": "confirmed",
@@ -1060,55 +1077,55 @@
       "id": "ref-1",
       "title": "GTABase",
       "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
-      "verifiedAt": "2026-12-19T16:37:10.584Z"
+      "verifiedAt": "2026-12-21T19:05:00.270Z"
     },
     {
       "id": "ref-2",
       "title": "RockstarINTEL",
       "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
-      "verifiedAt": "2026-12-19T16:37:10.584Z"
+      "verifiedAt": "2026-12-21T19:05:00.270Z"
     },
     {
       "id": "ref-3",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
-      "verifiedAt": "2026-12-19T16:37:10.584Z"
+      "verifiedAt": "2026-12-21T19:05:00.270Z"
     },
     {
       "id": "ref-4",
       "title": "GTA Online game settings (PS5) via RDO.GG",
       "url": "https://api.rdo.gg/tunables/gta/ps5/61580602EBB8BB5477A50A1F850C6901CE47E4A0.json",
-      "verifiedAt": "2026-12-19T16:37:10.584Z"
+      "verifiedAt": "2026-12-21T19:05:00.270Z"
     },
     {
       "id": "ref-5",
       "title": "GTA Online game settings (Xbox Series X|S) via RDO.GG",
       "url": "https://api.rdo.gg/tunables/gta/xboxsx/1AF87F101A580AB72C05311CB0D61827F9AB2353.json",
-      "verifiedAt": "2026-12-19T16:37:10.584Z"
+      "verifiedAt": "2026-12-21T19:05:00.270Z"
     },
     {
       "id": "ref-6",
       "title": "GTA Online game settings (PC Enhanced) via RDO.GG",
       "url": "https://api.rdo.gg/tunables/gta/pcrosalt/857A6AC7E8EFCE021B585B433A25218B53955734.json",
-      "verifiedAt": "2026-12-19T16:37:10.584Z"
+      "verifiedAt": "2026-12-21T19:05:00.270Z"
     },
     {
       "id": "ref-7",
       "title": "r/gtaonline",
       "url": "https://www.reddit.com/r/gtaonline/comments/1ymjtse/weekly_bonuses_and_discounts_december_17th_to/",
-      "verifiedAt": "2026-12-19T16:37:10.584Z"
+      "verifiedAt": "2026-12-21T19:05:00.270Z"
     },
     {
       "id": "ref-8",
       "title": "Source",
       "url": "https://holdtoreset.com/gta-online-weekly-reset/",
-      "verifiedAt": "2026-12-19T16:37:10.584Z"
+      "verifiedAt": "2026-12-21T19:05:00.270Z"
     },
     {
       "id": "ref-9",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
-      "verifiedAt": "2026-12-19T16:37:10.584Z"
+      "verifiedAt": "2026-12-21T19:05:00.270Z"
     }
   ]
 }
