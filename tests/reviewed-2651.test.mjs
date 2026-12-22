@@ -57,3 +57,34 @@ test('2651: uzupełnienia pokrywają 11 obszarów i zachowują uprawnienia Gun V
     (f.confidence === 'official' && f.sources.some(s => s.kind === 'rockstar')) ||
     new Set(f.sources.map(s => s.kind)).size >= 2));
 });
+
+test('2651: każda oferta ma właściwy mnożnik i obie granice, także po ponowieniu ekstrakcji', async () => {
+  const startsAt = '2026-12-17T10:00:00.000Z';
+  const expiresAt = '2026-12-22T23:00:00.000Z';
+  const expected = [
+    ['Cocaine Sell Missions', '2X GTA$ & RP'],
+    ['Pizza Deliveries', '5X GTA$ & RP'],
+    ['Snowball Deathmatches', '3X GTA$ & RP'],
+    ['Street Dealers', '2X GTA$'],
+  ].map(([entity, offer]) => ({ entity, offer, eligibility: 'all', platform: 'all', startsAt, expiresAt }));
+  const start = Date.parse(startsAt), end = Date.parse(expiresAt);
+  const facts = supplementReviewedFacts(null, [], start).filter(f => f.section === 'bonuses');
+  assert.equal(facts.length, expected.length);
+  for (const f of facts) {
+    assert.equal(f.startsOn, '2026-12-17');
+    assert.equal(f.endsOn, '2026-12-22');
+  }
+  const stale = facts.map(f => ({ ...f, endsOn: '2026-12-23' }));
+  const master = await mergeFacts(null, supplementReviewedFacts(null, stale, start), start);
+  const bonuses = (snapshot, at) => projectContent(snapshot, at).sections.find(s => s.id === 'bonuses').items
+    .map(({entity, offer, eligibility, platform, startsAt, expiresAt}) =>
+      ({entity, offer, eligibility, platform, startsAt, expiresAt}))
+    .sort((a,b) => a.entity.localeCompare(b.entity));
+  assert.deepEqual(bonuses(master, start - 1000), []);
+  for (const at of [start, end - 1000]) assert.deepEqual(bonuses(master, at), expected);
+  for (const at of [end, end + 1000]) {
+    assert.deepEqual(bonuses(master, at), []);
+    const repeated = await mergeFacts(master, supplementReviewedFacts(master, stale, at), at);
+    assert.deepEqual(bonuses(repeated, at), []);
+  }
+});
