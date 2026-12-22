@@ -5,11 +5,11 @@
   "startsOn": "2026-12-17",
   "endsOn": "2026-12-23",
   "status": "active",
-  "verifiedAt": "2026-12-21T19:05:00.270Z",
-  "confirmedAt": "2026-12-21T19:05:00.270Z",
+  "verifiedAt": "2026-12-22T23:00:00.090Z",
+  "confirmedAt": "2026-12-22T23:00:00.090Z",
   "startsAt": "2026-12-17T10:00:00.000Z",
   "expiresAt": "2026-12-24T10:00:00.000Z",
-  "revision": "0f9af6117c007015531050db0bf74c0e2df01106fb5ea345e9decf92cc63ad84",
+  "revision": "671281cbde37be3f0713b0992a03e4cd559fa0926395b52b9deba9ebf524813c",
   "platforms": [
     "PC Enhanced",
     "PS5",
@@ -20,96 +20,22 @@
       "id": "bonuses",
       "items": [
         {
-          "id": "auto-0cace1de4be81c4632",
-          "name": "Street Dealers",
-          "status": "confirmed",
-          "offer": "Street Dealers — 2X GTA$",
-          "requirements": "2X GTA$",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
+          "id": "pending-bonuses",
+          "name": "Bonuses details",
+          "status": "pending",
+          "offer": null,
+          "requirements": null,
+          "startsOn": null,
+          "endsOn": null,
           "claim": null,
           "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-1148a498283557bcff",
-          "name": "Pizza Deliveries",
-          "status": "confirmed",
-          "offer": "Pizza Deliveries — 5X GTA$ & RP",
-          "requirements": "5X GTA$ & RP",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-3e78a86b370b27cf53",
-          "name": "Snowball Deathmatches",
-          "status": "confirmed",
-          "offer": "Snowball Deathmatches — 3X GTA$ & RP",
-          "requirements": "3X GTA$ & RP",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-a512fa340eb8411a74",
-          "name": "Cocaine Sell Missions",
-          "status": "confirmed",
-          "offer": "Cocaine Sell Missions — 2X GTA$ & RP",
-          "requirements": "2X GTA$ & RP",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
+          "sourceIds": []
         }
       ]
     },
     {
       "id": "rewards",
       "items": [
-        {
-          "id": "weekly-objective-39",
-          "name": "Win 5 Adversary Modes",
-          "status": "confirmed",
-          "offer": "Win 5 Adversary Modes — Win 5 Adversary Modes to earn GTA$200,000.",
-          "requirements": "Win 5 Adversary Modes to earn GTA$200,000.",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "targetCount": 5,
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
         {
           "id": "auto-70fbd01aca3f16e5ec",
           "name": "Maibatsu MonstroCiti",
@@ -123,7 +49,7 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-3"
+            "ref-1"
           ]
         },
         {
@@ -139,9 +65,9 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-4",
-            "ref-5",
-            "ref-6"
+            "ref-2",
+            "ref-3",
+            "ref-4"
           ]
         },
         {
@@ -157,9 +83,9 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-4",
-            "ref-5",
-            "ref-6"
+            "ref-2",
+            "ref-3",
+            "ref-4"
           ]
         }
       ]
@@ -168,276 +94,16 @@
       "id": "discounts",
       "items": [
         {
-          "id": "auto-0d4cd642ba2204ba33",
-          "name": "Schyster Deviant",
-          "status": "confirmed",
-          "offer": "Schyster Deviant — 30% off",
-          "requirements": "30% off",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
+          "id": "pending-discounts",
+          "name": "Discounts details",
+          "status": "pending",
+          "offer": null,
+          "requirements": null,
+          "startsOn": null,
+          "endsOn": null,
           "claim": null,
           "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-1c76dcf963574af975",
-          "name": "BF Dune FAV",
-          "status": "confirmed",
-          "offer": "BF Dune FAV — 30% off",
-          "requirements": "30% off",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-299994963d3ba4da03",
-          "name": "Invetero Coquette D1",
-          "status": "confirmed",
-          "offer": "Invetero Coquette D1 — 30% off",
-          "requirements": "30% off",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-2fea13796c628d2638",
-          "name": "Pfister Neon",
-          "status": "confirmed",
-          "offer": "Pfister Neon — 30% off",
-          "requirements": "30% off",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-381e63d4f2a4129ead",
-          "name": "Ocelot Ardent",
-          "status": "confirmed",
-          "offer": "Ocelot Ardent — 30% off",
-          "requirements": "30% off",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-4a96ece2623d11f84e",
-          "name": "Maxwell Vagrant",
-          "status": "confirmed",
-          "offer": "Maxwell Vagrant — 30% off",
-          "requirements": "30% off",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-4bd48719d36caff244",
-          "name": "Declasse Tulip M-100",
-          "status": "confirmed",
-          "offer": "Declasse Tulip M-100 — 30% off",
-          "requirements": "30% off",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-5588df8748bab53c5b",
-          "name": "Grotti Turismo Classic",
-          "status": "confirmed",
-          "offer": "Grotti Turismo Classic — 30% off",
-          "requirements": "30% off",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-5afa215ba7f3f91865",
-          "name": "Vapid Trophy Truck",
-          "status": "confirmed",
-          "offer": "Vapid Trophy Truck — 30% off",
-          "requirements": "30% off",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-76bfc004346fa48980",
-          "name": "HSW Upgrades",
-          "status": "confirmed",
-          "offer": "HSW Upgrades — 40% off (PS5, Xbox Series X|S, PC Enhanced)",
-          "requirements": "40% off",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-2",
-            "ref-7"
-          ]
-        },
-        {
-          "id": "auto-7deee0a785c85a5766",
-          "name": "Vapid Winky",
-          "status": "confirmed",
-          "offer": "Vapid Winky — 30% off",
-          "requirements": "30% off",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-aeaadf36d884cfe79e",
-          "name": "Pegassi Tempesta",
-          "status": "confirmed",
-          "offer": "Pegassi Tempesta — 30% off",
-          "requirements": "30% off",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-b2e83730fac97ef74f",
-          "name": "Classique Broadway",
-          "status": "confirmed",
-          "offer": "Classique Broadway — 30% off",
-          "requirements": "30% off",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-bc66d709712110602e",
-          "name": "Übermacht Revolter",
-          "status": "confirmed",
-          "offer": "Übermacht Revolter — 30% off",
-          "requirements": "30% off",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-fb47c81d80b3e63e92",
-          "name": "Declasse Drift Yosemite",
-          "status": "confirmed",
-          "offer": "Declasse Drift Yosemite — 30% off",
-          "requirements": "30% off",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-ff802acdb2759d4f57",
-          "name": "HVY Nightshark",
-          "status": "confirmed",
-          "offer": "HVY Nightshark — 30% off",
-          "requirements": "30% off",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
+          "sourceIds": []
         }
       ]
     },
@@ -445,197 +111,22 @@
       "id": "events",
       "items": [
         {
-          "id": "auto-31a4d595ea2d46e03f",
-          "name": "The Cargo Ship Robbery",
-          "status": "confirmed",
-          "offer": "The Cargo Ship Robbery — Claim the Överflöd Autarch with an LS Pounders plate at the Salvage Yard.",
-          "requirements": "Claim the Överflöd Autarch with an LS Pounders plate at the Salvage Yard.",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
+          "id": "pending-events",
+          "name": "Ongoing events details",
+          "status": "pending",
+          "offer": null,
+          "requirements": null,
+          "startsOn": null,
+          "endsOn": null,
           "claim": null,
           "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-36ddb4cc9bcc1fda84",
-          "name": "Elysian Island",
-          "status": "confirmed",
-          "offer": "Elysian Island — Time Trial",
-          "requirements": "Time Trial",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-7"
-          ]
-        },
-        {
-          "id": "auto-e10a3ef1c460c03afe",
-          "name": "Crossing Paths",
-          "status": "confirmed",
-          "offer": "Crossing Paths — Premium Race",
-          "requirements": "Premium Race",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-7"
-          ]
+          "sourceIds": []
         }
       ]
     },
     {
       "id": "gta-plus",
       "items": [
-        {
-          "id": "auto-1e156f282f80f148f2",
-          "name": "Tear Gas",
-          "status": "confirmed",
-          "offer": "Tear Gas — FREE at the Gun Van for GTA+ members (GTA+ only)",
-          "requirements": "Active GTA+ membership required. FREE at the Gun Van for GTA+ members",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": true,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-3e46da396eaeeb91c7",
-          "name": "Up-n-Atomizer",
-          "status": "confirmed",
-          "offer": "Up-n-Atomizer — FREE at the Gun Van for GTA+ members (GTA+ only)",
-          "requirements": "Active GTA+ membership required. FREE at the Gun Van for GTA+ members",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": true,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-56b016f3b64a5aa9b8",
-          "name": "Sticky Bombs",
-          "status": "confirmed",
-          "offer": "Sticky Bombs — FREE at the Gun Van for GTA+ members (GTA+ only)",
-          "requirements": "Active GTA+ membership required. FREE at the Gun Van for GTA+ members",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": true,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-7c13745b8b2325f4a2",
-          "name": "Railgun",
-          "status": "confirmed",
-          "offer": "Railgun — FREE at the Gun Van for GTA+ members (GTA+ only)",
-          "requirements": "Active GTA+ membership required. FREE at the Gun Van for GTA+ members",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": true,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-98918b1a4db29e2376",
-          "name": "Stun Gun",
-          "status": "confirmed",
-          "offer": "Stun Gun — FREE at the Gun Van for GTA+ members (GTA+ only)",
-          "requirements": "Active GTA+ membership required. FREE at the Gun Van for GTA+ members",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": true,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-cf8fdc73dd8fc5eaea",
-          "name": "Molotovs",
-          "status": "confirmed",
-          "offer": "Molotovs — FREE at the Gun Van for GTA+ members (GTA+ only)",
-          "requirements": "Active GTA+ membership required. FREE at the Gun Van for GTA+ members",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": true,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-da8606f1ff4a601bdc",
-          "name": "El Strickler",
-          "status": "confirmed",
-          "offer": "El Strickler — FREE at the Gun Van for GTA+ members (GTA+ only)",
-          "requirements": "Active GTA+ membership required. FREE at the Gun Van for GTA+ members",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": true,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-f218f93ba4e5bbeb34",
-          "name": "Unholy Hellbringer",
-          "status": "confirmed",
-          "offer": "Unholy Hellbringer — FREE at the Gun Van for GTA+ members (GTA+ only)",
-          "requirements": "Active GTA+ membership required. FREE at the Gun Van for GTA+ members",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": true,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
         {
           "id": "auto-0c4f8e167587c98a19",
           "name": "Karin Kuruma (Armored)",
@@ -649,7 +140,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-9"
+            "ref-5"
           ]
         },
         {
@@ -665,7 +156,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-9"
+            "ref-5"
           ]
         },
         {
@@ -681,7 +172,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-9"
+            "ref-5"
           ]
         },
         {
@@ -697,7 +188,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-9"
+            "ref-5"
           ]
         },
         {
@@ -713,7 +204,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-9"
+            "ref-5"
           ]
         },
         {
@@ -729,7 +220,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-9"
+            "ref-5"
           ]
         },
         {
@@ -745,7 +236,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-9"
+            "ref-5"
           ]
         },
         {
@@ -761,7 +252,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-9"
+            "ref-5"
           ]
         },
         {
@@ -777,7 +268,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-9"
+            "ref-5"
           ]
         },
         {
@@ -793,7 +284,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-9"
+            "ref-5"
           ]
         },
         {
@@ -809,7 +300,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-9"
+            "ref-5"
           ]
         },
         {
@@ -825,7 +316,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-9"
+            "ref-5"
           ]
         },
         {
@@ -841,7 +332,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-9"
+            "ref-5"
           ]
         },
         {
@@ -857,7 +348,7 @@
           "claim": null,
           "gtaPlus": true,
           "sourceIds": [
-            "ref-9"
+            "ref-5"
           ]
         }
       ]
@@ -866,208 +357,16 @@
       "id": "rotations",
       "items": [
         {
-          "id": "auto-11a7f63585d689f2f0",
-          "name": "Tear Gas",
-          "status": "confirmed",
-          "offer": "Tear Gas — 10% off at the Gun Van",
-          "requirements": "Daily rotating stop in Southern San Andreas. The stock below belongs to this week; the parking spot changes daily. Today’s exact stop is not verified in this guide. Without GTA+, the van icon appears when you are nearby; GTA+ members can locate it on the map. Approach the open rear doors to browse weapons and compare the price shown for your membership. See This Week → Gun Van for the current stock and discounts.",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
+          "id": "pending-rotations",
+          "name": "Weekly rotations details",
+          "status": "pending",
+          "offer": null,
+          "requirements": null,
+          "startsOn": null,
+          "endsOn": null,
           "claim": null,
           "gtaPlus": false,
-          "sourceIds": [
-            "ref-2",
-            "ref-8"
-          ]
-        },
-        {
-          "id": "auto-25ccda783bc3c89d53",
-          "name": "Snowball Launcher",
-          "status": "confirmed",
-          "offer": "Snowball Launcher — FREE at the Gun Van",
-          "requirements": "FREE at the Gun Van",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-386bad7ef963c9e154",
-          "name": "El Strickler",
-          "status": "confirmed",
-          "offer": "El Strickler — 10% off at the Gun Van",
-          "requirements": "10% off at the Gun Van",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-2",
-            "ref-8"
-          ]
-        },
-        {
-          "id": "auto-5eab6888aa2fb6395f",
-          "name": "Railgun",
-          "status": "confirmed",
-          "offer": "Railgun — 10% off at the Gun Van",
-          "requirements": "10% off at the Gun Van",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-2",
-            "ref-8"
-          ]
-        },
-        {
-          "id": "auto-74835df5259269a994",
-          "name": "Unholy Hellbringer",
-          "status": "confirmed",
-          "offer": "Unholy Hellbringer — 10% off at the Gun Van",
-          "requirements": "10% off at the Gun Van",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-2",
-            "ref-8"
-          ]
-        },
-        {
-          "id": "auto-7b28067bf63aea87d8",
-          "name": "Widowmaker",
-          "status": "confirmed",
-          "offer": "Widowmaker — In stock",
-          "requirements": "In stock",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-2",
-            "ref-1"
-          ]
-        },
-        {
-          "id": "auto-7b560b042f42c1d5f9",
-          "name": "Stun Gun",
-          "status": "confirmed",
-          "offer": "Stun Gun — 10% off at the Gun Van",
-          "requirements": "10% off at the Gun Van",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-2",
-            "ref-8"
-          ]
-        },
-        {
-          "id": "auto-8696d77619f969d318",
-          "name": "Molotovs",
-          "status": "confirmed",
-          "offer": "Molotovs — 10% off at the Gun Van",
-          "requirements": "10% off at the Gun Van",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-2",
-            "ref-8"
-          ]
-        },
-        {
-          "id": "auto-9b4b1daa4792192d85",
-          "name": "Candy Cane",
-          "status": "confirmed",
-          "offer": "Candy Cane — FREE at the Gun Van",
-          "requirements": "FREE at the Gun Van",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-9f30eddedaa4c24e3d",
-          "name": "Up-n-Atomizer",
-          "status": "confirmed",
-          "offer": "Up-n-Atomizer — 10% off at the Gun Van",
-          "requirements": "10% off at the Gun Van",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-2",
-            "ref-8"
-          ]
-        },
-        {
-          "id": "auto-cf5d4386d0671ce690",
-          "name": "Firework Launcher",
-          "status": "confirmed",
-          "offer": "Firework Launcher — FREE at the Gun Van",
-          "requirements": "FREE at the Gun Van",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-e3f5f6fd44a4f09615",
-          "name": "Sticky Bombs",
-          "status": "confirmed",
-          "offer": "Sticky Bombs — 10% off at the Gun Van",
-          "requirements": "10% off at the Gun Van",
-          "startsOn": "2026-12-17",
-          "endsOn": "2026-12-22",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-22T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-2",
-            "ref-8"
-          ]
+          "sourceIds": []
         }
       ]
     }
@@ -1075,57 +374,33 @@
   "sources": [
     {
       "id": "ref-1",
-      "title": "GTABase",
-      "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
-      "verifiedAt": "2026-12-21T19:05:00.270Z"
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+      "verifiedAt": "2026-12-22T23:00:00.090Z"
     },
     {
       "id": "ref-2",
-      "title": "RockstarINTEL",
-      "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
-      "verifiedAt": "2026-12-21T19:05:00.270Z"
+      "title": "GTA Online game settings (PS5) via RDO.GG",
+      "url": "https://api.rdo.gg/tunables/gta/ps5/61580602EBB8BB5477A50A1F850C6901CE47E4A0.json",
+      "verifiedAt": "2026-12-22T23:00:00.090Z"
     },
     {
       "id": "ref-3",
-      "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
-      "verifiedAt": "2026-12-21T19:05:00.270Z"
+      "title": "GTA Online game settings (Xbox Series X|S) via RDO.GG",
+      "url": "https://api.rdo.gg/tunables/gta/xboxsx/1AF87F101A580AB72C05311CB0D61827F9AB2353.json",
+      "verifiedAt": "2026-12-22T23:00:00.090Z"
     },
     {
       "id": "ref-4",
-      "title": "GTA Online game settings (PS5) via RDO.GG",
-      "url": "https://api.rdo.gg/tunables/gta/ps5/61580602EBB8BB5477A50A1F850C6901CE47E4A0.json",
-      "verifiedAt": "2026-12-21T19:05:00.270Z"
+      "title": "GTA Online game settings (PC Enhanced) via RDO.GG",
+      "url": "https://api.rdo.gg/tunables/gta/pcrosalt/857A6AC7E8EFCE021B585B433A25218B53955734.json",
+      "verifiedAt": "2026-12-22T23:00:00.090Z"
     },
     {
       "id": "ref-5",
-      "title": "GTA Online game settings (Xbox Series X|S) via RDO.GG",
-      "url": "https://api.rdo.gg/tunables/gta/xboxsx/1AF87F101A580AB72C05311CB0D61827F9AB2353.json",
-      "verifiedAt": "2026-12-21T19:05:00.270Z"
-    },
-    {
-      "id": "ref-6",
-      "title": "GTA Online game settings (PC Enhanced) via RDO.GG",
-      "url": "https://api.rdo.gg/tunables/gta/pcrosalt/857A6AC7E8EFCE021B585B433A25218B53955734.json",
-      "verifiedAt": "2026-12-21T19:05:00.270Z"
-    },
-    {
-      "id": "ref-7",
-      "title": "r/gtaonline",
-      "url": "https://www.reddit.com/r/gtaonline/comments/1ymjtse/weekly_bonuses_and_discounts_december_17th_to/",
-      "verifiedAt": "2026-12-21T19:05:00.270Z"
-    },
-    {
-      "id": "ref-8",
-      "title": "Source",
-      "url": "https://holdtoreset.com/gta-online-weekly-reset/",
-      "verifiedAt": "2026-12-21T19:05:00.270Z"
-    },
-    {
-      "id": "ref-9",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
-      "verifiedAt": "2026-12-21T19:05:00.270Z"
+      "verifiedAt": "2026-12-22T23:00:00.090Z"
     }
   ]
 }
