@@ -1,181 +1,157 @@
 {
   "schemaVersion": 2,
-  "weekId": "2026-12-17",
-  "range": "2026-12-17 – 2026-12-23",
+  "weekId": "2026-12-24",
+  "range": "2026-12-24 – 2026-12-30",
   "headline": "This week in GTA Online",
-  "startsAt": "2026-12-17T10:00:00.000Z",
-  "expiresAt": "2026-12-24T10:00:00.000Z",
+  "startsAt": "2026-12-24T10:00:00.000Z",
+  "expiresAt": "2026-12-31T10:00:00.000Z",
   "originalZone": "Europe/Warsaw",
   "precision": "date",
   "timingConfidence": "estimated",
-  "quickTake": [],
+  "quickTake": [
+    "Maibatsu MonstroCiti — Free claim from Southern San Andreas Super Autos.",
+    "Karin Kuruma (Armored) — Free at the Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+    "Payphone Hits — 3X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+    "Security Contracts — 2X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)"
+  ],
   "quickTakeEntries": [
     {
-      "id": "auto-0cace1de4be81c4632",
-      "label": "Street Dealers — 2X GTA$",
-      "factKey": "bonuses:street dealers:all:all",
+      "id": "auto-70fbd01aca3f16e5ec",
+      "label": "Maibatsu MonstroCiti — Free claim from Southern San Andreas Super Autos.",
+      "factKey": "free-vehicles:maibatsu monstrociti:all:all",
       "startsAt": "2026-12-17T10:00:00.000Z",
-      "expiresAt": "2026-12-22T23:00:00.000Z",
+      "expiresAt": "2027-01-06T23:00:00.000Z",
       "originalZone": "Europe/Warsaw",
       "precision": "date",
       "timingConfidence": "estimated",
       "windowPolicy": "independent",
-      "confidence": "corroborated",
+      "confidence": "official",
       "sources": [
         {
-          "kind": "gtabase",
-          "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
-          "scope": "weekly"
-        },
-        {
-          "kind": "intel",
-          "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+          "kind": "rockstar",
+          "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
           "scope": "weekly"
         }
       ],
-      "entity": "Street Dealers",
-      "offer": "2X GTA$",
+      "entity": "Maibatsu MonstroCiti",
+      "offer": "Free claim from Southern San Andreas Super Autos.",
       "eligibility": "all",
       "platform": "all",
-      "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
-      "progressGroup": "none",
+      "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
       "itemIds": [
-        "auto-0cace1de4be81c4632"
+        "auto-70fbd01aca3f16e5ec"
       ]
     },
     {
-      "id": "auto-1148a498283557bcff",
-      "label": "Pizza Deliveries — 5X GTA$ & RP",
-      "factKey": "bonuses:pizza deliveries:all:all",
-      "startsAt": "2026-12-17T10:00:00.000Z",
-      "expiresAt": "2026-12-22T23:00:00.000Z",
+      "id": "auto-0c4f8e167587c98a19",
+      "label": "Karin Kuruma (Armored) — Free at the Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+      "factKey": "gta-plus:karin kuruma armored:gta-plus:enhanced",
+      "startsAt": "2026-12-10T10:00:00.000Z",
+      "expiresAt": "2027-01-13T23:00:00.000Z",
       "originalZone": "Europe/Warsaw",
       "precision": "date",
       "timingConfidence": "estimated",
-      "windowPolicy": "independent",
-      "confidence": "corroborated",
+      "confidence": "official",
       "sources": [
         {
-          "kind": "gtabase",
-          "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
-          "scope": "weekly"
-        },
-        {
-          "kind": "intel",
-          "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
-          "scope": "weekly"
+          "kind": "rockstar",
+          "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "scope": "membership"
         }
       ],
-      "entity": "Pizza Deliveries",
-      "offer": "5X GTA$ & RP",
-      "eligibility": "all",
-      "platform": "all",
-      "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
-      "progressGroup": "none",
+      "entity": "Karin Kuruma (Armored)",
+      "offer": "Free at the Vinewood Car Club.",
+      "eligibility": "gta-plus",
+      "platform": "enhanced",
+      "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
       "itemIds": [
-        "auto-1148a498283557bcff"
+        "auto-0c4f8e167587c98a19"
       ]
     },
     {
-      "id": "auto-3e78a86b370b27cf53",
-      "label": "Snowball Deathmatches — 3X GTA$ & RP",
-      "factKey": "bonuses:snowball deathmatches:all:all",
-      "startsAt": "2026-12-17T10:00:00.000Z",
-      "expiresAt": "2026-12-22T23:00:00.000Z",
+      "id": "auto-2496bf15204ddaa9f2",
+      "label": "Payphone Hits — 3X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+      "factKey": "gta-plus:payphone hits:gta-plus:enhanced",
+      "startsAt": "2026-12-10T10:00:00.000Z",
+      "expiresAt": "2027-01-13T23:00:00.000Z",
       "originalZone": "Europe/Warsaw",
       "precision": "date",
       "timingConfidence": "estimated",
-      "windowPolicy": "independent",
-      "confidence": "corroborated",
+      "confidence": "official",
       "sources": [
         {
-          "kind": "gtabase",
-          "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
-          "scope": "weekly"
-        },
-        {
-          "kind": "intel",
-          "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
-          "scope": "weekly"
+          "kind": "rockstar",
+          "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "scope": "membership"
         }
       ],
-      "entity": "Snowball Deathmatches",
+      "entity": "Payphone Hits",
       "offer": "3X GTA$ & RP",
-      "eligibility": "all",
-      "platform": "all",
-      "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
-      "progressGroup": "none",
+      "eligibility": "gta-plus",
+      "platform": "enhanced",
+      "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
       "itemIds": [
-        "auto-3e78a86b370b27cf53"
+        "auto-2496bf15204ddaa9f2"
       ]
     },
     {
-      "id": "auto-a512fa340eb8411a74",
-      "label": "Cocaine Sell Missions — 2X GTA$ & RP",
-      "factKey": "bonuses:cocaine sell missions:all:all",
+      "id": "auto-34bac458c97e6720e8",
+      "label": "Security Contracts — 2X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+      "factKey": "gta-plus:security contracts:gta-plus:enhanced",
+      "startsAt": "2026-12-10T10:00:00.000Z",
+      "expiresAt": "2027-01-13T23:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "official",
+      "sources": [
+        {
+          "kind": "rockstar",
+          "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "scope": "membership"
+        }
+      ],
+      "entity": "Security Contracts",
+      "offer": "2X GTA$ & RP",
+      "eligibility": "gta-plus",
+      "platform": "enhanced",
+      "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+      "itemIds": [
+        "auto-34bac458c97e6720e8"
+      ]
+    }
+  ],
+  "beginnerPath": [
+    {
+      "id": "bp-auto-70fbd01aca3f16e5ec",
+      "label": "Maibatsu MonstroCiti — Free claim from Southern San Andreas Super Autos.",
+      "factKey": "free-vehicles:maibatsu monstrociti:all:all",
       "startsAt": "2026-12-17T10:00:00.000Z",
-      "expiresAt": "2026-12-22T23:00:00.000Z",
+      "expiresAt": "2027-01-06T23:00:00.000Z",
       "originalZone": "Europe/Warsaw",
       "precision": "date",
       "timingConfidence": "estimated",
       "windowPolicy": "independent",
-      "confidence": "corroborated",
+      "confidence": "official",
       "sources": [
         {
-          "kind": "gtabase",
-          "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
-          "scope": "weekly"
-        },
-        {
-          "kind": "intel",
-          "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+          "kind": "rockstar",
+          "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
           "scope": "weekly"
         }
       ],
-      "entity": "Cocaine Sell Missions",
-      "offer": "2X GTA$ & RP",
+      "entity": "Maibatsu MonstroCiti",
+      "offer": "Free claim from Southern San Andreas Super Autos.",
       "eligibility": "all",
       "platform": "all",
-      "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
-      "progressGroup": "none",
+      "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
       "itemIds": [
-        "auto-a512fa340eb8411a74"
-      ]
+        "auto-70fbd01aca3f16e5ec"
+      ],
+      "progressGroup": "primary"
     }
   ],
-  "beginnerPath": [],
-  "locations": [
-    {
-      "id": "auto-location-prize-ride",
-      "activity": "Prize Ride",
-      "name": "Los Santos Car Meet",
-      "area": "Cypress Flats → LS Car Meet map icon",
-      "note": "Enter the Car Meet and check Prize Ride Challenge in the Interaction Menu. Join the required LS Car Meet race series and check your progress after each result. Consecutive-day requirements need separate qualifying days; collect the reward from the Prize Ride menu after completion.\n\nThis week: Ubermacht SC1 — Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1.",
-      "itemIds": [
-        "auto-f5d253cde25e6d58a6"
-      ],
-      "startsAt": "2026-12-17T10:00:00.000Z",
-      "expiresAt": "2026-12-24T10:00:00.000Z",
-      "originalZone": "Europe/Warsaw",
-      "precision": "date",
-      "timingConfidence": "estimated"
-    },
-    {
-      "id": "auto-location-podium",
-      "activity": "Casino Podium",
-      "name": "The Diamond Casino & Resort",
-      "area": "East Vinewood → Casino map icon",
-      "note": "Enter the casino and use the Lucky Wheel in the main lobby. The podium car is a chance reward, not a guaranteed free claim. Check the wheel for your next available spin; availability can depend on your region.\n\nThis week: Nagasaki Shinobi — Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
-      "itemIds": [
-        "auto-d095c5978ef86891ec"
-      ],
-      "startsAt": "2026-12-17T10:00:00.000Z",
-      "expiresAt": "2026-12-24T10:00:00.000Z",
-      "originalZone": "Europe/Warsaw",
-      "precision": "date",
-      "timingConfidence": "estimated"
-    }
-  ],
+  "locations": [],
   "sections": [
     {
       "id": "bonuses",
@@ -218,42 +194,6 @@
           "platform": "all",
           "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
           "progressGroup": "primary"
-        },
-        {
-          "id": "auto-d095c5978ef86891ec",
-          "label": "Nagasaki Shinobi — Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
-          "factKey": "free-vehicles:nagasaki shinobi:all:all",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-24T10:00:00.000Z",
-          "originalZone": "Europe/Warsaw",
-          "precision": "date",
-          "timingConfidence": "estimated",
-          "confidence": "corroborated",
-          "sources": [],
-          "entity": "Nagasaki Shinobi",
-          "offer": "Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
-          "eligibility": "all",
-          "platform": "all",
-          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2651#sources",
-          "progressGroup": "none"
-        },
-        {
-          "id": "auto-f5d253cde25e6d58a6",
-          "label": "Ubermacht SC1 — Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1.",
-          "factKey": "free-vehicles:ubermacht sc1:all:all",
-          "startsAt": "2026-12-17T10:00:00.000Z",
-          "expiresAt": "2026-12-24T10:00:00.000Z",
-          "originalZone": "Europe/Warsaw",
-          "precision": "date",
-          "timingConfidence": "estimated",
-          "confidence": "corroborated",
-          "sources": [],
-          "entity": "Ubermacht SC1",
-          "offer": "Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1.",
-          "eligibility": "all",
-          "platform": "all",
-          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2651#sources",
-          "progressGroup": "extra"
         }
       ]
     },
@@ -278,7 +218,7 @@
     {
       "id": "gta-plus",
       "title": "GTA+ benefits",
-      "completeness": "partial",
+      "completeness": "complete",
       "items": [
         {
           "id": "auto-0c4f8e167587c98a19",
@@ -626,16 +566,6 @@
   ],
   "sources": [
     {
-      "kind": "gtabase",
-      "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
-      "scope": "weekly"
-    },
-    {
-      "kind": "intel",
-      "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
-      "scope": "weekly"
-    },
-    {
       "kind": "rockstar",
       "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
       "scope": "weekly"
@@ -646,9 +576,23 @@
       "scope": "membership"
     }
   ],
-  "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+  "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+  "nextBoundaryAt": "2026-12-31T10:00:00.000Z",
   "completeness": "partial",
-  "nextBoundaryAt": "2026-12-24T10:00:00.000Z",
-  "revision": "7b6cc5f3e17c6484d771904282857347c4a532cdccff89b360e030ab8c828c8c",
-  "generatedAt": "2026-12-24T00:05:00.503Z"
+  "missingAreas": [
+    "bonuses",
+    "challenge",
+    "podium",
+    "prize-ride",
+    "discounts",
+    "gun-van-stock",
+    "gun-van-discounts",
+    "gun-van-gta-plus",
+    "other"
+  ],
+  "resolvedAreas": 2,
+  "requiredAreas": 11,
+  "completenessNote": "Partial weekly update 2026-12-24: 2/11 areas. Missing: bonuses, challenge, podium, prize-ride, discounts, gun-van-stock, gun-van-discounts, gun-van-gta-plus, other.",
+  "revision": "a6cfedc16cb604cc4fbda794fd7a5a0e3588b9d24528bd677cd319832f02cbee",
+  "generatedAt": "2026-12-24T10:00:00.047Z"
 }
