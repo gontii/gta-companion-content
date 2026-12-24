@@ -5,11 +5,11 @@
   "startsOn": "2026-12-17",
   "endsOn": "2026-12-23",
   "status": "active",
-  "verifiedAt": "2026-12-23T10:05:00.043Z",
-  "confirmedAt": "2026-12-23T10:05:00.043Z",
+  "verifiedAt": "2026-12-24T00:05:00.503Z",
+  "confirmedAt": "2026-12-24T00:05:00.503Z",
   "startsAt": "2026-12-17T10:00:00.000Z",
   "expiresAt": "2026-12-24T10:00:00.000Z",
-  "revision": "d4d2218f134f11fa669bab94ae8b7573bef560352000317c826d324ce81fca2b",
+  "revision": "7b6cc5f3e17c6484d771904282857347c4a532cdccff89b360e030ab8c828c8c",
   "platforms": [
     "PC Enhanced",
     "PS5",
@@ -376,31 +376,31 @@
       "id": "ref-1",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
-      "verifiedAt": "2026-12-23T10:05:00.043Z"
+      "verifiedAt": "2026-12-24T00:05:00.503Z"
     },
     {
       "id": "ref-2",
       "title": "GTA Online game settings (PS5) via RDO.GG",
       "url": "https://api.rdo.gg/tunables/gta/ps5/D9437994F57F3F4D28B8F98FC8F21D7E02DC4290.json",
-      "verifiedAt": "2026-12-23T10:05:00.043Z"
+      "verifiedAt": "2026-12-24T00:05:00.503Z"
     },
     {
       "id": "ref-3",
       "title": "GTA Online game settings (Xbox Series X|S) via RDO.GG",
       "url": "https://api.rdo.gg/tunables/gta/xboxsx/F21B37D7F7CC2EDC69491D27F563C15DA5B10D57.json",
-      "verifiedAt": "2026-12-23T10:05:00.043Z"
+      "verifiedAt": "2026-12-24T00:05:00.503Z"
     },
     {
       "id": "ref-4",
       "title": "GTA Online game settings (PC Enhanced) via RDO.GG",
       "url": "https://api.rdo.gg/tunables/gta/pcrosalt/EB8A58C236F879D952B1DFDAFB7795BD7074CD58.json",
-      "verifiedAt": "2026-12-23T10:05:00.043Z"
+      "verifiedAt": "2026-12-24T00:05:00.503Z"
     },
     {
       "id": "ref-5",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
-      "verifiedAt": "2026-12-23T10:05:00.043Z"
+      "verifiedAt": "2026-12-24T00:05:00.503Z"
     }
   ]
 }

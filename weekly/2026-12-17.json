@@ -192,7 +192,7 @@
     {
       "id": "free-vehicles",
       "title": "Free rewards & prize vehicles",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-70fbd01aca3f16e5ec",
@@ -278,7 +278,7 @@
     {
       "id": "gta-plus",
       "title": "GTA+ benefits",
-      "completeness": "complete",
+      "completeness": "partial",
       "items": [
         {
           "id": "auto-0c4f8e167587c98a19",
@@ -647,20 +647,8 @@
     }
   ],
   "sourceUrl": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
-  "nextBoundaryAt": "2026-12-24T10:00:00.000Z",
   "completeness": "partial",
-  "missingAreas": [
-    "bonuses",
-    "challenge",
-    "discounts",
-    "gun-van-stock",
-    "gun-van-discounts",
-    "gun-van-gta-plus",
-    "other"
-  ],
-  "resolvedAreas": 4,
-  "requiredAreas": 11,
-  "completenessNote": "Partial weekly update 2026-12-17: 4/11 areas. Missing: bonuses, challenge, discounts, gun-van-stock, gun-van-discounts, gun-van-gta-plus, other.",
-  "revision": "d4d2218f134f11fa669bab94ae8b7573bef560352000317c826d324ce81fca2b",
-  "generatedAt": "2026-12-23T10:05:00.043Z"
+  "nextBoundaryAt": "2026-12-24T10:00:00.000Z",
+  "revision": "7b6cc5f3e17c6484d771904282857347c4a532cdccff89b360e030ab8c828c8c",
+  "generatedAt": "2026-12-24T00:05:00.503Z"
 }
