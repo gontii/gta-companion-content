@@ -1,0 +1,1925 @@
+{
+  "schemaVersion": 2,
+  "weekId": "2026-12-24",
+  "range": "2026-12-24 – 2026-12-30",
+  "headline": "This week in GTA Online",
+  "startsAt": "2026-12-24T10:00:00.000Z",
+  "expiresAt": "2026-12-31T10:00:00.000Z",
+  "originalZone": "Europe/Warsaw",
+  "precision": "date",
+  "timingConfidence": "estimated",
+  "quickTake": [
+    "Street Dealers — 2X GTA$",
+    "Pizza Deliveries — 5X GTA$ & RP",
+    "Snowball Deathmatches — 3X GTA$ & RP",
+    "Cocaine Sell Missions — 2X GTA$ & RP"
+  ],
+  "quickTakeEntries": [
+    {
+      "id": "auto-0cace1de4be81c4632",
+      "label": "Street Dealers — 2X GTA$",
+      "factKey": "bonuses:street dealers:all:all",
+      "startsAt": "2026-12-23T10:00:00.000Z",
+      "expiresAt": "2026-12-30T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [
+        {
+          "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "kind": "intel",
+          "scope": "weekly",
+          "publishedOn": "2026-12-23"
+        }
+      ],
+      "entity": "Street Dealers",
+      "offer": "2X GTA$",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+      "itemIds": [
+        "auto-0cace1de4be81c4632"
+      ]
+    },
+    {
+      "id": "auto-1148a498283557bcff",
+      "label": "Pizza Deliveries — 5X GTA$ & RP",
+      "factKey": "bonuses:pizza deliveries:all:all",
+      "startsAt": "2026-12-23T10:00:00.000Z",
+      "expiresAt": "2026-12-30T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [
+        {
+          "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "kind": "intel",
+          "scope": "weekly",
+          "publishedOn": "2026-12-23"
+        }
+      ],
+      "entity": "Pizza Deliveries",
+      "offer": "5X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+      "itemIds": [
+        "auto-1148a498283557bcff"
+      ]
+    },
+    {
+      "id": "auto-3e78a86b370b27cf53",
+      "label": "Snowball Deathmatches — 3X GTA$ & RP",
+      "factKey": "bonuses:snowball deathmatches:all:all",
+      "startsAt": "2026-12-23T10:00:00.000Z",
+      "expiresAt": "2026-12-30T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [
+        {
+          "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "kind": "intel",
+          "scope": "weekly",
+          "publishedOn": "2026-12-23"
+        }
+      ],
+      "entity": "Snowball Deathmatches",
+      "offer": "3X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+      "itemIds": [
+        "auto-3e78a86b370b27cf53"
+      ]
+    },
+    {
+      "id": "auto-a512fa340eb8411a74",
+      "label": "Cocaine Sell Missions — 2X GTA$ & RP",
+      "factKey": "bonuses:cocaine sell missions:all:all",
+      "startsAt": "2026-12-23T10:00:00.000Z",
+      "expiresAt": "2026-12-30T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [
+        {
+          "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "kind": "intel",
+          "scope": "weekly",
+          "publishedOn": "2026-12-23"
+        }
+      ],
+      "entity": "Cocaine Sell Missions",
+      "offer": "2X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+      "itemIds": [
+        "auto-a512fa340eb8411a74"
+      ]
+    }
+  ],
+  "beginnerPath": [
+    {
+      "id": "bp-auto-0cace1de4be81c4632",
+      "label": "Street Dealers — 2X GTA$",
+      "factKey": "bonuses:street dealers:all:all",
+      "startsAt": "2026-12-23T10:00:00.000Z",
+      "expiresAt": "2026-12-30T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [
+        {
+          "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "kind": "intel",
+          "scope": "weekly",
+          "publishedOn": "2026-12-23"
+        }
+      ],
+      "entity": "Street Dealers",
+      "offer": "2X GTA$",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+      "itemIds": [
+        "auto-0cace1de4be81c4632"
+      ],
+      "progressGroup": "none"
+    },
+    {
+      "id": "bp-auto-1148a498283557bcff",
+      "label": "Pizza Deliveries — 5X GTA$ & RP",
+      "factKey": "bonuses:pizza deliveries:all:all",
+      "startsAt": "2026-12-23T10:00:00.000Z",
+      "expiresAt": "2026-12-30T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [
+        {
+          "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "kind": "intel",
+          "scope": "weekly",
+          "publishedOn": "2026-12-23"
+        }
+      ],
+      "entity": "Pizza Deliveries",
+      "offer": "5X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+      "itemIds": [
+        "auto-1148a498283557bcff"
+      ],
+      "progressGroup": "none"
+    },
+    {
+      "id": "bp-auto-3e78a86b370b27cf53",
+      "label": "Snowball Deathmatches — 3X GTA$ & RP",
+      "factKey": "bonuses:snowball deathmatches:all:all",
+      "startsAt": "2026-12-23T10:00:00.000Z",
+      "expiresAt": "2026-12-30T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [
+        {
+          "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "kind": "intel",
+          "scope": "weekly",
+          "publishedOn": "2026-12-23"
+        }
+      ],
+      "entity": "Snowball Deathmatches",
+      "offer": "3X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+      "itemIds": [
+        "auto-3e78a86b370b27cf53"
+      ],
+      "progressGroup": "none"
+    },
+    {
+      "id": "bp-auto-a512fa340eb8411a74",
+      "label": "Cocaine Sell Missions — 2X GTA$ & RP",
+      "factKey": "bonuses:cocaine sell missions:all:all",
+      "startsAt": "2026-12-23T10:00:00.000Z",
+      "expiresAt": "2026-12-30T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated",
+      "confidence": "corroborated",
+      "sources": [
+        {
+          "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "kind": "intel",
+          "scope": "weekly",
+          "publishedOn": "2026-12-23"
+        }
+      ],
+      "entity": "Cocaine Sell Missions",
+      "offer": "2X GTA$ & RP",
+      "eligibility": "all",
+      "platform": "all",
+      "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+      "itemIds": [
+        "auto-a512fa340eb8411a74"
+      ],
+      "progressGroup": "none"
+    }
+  ],
+  "locations": [
+    {
+      "id": "auto-location-prize-ride",
+      "activity": "Prize Ride",
+      "name": "Los Santos Car Meet",
+      "area": "Cypress Flats → LS Car Meet map icon",
+      "note": "Enter the Car Meet and check Prize Ride Challenge in the Interaction Menu. Join the required LS Car Meet race series and check your progress after each result. Consecutive-day requirements need separate qualifying days; collect the reward from the Prize Ride menu after completion.\n\nThis week: Übermacht SC1 — Place top 4 in an LS Car Meet race for 3 days in a row to unlock the Übermacht SC1",
+      "itemIds": [
+        "auto-df93f30a49c3c5a273"
+      ],
+      "startsAt": "2026-12-23T10:00:00.000Z",
+      "expiresAt": "2026-12-30T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated"
+    },
+    {
+      "id": "auto-location-podium",
+      "activity": "Casino Podium",
+      "name": "The Diamond Casino & Resort",
+      "area": "East Vinewood → Casino map icon",
+      "note": "Enter the casino and use the Lucky Wheel in the main lobby. The podium car is a chance reward, not a guaranteed free claim. Check the wheel for your next available spin; availability can depend on your region.\n\nThis week: Nagasaki Shinobi — Podium vehicle: chance to win at the Lucky Wheel; winning is not guaranteed",
+      "itemIds": [
+        "auto-d095c5978ef86891ec"
+      ],
+      "startsAt": "2026-12-23T10:00:00.000Z",
+      "expiresAt": "2026-12-30T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated"
+    },
+    {
+      "id": "auto-location-gun-van",
+      "activity": "Gun Van",
+      "name": "Mobile weapons dealer",
+      "area": "Daily rotating stop in Southern San Andreas",
+      "note": "The stock below belongs to this week; the parking spot changes daily. Today’s exact stop is not verified in this guide. Without GTA+, the van icon appears when you are nearby; GTA+ members can locate it on the map. Approach the open rear doors to browse weapons and compare the price shown for your membership.\n\nSee This Week → Gun Van for the current stock and discounts.",
+      "itemIds": [
+        "auto-11a7f63585d689f2f0"
+      ],
+      "startsAt": "2026-12-23T10:00:00.000Z",
+      "expiresAt": "2026-12-30T10:00:00.000Z",
+      "originalZone": "Europe/Warsaw",
+      "precision": "date",
+      "timingConfidence": "estimated"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bonuses",
+      "title": "Best bonuses",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-0cace1de4be81c4632",
+          "label": "Street Dealers — 2X GTA$",
+          "factKey": "bonuses:street dealers:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Street Dealers",
+          "offer": "2X GTA$",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-1148a498283557bcff",
+          "label": "Pizza Deliveries — 5X GTA$ & RP",
+          "factKey": "bonuses:pizza deliveries:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Pizza Deliveries",
+          "offer": "5X GTA$ & RP",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-3e78a86b370b27cf53",
+          "label": "Snowball Deathmatches — 3X GTA$ & RP",
+          "factKey": "bonuses:snowball deathmatches:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Snowball Deathmatches",
+          "offer": "3X GTA$ & RP",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-a512fa340eb8411a74",
+          "label": "Cocaine Sell Missions — 2X GTA$ & RP",
+          "factKey": "bonuses:cocaine sell missions:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Cocaine Sell Missions",
+          "offer": "2X GTA$ & RP",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Weekly challenge",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-011eddd819cf28b5b3",
+          "label": "Snowball Deathmatches — Win 5 Snowball Deathmatches to earn GTA$200,000.",
+          "factKey": "challenge:snowball deathmatches:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "intel",
+              "scope": "weekly",
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/"
+            }
+          ],
+          "entity": "Snowball Deathmatches",
+          "offer": "Win 5 Snowball Deathmatches to earn GTA$200,000.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "targetCount": 5,
+          "progressGroup": "extra"
+        }
+      ]
+    },
+    {
+      "id": "free-vehicles",
+      "title": "Free rewards & prize vehicles",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-70fbd01aca3f16e5ec",
+          "label": "Maibatsu MonstroCiti — Free claim from Southern San Andreas Super Autos.",
+          "factKey": "free-vehicles:maibatsu monstrociti:all:all",
+          "startsAt": "2026-12-17T10:00:00.000Z",
+          "expiresAt": "2027-01-06T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "windowPolicy": "independent",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+              "scope": "weekly"
+            }
+          ],
+          "entity": "Maibatsu MonstroCiti",
+          "offer": "Free claim from Southern San Andreas Super Autos.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+          "progressGroup": "primary"
+        },
+        {
+          "id": "auto-86ee5f9e7703342611",
+          "label": "Holiday login gifts — Log in to receive 20 Firework Rockets, full snacks, armor and ammo, the Brown Festive Reindeer Hat, Silver Reindeer Pendant, Champagne Pop Fitted Jacket and Pants.",
+          "factKey": "free-vehicles:holiday login gifts:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-29T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "windowPolicy": "independent",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "intel",
+              "scope": "weekly",
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/"
+            }
+          ],
+          "entity": "Holiday login gifts",
+          "offer": "Log in to receive 20 Firework Rockets, full snacks, armor and ammo, the Brown Festive Reindeer Hat, Silver Reindeer Pendant, Champagne Pop Fitted Jacket and Pants.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-a8f62d95899eebcfd6",
+          "label": "White Festive Reindeer Hat — Rockstar Mailing List subscribers only. Log in to receive the hat within 72 hours.",
+          "factKey": "free-vehicles:white festive reindeer hat:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-29T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "windowPolicy": "independent",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "kind": "intel",
+              "scope": "weekly",
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/"
+            }
+          ],
+          "entity": "White Festive Reindeer Hat",
+          "offer": "Rockstar Mailing List subscribers only. Log in to receive the hat within 72 hours.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-d095c5978ef86891ec",
+          "label": "Nagasaki Shinobi — Podium vehicle: chance to win at the Lucky Wheel; winning is not guaranteed",
+          "factKey": "free-vehicles:nagasaki shinobi:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Nagasaki Shinobi",
+          "offer": "Podium vehicle: chance to win at the Lucky Wheel; winning is not guaranteed",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-df93f30a49c3c5a273",
+          "label": "Übermacht SC1 — Place top 4 in an LS Car Meet race for 3 days in a row to unlock the Übermacht SC1",
+          "factKey": "free-vehicles:bermacht sc1:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Übermacht SC1",
+          "offer": "Place top 4 in a LS Car Meet Race for 3 days in a row to unlock the Übermacht SC1",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "extra"
+        }
+      ]
+    },
+    {
+      "id": "discounts",
+      "title": "Discounts & Offers",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-0d4cd642ba2204ba33",
+          "label": "Schyster Deviant — 30% off",
+          "factKey": "discounts:schyster deviant:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Schyster Deviant",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-1c76dcf963574af975",
+          "label": "BF Dune FAV — 30% off",
+          "factKey": "discounts:bf dune fav:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "BF Dune FAV",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-299994963d3ba4da03",
+          "label": "Invetero Coquette D1 — 30% off",
+          "factKey": "discounts:invetero coquette d1:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Invetero Coquette D1",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-2fea13796c628d2638",
+          "label": "Pfister Neon — 30% off",
+          "factKey": "discounts:pfister neon:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Pfister Neon",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-381e63d4f2a4129ead",
+          "label": "Ocelot Ardent — 30% off",
+          "factKey": "discounts:ocelot ardent:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Ocelot Ardent",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-4a96ece2623d11f84e",
+          "label": "Maxwell Vagrant — 30% off",
+          "factKey": "discounts:maxwell vagrant:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Maxwell Vagrant",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-4bd48719d36caff244",
+          "label": "Declasse Tulip M-100 — 30% off",
+          "factKey": "discounts:declasse tulip m 100:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Declasse Tulip M-100",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-5588df8748bab53c5b",
+          "label": "Grotti Turismo Classic — 30% off",
+          "factKey": "discounts:grotti turismo classic:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Grotti Turismo Classic",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-5afa215ba7f3f91865",
+          "label": "Vapid Trophy Truck — 30% off",
+          "factKey": "discounts:vapid trophy truck:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Vapid Trophy Truck",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-76bfc004346fa48980",
+          "label": "HSW Upgrades — 40% off (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "discounts:hsw upgrades:all:enhanced",
+          "startsAt": "2026-12-17T10:00:00.000Z",
+          "expiresAt": "2027-01-06T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "windowPolicy": "independent",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "weekly",
+              "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
+            }
+          ],
+          "entity": "HSW Upgrades",
+          "offer": "40% off",
+          "eligibility": "all",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-7deee0a785c85a5766",
+          "label": "Vapid Winky — 30% off",
+          "factKey": "discounts:vapid winky:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Vapid Winky",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-aeaadf36d884cfe79e",
+          "label": "Pegassi Tempesta — 30% off",
+          "factKey": "discounts:pegassi tempesta:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Pegassi Tempesta",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-b2e83730fac97ef74f",
+          "label": "Classique Broadway — 30% off",
+          "factKey": "discounts:classique broadway:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Classique Broadway",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-bc66d709712110602e",
+          "label": "Übermacht Revolter — 30% off",
+          "factKey": "discounts:bermacht revolter:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Übermacht Revolter",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-fb47c81d80b3e63e92",
+          "label": "Declasse Drift Yosemite — 30% off",
+          "factKey": "discounts:declasse drift yosemite:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Declasse Drift Yosemite",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-ff802acdb2759d4f57",
+          "label": "HVY Nightshark — 30% off",
+          "factKey": "discounts:hvy nightshark:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "HVY Nightshark",
+          "offer": "30% off",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        }
+      ]
+    },
+    {
+      "id": "gun-van",
+      "title": "Gun Van",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-11a7f63585d689f2f0",
+          "label": "Tear Gas — 10% off at the Gun Van",
+          "factKey": "gun-van:tear gas:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Tear Gas",
+          "offer": "10% off at the Gun Van",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-1e156f282f80f148f2",
+          "label": "Tear Gas — FREE (GTA+ only)",
+          "factKey": "gun-van:tear gas:gta-plus:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Tear Gas",
+          "offer": "FREE",
+          "eligibility": "gta-plus",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-25ccda783bc3c89d53",
+          "label": "Snowball Launcher — FREE",
+          "factKey": "gun-van:snowball launcher:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Snowball Launcher",
+          "offer": "FREE",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "primary"
+        },
+        {
+          "id": "auto-3e46da396eaeeb91c7",
+          "label": "Up-n-Atomizer — FREE (GTA+ only)",
+          "factKey": "gun-van:up n atomizer:gta-plus:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Up-n-Atomizer",
+          "offer": "FREE",
+          "eligibility": "gta-plus",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-56b016f3b64a5aa9b8",
+          "label": "Sticky Bombs — FREE (GTA+ only)",
+          "factKey": "gun-van:sticky bombs:gta-plus:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Sticky Bombs",
+          "offer": "FREE",
+          "eligibility": "gta-plus",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-5eab6888aa2fb6395f",
+          "label": "Railgun — 10% off at the Gun Van",
+          "factKey": "gun-van:railgun:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Railgun",
+          "offer": "10% off at the Gun Van",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-74835df5259269a994",
+          "label": "Unholy Hellbringer — 10% off at the Gun Van",
+          "factKey": "gun-van:unholy hellbringer:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Unholy Hellbringer",
+          "offer": "10% off at the Gun Van",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-7b28067bf63aea87d8",
+          "label": "Widowmaker — In stock",
+          "factKey": "gun-van:widowmaker:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            },
+            {
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+              "kind": "gtabase",
+              "scope": "weekly",
+              "publishedOn": "2026-12-16"
+            }
+          ],
+          "entity": "Widowmaker",
+          "offer": "In stock",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-7b560b042f42c1d5f9",
+          "label": "Stun Gun — 10% off at the Gun Van",
+          "factKey": "gun-van:stun gun:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Stun Gun",
+          "offer": "10% off at the Gun Van",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-7c13745b8b2325f4a2",
+          "label": "Railgun — FREE (GTA+ only)",
+          "factKey": "gun-van:railgun:gta-plus:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Railgun",
+          "offer": "FREE",
+          "eligibility": "gta-plus",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-8696d77619f969d318",
+          "label": "Molotovs — 10% off at the Gun Van",
+          "factKey": "gun-van:molotovs:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Molotovs",
+          "offer": "10% off at the Gun Van",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-98918b1a4db29e2376",
+          "label": "Stun Gun — FREE (GTA+ only)",
+          "factKey": "gun-van:stun gun:gta-plus:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Stun Gun",
+          "offer": "FREE",
+          "eligibility": "gta-plus",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-9b4b1daa4792192d85",
+          "label": "Candy Cane — FREE",
+          "factKey": "gun-van:candy cane:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Candy Cane",
+          "offer": "FREE",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "primary"
+        },
+        {
+          "id": "auto-9f30eddedaa4c24e3d",
+          "label": "Up-n-Atomizer — 10% off at the Gun Van",
+          "factKey": "gun-van:up n atomizer:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Up-n-Atomizer",
+          "offer": "10% off at the Gun Van",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-cf5d4386d0671ce690",
+          "label": "Firework Launcher — FREE",
+          "factKey": "gun-van:firework launcher:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            },
+            {
+              "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+              "kind": "gtabase",
+              "scope": "weekly",
+              "publishedOn": "2026-12-16"
+            }
+          ],
+          "entity": "Firework Launcher",
+          "offer": "FREE",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "primary"
+        },
+        {
+          "id": "auto-cf8fdc73dd8fc5eaea",
+          "label": "Molotovs — FREE (GTA+ only)",
+          "factKey": "gun-van:molotovs:gta-plus:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Molotovs",
+          "offer": "FREE",
+          "eligibility": "gta-plus",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-e3f5f6fd44a4f09615",
+          "label": "Sticky Bombs — 10% off at the Gun Van",
+          "factKey": "gun-van:sticky bombs:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Sticky Bombs",
+          "offer": "10% off at the Gun Van",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-f218f93ba4e5bbeb34",
+          "label": "Unholy Hellbringer — FREE (GTA+ only)",
+          "factKey": "gun-van:unholy hellbringer:gta-plus:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Unholy Hellbringer",
+          "offer": "FREE",
+          "eligibility": "gta-plus",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other weekly items",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-8def4da1c10a1be48e",
+          "label": "Festive events — Look for The Gooch, Weazel Plaza Shootout and Yeti Hunt during the holiday event.",
+          "factKey": "other:festive events:all:all",
+          "startsAt": "2026-12-17T10:00:00.000Z",
+          "expiresAt": "2027-01-06T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "windowPolicy": "independent",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "scope": "weekly",
+              "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
+            }
+          ],
+          "entity": "Festive events",
+          "offer": "Look for The Gooch, Weazel Plaza Shootout and Yeti Hunt during the holiday event.",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-9268009b0e710b4db8",
+          "label": "Galileo Park — Time Trial",
+          "factKey": "other:galileo park:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Galileo Park",
+          "offer": "Time Trial",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-987e9e50ef1de22bb6",
+          "label": "Business Trip — Premium Race",
+          "factKey": "other:business trip:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "Business Trip",
+          "offer": "Premium Race",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-f6e0fb879a441802e7",
+          "label": "The Project Breakaway File — Priority File",
+          "factKey": "other:the project breakaway file:all:all",
+          "startsAt": "2026-12-23T10:00:00.000Z",
+          "expiresAt": "2026-12-30T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-23"
+            }
+          ],
+          "entity": "The Project Breakaway File",
+          "offer": "Priority File",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+          "progressGroup": "none"
+        }
+      ]
+    },
+    {
+      "id": "gta-plus",
+      "title": "GTA+ benefits",
+      "completeness": "complete",
+      "items": [
+        {
+          "id": "auto-0c4f8e167587c98a19",
+          "label": "Karin Kuruma (Armored) — Free at the Vinewood Car Club. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:karin kuruma armored:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Karin Kuruma (Armored)",
+          "offer": "Free at the Vinewood Car Club.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-2496bf15204ddaa9f2",
+          "label": "Payphone Hits — 3X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:payphone hits:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Payphone Hits",
+          "offer": "3X GTA$ & RP",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-34bac458c97e6720e8",
+          "label": "Security Contracts — 2X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:security contracts:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Security Contracts",
+          "offer": "2X GTA$ & RP",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-3c3716e75b689b8606",
+          "label": "Red-Nosed Costume — Free wardrobe reward. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:red nosed costume:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Red-Nosed Costume",
+          "offer": "Free wardrobe reward.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-50e526c61fc79ef8fa",
+          "label": "Nutcracker Costume — Free wardrobe reward. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:nutcracker costume:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Nutcracker Costume",
+          "offer": "Free wardrobe reward.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-5f0168b6803292bddd",
+          "label": "Eclipse Towers Penthouse Suite 3 — Free through Dynasty 8. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:eclipse towers penthouse suite 3:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Eclipse Towers Penthouse Suite 3",
+          "offer": "Free through Dynasty 8.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-66f4d2edf6ecb398b7",
+          "label": "Benefactor LRC GT — Free at the Vinewood Car Club with the limited-time Terroil livery. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:benefactor lrc gt:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Benefactor LRC GT",
+          "offer": "Free at the Vinewood Car Club with the limited-time Terroil livery.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-8665d88cd85fc6b859",
+          "label": "Turquoise/Red Flip Chameleon Paint — Free at Auto Shops and mod bays. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:turquoise red flip chameleon paint:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Turquoise/Red Flip Chameleon Paint",
+          "offer": "Free at Auto Shops and mod bays.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-881384aaca1280fff8",
+          "label": "Anodized Blue Pearl Chameleon Wheel Paint — Free at Auto Shops and mod bays. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:anodized blue pearl chameleon wheel paint:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Anodized Blue Pearl Chameleon Wheel Paint",
+          "offer": "Free at Auto Shops and mod bays.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-8a6f3072333f4c3875",
+          "label": "Turquoise/Red Flip Chameleon Wheel Paint — Free at Auto Shops and mod bays. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:turquoise red flip chameleon wheel paint:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Turquoise/Red Flip Chameleon Wheel Paint",
+          "offer": "Free at Auto Shops and mod bays.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "gta-plus",
+          "progressPeriodId": "2026-12-10"
+        },
+        {
+          "id": "auto-a2a2458c165338d751",
+          "label": "Blue Camo Yeti Bomber Zipped and Cuffed Sweats — Free clothing set. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:blue camo yeti bomber zipped and cuffed sweats:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Blue Camo Yeti Bomber Zipped and Cuffed Sweats",
+          "offer": "Free clothing set.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-a5aeffc6ed88363f22",
+          "label": "Agency Properties, Upgrades and Modifications — 50% off. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:agency properties upgrades and modifications:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Agency Properties, Upgrades and Modifications",
+          "offer": "50% off.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-cbf1c9d58b42dcd3ed",
+          "label": "Vinewood Car Club showroom stock — 40% off other showroom vehicles. (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:vinewood car club showroom stock:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Vinewood Car Club showroom stock",
+          "offer": "40% off other showroom vehicles.",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-f475099465779b604d",
+          "label": "Freemode Challenges and Events — 4X GTA$ & RP (GTA+ only) (PS5, Xbox Series X|S, PC Enhanced)",
+          "factKey": "gta-plus:freemode challenges and events:gta-plus:enhanced",
+          "startsAt": "2026-12-10T10:00:00.000Z",
+          "expiresAt": "2027-01-13T23:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "official",
+          "sources": [
+            {
+              "kind": "rockstar",
+              "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+              "scope": "membership"
+            }
+          ],
+          "entity": "Freemode Challenges and Events",
+          "offer": "4X GTA$ & RP",
+          "eligibility": "gta-plus",
+          "platform": "enhanced",
+          "sourceUrl": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+          "progressGroup": "none"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+      "kind": "intel",
+      "scope": "weekly",
+      "publishedOn": "2026-12-23"
+    },
+    {
+      "kind": "rockstar",
+      "scope": "weekly",
+      "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
+    },
+    {
+      "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
+      "kind": "gtabase",
+      "scope": "weekly",
+      "publishedOn": "2026-12-16"
+    },
+    {
+      "kind": "rockstar",
+      "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+      "scope": "membership"
+    }
+  ],
+  "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+  "nextBoundaryAt": "2026-12-29T23:00:00.000Z",
+  "completeness": "complete",
+  "missingAreas": [],
+  "resolvedAreas": 11,
+  "requiredAreas": 11,
+  "completenessNote": "Weekly update 2026-12-24: 11/11 required areas confirmed or explicitly absent.",
+  "revision": "abf8170282b55f1d850bd72e8d23286dc256342cb7b3aecf1281034255e6f6be",
+  "generatedAt": "2026-12-24T16:15:08.246Z"
+}
