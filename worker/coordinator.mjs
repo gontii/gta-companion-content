@@ -4,12 +4,12 @@ import { rebuildWeeklyLocations } from '../scripts/weekly-locations.mjs';
 import { collectSectionEvidence, inspectSectionCoverage, stampCompleteness, AREA_LABELS } from '../scripts/section-coverage.mjs';
 import { supplementReviewedFacts, normalizeReviewedSources } from '../scripts/reviewed-weekly.mjs';
 import { AiBudget } from '../scripts/ai-budget.mjs';
-import { SourceService } from '../scripts/source-service.mjs';
+import { weeklyOfferFilter } from '../scripts/content-health.mjs';
+import { SourceService, currentWeeklyWindow } from '../scripts/source-service.mjs';
 import { weeklyRotationFallback } from '../scripts/game-settings.mjs';
 import { needsTranscriptSupplement } from '../scripts/transcript-corroboration.mjs';
 import { agreeSources, factKey, factWindow, hash, mergeFacts, upgradeLegacy, validateSnapshot, FACT_VALIDATION_VERSION } from '../scripts/facts.mjs';
-import { collectEvents, nextCheck, projectContent, windowFromDays, localParts, atLocal, MINUTE, DAY, TIMING_POLICY_VERSION } from '../scripts/temporal.mjs';
-import { thursdayWeekId } from '../scripts/weekly-core.mjs';
+import { collectEvents, nextCheck, projectContent, windowFromDays, localParts, MINUTE, DAY, TIMING_POLICY_VERSION } from '../scripts/temporal.mjs';
 import { safeFetch, readBounded } from '../scripts/http.mjs';
 import { verifyAppRender } from '../scripts/publication-verification.mjs';
 import { checkOfferSignals } from '../scripts/time-limited-offers.mjs';
@@ -116,6 +116,9 @@ export class PublicationEngine {
     state.lastAttemptAt = new Date(now).toISOString();
     await this.store.put('state', state);
     let nextAt = now + 15 * MINUTE;
+    const edition = currentWeeklyWindow(now);
+    const currentWeek = localParts(edition.startsAt).date;
+    const expectedAt = Date.parse(edition.startsAt);
     try {
       if (this.env.PUBLICATION_MODE === 'observe' && await this.store.get('tgg-probe-requested') &&
           ((await this.store.get('tgg-probe-next-at')) || 0) <= now) {
@@ -219,7 +222,15 @@ export class PublicationEngine {
         state.lastSourceCheckAt = new Date(now).toISOString();
         state.sources = result.documents.map(d => ({ ...d.source, current: d.current, period: d.period, facts: d.facts.length, rejected: d.rejected.length }));
         state.sourceFailures = result.failures;
-        await this.store.put('section-evidence', collectSectionEvidence(result.documents, thursdayWeekId(new Date(now)), localParts(now).date));
+        // Log only bounded reason codes and counts, never quotes or request URLs.
+        const reasonCode = reason => /^[a-z][a-z0-9_]{0,80}$/.test(reason) ? reason : 'source_error';
+        console.log(JSON.stringify({ event: 'content_sources', week: currentWeek,
+          failures: result.failures.map(f => ({ kind: f.kind, reason: reasonCode(f.reason) })),
+          sources: result.documents.map(d => ({ kind: d.source.kind, current: d.current,
+            start: d.period?.startId, end: d.period?.endId, candidates: d.facts.length,
+            rejected: [...new Set(d.rejected.map(r => reasonCode(r.reason)))].slice(0, 10) })),
+          approved: approved.length }));
+        await this.store.put('section-evidence', collectSectionEvidence(result.documents, currentWeek, localParts(now).date));
         await service.prune();
         state.offerSignals = await checkOfferSignals({ publication: master, acknowledged: offerAcknowledgements.urls, now });
         await this.store.put('offer-signals', state.offerSignals);
@@ -238,9 +249,8 @@ export class PublicationEngine {
           state.events = collectEvents({ weekId: f.startsOn, ...factWindow(f), label: f.entity, sourceUrl: f.sources[0].url }, state.events, now);
         }
         const projected = publicSnapshot(projectContent(master, now));
-        const currentWeekForStamp = thursdayWeekId(new Date(now));
-        if (projected.weekId === currentWeekForStamp) {
-          const stamped = stampCompleteness(projected, inspectSectionCoverage(projected, await this.store.get('section-evidence'), now, currentWeekForStamp, atLocal(currentWeekForStamp, 11 * 60)));
+        if (projected.weekId === currentWeek) {
+          const stamped = stampCompleteness(projected, inspectSectionCoverage(projected, await this.store.get('section-evidence'), now, currentWeek, expectedAt));
           // Reappend so the key order does not depend on whether the previous
           // master already carried the flag. The publication hash is the JSON.
           const flag = {};
@@ -351,8 +361,6 @@ export class PublicationEngine {
         state.lastVerifiedAt = new Date().toISOString();
         await this.queueHistory(publication, state.lastVerifiedAt);
       }
-      const currentWeek = thursdayWeekId(new Date(now));
-      const expectedAt = atLocal(currentWeek, 11 * 60);
       state.sectionCoverage = inspectSectionCoverage(publication, await this.store.get('section-evidence'), now, currentWeek, expectedAt);
       state.sectionCoverage.revision = publication?.revision || null;
       await this.env.CONTENT_KV.put('weekly:receipt', JSON.stringify({ weekId: publication?.weekId || null,
@@ -360,7 +368,10 @@ export class PublicationEngine {
         verificationMode: state.verificationMode || null, verifiedAt: state.lastVerifiedAt || null, lastRunAt: new Date(now).toISOString(), sectionCoverage: state.sectionCoverage,
         offerSignals: { checkedAt: state.offerSignals?.checkedAt || null, error: state.offerSignals?.error || null,
           unreviewed: (state.offerSignals?.unreviewed || []).slice(0, 10).map(p => ({ kind: p.kind, title: String(p.title || '').slice(0, 200), url: p.url, publishedAt: p.publishedAt })) } }));
-      const missing = !master || master.weekId < currentWeek || !projectContent(master, now).sections.filter(s => !['gta-plus', 'dlc'].includes(s.id)).flatMap(s => s.items).some(i => Date.parse(i.startsAt) >= expectedAt && Date.parse(i.expiresAt) <= atLocal(new Date(Date.parse(currentWeek) + 7 * DAY).toISOString().slice(0, 10), 660));
+      const weeklyWindow = weeklyOfferFilter(currentWeek, now);
+      const missing = publication?.weekId !== currentWeek || !projectContent(publication, now).sections.some(section =>
+        !['gta-plus', 'dlc'].includes(section.id) && section.items.some(item =>
+          item.eligibility !== 'gta-plus' && weeklyWindow(item)));
       state.awaitingOfficial = !state.sources?.some(s => s.kind === 'rockstar' && s.scope === 'weekly' && s.current && s.facts > 0);
       state.pending = missing || state.awaitingOfficial || state.sectionCoverage.unresolved.length > 0;
       state.expectedAt = new Date(expectedAt).toISOString();

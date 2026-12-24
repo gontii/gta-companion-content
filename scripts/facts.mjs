@@ -4,20 +4,27 @@ import { rotationSlot } from './section-coverage.mjs';
 import { validDay, windowFromDays, addDays, atLocal, localParts, activeAt, normalizeWeeklyTiming, isWeeklyPeriod } from './temporal.mjs';
 import { thursdayWeekId, extractDateRange, extractPublishedWeekId, cleanText, stripTags, buildWeeklyContent } from './weekly-core.mjs';
 import editorialPeriods from '../events/editorial-periods.json' with { type: 'json' };
+import holidays from '../events/reviewed-weekly-2652.json' with { type: 'json' };
 import halloweenEvent from '../events/halloween-challenges-2026-10.json' with { type: 'json' };
 
 export const SECTION_TITLES = {
   bonuses: 'Best bonuses', challenge: 'Weekly challenge', 'free-vehicles': 'Free rewards & prize vehicles',
   discounts: 'Discounts & Offers', 'gun-van': 'Gun Van', other: 'Other weekly items', 'gta-plus': 'GTA+ benefits',
 };
-export const FACT_VALIDATION_VERSION = 17;
+export const FACT_VALIDATION_VERSION = 18;
 export const normal = s => String(s || '').normalize('NFKC').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 export const numbers = s => (String(s).replace(/(?<=\d)[, ](?=\d{3}\b)/g, '').match(/\d+(?:\.\d+)?/g) || []).sort();
 export const factKey = f => [f.section, normal(f.entity), f.eligibility, f.platform].join(':');
 export { factSignature } from './offer-traits.mjs';
 import { factSignature, offerTraits } from './offer-traits.mjs';
+export const holidayRotations = holidays.filter(f => f.section === 'challenge');
+
 export function factWindow(f) {
-  return { ...windowFromDays(f.startsOn, f.endsOn, f.windowPolicy !== 'independent' && f.section !== 'gta-plus' && !f.sources?.some(s => s.scope === 'membership') && isWeeklyPeriod(f.startsOn, f.endsOn)), ...(f.timing || {}) };
+  // Date-only weekly rotations expire at the estimated next reset, including
+  // the two Wednesday starts. Independent gifts retain their stated dates.
+  const weekly = f.windowPolicy !== 'independent' && f.section !== 'gta-plus' && !f.sources?.some(s => s.scope === 'membership') &&
+    (isWeeklyPeriod(f.startsOn, f.endsOn) || holidayRotations.some(r => r.startsOn === f.startsOn && r.endsOn === f.endsOn));
+  return { ...windowFromDays(f.startsOn, f.endsOn, weekly), ...(f.timing || {}) };
 }
 export async function hash(value) {
   const bytes = new TextEncoder().encode(typeof value === 'string' ? value : JSON.stringify(value));
@@ -44,7 +51,12 @@ export function articleDocument(source, now = new Date()) {
   const publishedOn = extractPublishedWeekId(html);
   const selected = html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/i)?.[1] || html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || html;
   const text = stripTags(stripSectionBlocks(selected));
-  let period = extractDateRange(html, { publishedWeekId: publishedOn, now });
+  // Weekly headlines describe the rotation. The body may already list next
+  // week's challenge, which must not re-date the entire outgoing article.
+  const headline = html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1];
+  const datedHeadline = ['intel', 'holdtoreset'].includes(source.kind) && headline &&
+    extractDateRange(headline, { publishedWeekId: publishedOn, now });
+  let period = datedHeadline || extractDateRange(html, { publishedWeekId: publishedOn, now });
   let periodEvidence;
   // iGTA dates the named weekly edition, not its Wednesday publication. A
   // Thursday weekly title defines the seven-day window; retain the exact title
@@ -65,7 +77,7 @@ export function articleDocument(source, now = new Date()) {
     cards = parsed.sections.map(s => `${s.title}:\n${s.items.map(i => i.label).join('\n')}`).join('\n');
   } catch { /* A partial article can still supply independently grounded facts. */ }
   const titledText = periodEvidence ? `${periodEvidence}\n${text}` : text;
-  const normalized = cards && !['igta', 'gtaboss', 'reddit'].includes(source.kind) ? `Structured offers parsed from the article (${period?.rangeText || ''}):\n${cards}\n\nArticle:\n${titledText}` : titledText;
+  const normalized = cards && !['igta', 'gtaboss', 'reddit', 'holdtoreset'].includes(source.kind) ? `Structured offers parsed from the article (${period?.rangeText || ''}):\n${cards}\n\nArticle:\n${titledText}` : titledText;
   return { ...source, text: normalized.slice(0, 35_000), publishedOn, period, ...(periodEvidence ? { periodEvidence } : {}),
     source: { url: source.sourceUrl, kind: source.kind, scope: source.scope || 'weekly', publishedOn } };
 }
@@ -179,7 +191,8 @@ export function validateFacts(raw, doc) {
         timing = { startsAt: new Date(start).toISOString(), expiresAt: new Date(end).toISOString(), originalZone: t.originalZone, precision: 'time', timingConfidence: 'confirmed' };
       }
       accepted.push({ section: f.section, entity: cleanText(f.entity), offer: cleanText(f.offer), eligibility: f.eligibility,
-        platform: f.platform, startsOn: f.startsOn, endsOn: f.endsOn,
+        platform: f.section === 'discounts' && normal(f.entity) === 'hsw upgrades' ? 'enhanced' : f.platform,
+        startsOn: f.startsOn, endsOn: f.endsOn,
         evidence: cleanText(f.evidence), dateEvidence: cleanText(f.dateEvidence),
         ...(doc.source.kind === 'tgg' ? { offsetMs: f.offsetMs } : {}), ...(timing ? { timing } : {}), sources: [doc.source] });
     } catch (error) { rejected.push({ entity: typeof f?.entity === 'string' ? f.entity.slice(0, 80) : '?', reason: error.message }); }
@@ -187,7 +200,22 @@ export function validateFacts(raw, doc) {
   return { facts: accepted, rejected };
 }
 
+// A duplicated Gun Van row can list two prices for the same audience.
+// Such a source can still confirm stock, but cannot confirm either price.
+function unambiguousGunPrices({ facts }) {
+  const prices = new Map();
+  const key = f => factKey(f) + ':' + f.startsOn + ':' + f.endsOn;
+  const price = f => f.section === 'gun-van' && ['discount', 'free'].includes(offerTraits(f)?.type);
+  for (const f of facts.filter(price)) {
+    const terms = offerTraits(f);
+    if (!prices.has(key(f))) prices.set(key(f), new Set());
+    prices.get(key(f)).add(terms.type + ':' + terms.amount);
+  }
+  return facts.filter(f => !price(f) || prices.get(key(f)).size === 1);
+}
+
 export function agreeSources(documents, allowTgg) {
+  documents = documents.map(d => ({ ...d, facts: unambiguousGunPrices(d) }));
   const official = documents.filter(d => d.source.kind === 'rockstar').flatMap(d => d.facts);
   const intel = documents.filter(d => d.source.kind === 'intel').flatMap(d => d.facts);
   const base = documents.filter(d => d.source.kind === 'gtabase').flatMap(d => d.facts);
@@ -195,7 +223,7 @@ export function agreeSources(documents, allowTgg) {
   const approved = new Map(official.map(f => [periodKey(f), { ...f, confidence: 'official' }]));
   // Keep the original pair first. Extra weekly sources confirm an anchor, never
   // each other: copied community posts cannot form a self-confirming quorum.
-  const extra = documents.filter(d => ['igta', 'gtaboss', 'reddit'].includes(d.source.kind) && d.current)
+  const extra = documents.filter(d => ['igta', 'gtaboss', 'reddit', 'holdtoreset'].includes(d.source.kind) && d.current)
     .flatMap(d => d.facts);
   const transcripts = documents.filter(d => d.source.kind === 'tgg' && d.current).flatMap(d => d.facts);
   const pairs = [[intel, base], [intel, extra], [base, extra], [intel, transcripts], [base, transcripts], [extra, transcripts]];

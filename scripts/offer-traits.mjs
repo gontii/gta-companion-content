@@ -26,6 +26,7 @@ export function offerTraits(f) {
   }
   match = /^win an adversary mode to receive gta\$(\d+)$/.exec(text);
   if (match) return {type:'weekly-challenge', activity:'Adversary Mode', action:'win', reward:Number(match[1])};
+  if (text === 'time trial' || text === 'premium race') return { type: text };
   if (text === 'priority file') return {type:'priority-file'};
   // Acquisition conditions, rank/count, consecutive days, claim windows, membership
   // and platform remain exact. No edit distance, substring or language-model voting.

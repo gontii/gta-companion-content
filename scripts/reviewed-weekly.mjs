@@ -9,9 +9,17 @@ import week2648 from '../events/reviewed-weekly-2648.json' with { type: 'json' }
 import week2649 from '../events/reviewed-weekly-2649.json' with { type: 'json' };
 import week2650 from '../events/reviewed-weekly-2650.json' with { type: 'json' };
 import week2651 from '../events/reviewed-weekly-2651.json' with { type: 'json' };
-const corrections = [...current, ...latest, ...week2644, ...week2645, ...week2646, ...week2647, ...week2648, ...week2649, ...week2650, ...week2651];
+import holidays from '../events/reviewed-weekly-2652.json' with { type: 'json' };
+const corrections = [...current, ...latest, ...week2644, ...week2645, ...week2646, ...week2647, ...week2648, ...week2649, ...week2650, ...week2651, ...holidays];
 const reviewed = [...previous, ...corrections];
-import { factKey, factWindow, normal } from './facts.mjs';
+import { factKey, factWindow, holidayRotations, normal } from './facts.mjs';
+
+// The two holiday rotations were announced with Wednesday start dates.
+// Use these bounds only during the specific corroborated event.
+export function holidayRotation(now) {
+  return holidayRotations.find(f => now >= Date.parse(factWindow(f).startsAt) &&
+    now < Date.parse(factWindow(f).expiresAt));
+}
 
 // Zatwierdzone uzupełnienie wydania 2638. Wypełnia braki, nie nadpisuje
 // istniejących korekt ani świeższych faktów dostarczonych przez źródła.
@@ -24,6 +32,14 @@ export function supplementReviewedFacts(master, facts, now) {
   // Two sources reverse this same Bail Office name. Do not publish it twice.
   facts = facts.filter(f => !(f.section === 'bonuses' && normal(f.entity) === 'bail office standard and most wanted targets' &&
     active.some(a => a.section === f.section && normal(a.entity) === 'standard and most wanted bail office targets' && a.eligibility === f.eligibility)));
+  // The holiday calendar names one challenge per period, including the
+  // Wednesday handover. Prevent Thursday's fallback from extending it.
+  const challenge = holidayRotation(now);
+  if (challenge) facts = facts.filter(f => f.section !== 'challenge' ||
+    f.endsOn < challenge.startsOn || f.startsOn > challenge.endsOn);
+  // Weekly summaries repeat the longer official holiday discount.
+  facts = facts.filter(f => !holidays.some(h => h.confidence === 'official' && factKey(h) === factKey(f) &&
+    h.startsOn <= f.startsOn && f.endsOn <= h.endsOn));
   const keys = new Set(facts.map(factKey));
   const existing = master?.sections?.flatMap(s => s.items) || [];
   const additions = reviewed.filter(f => {

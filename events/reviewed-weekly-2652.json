@@ -1,0 +1,130 @@
+[
+  {
+    "section": "challenge",
+    "entity": "Snowball Deathmatches",
+    "offer": "Win 5 Snowball Deathmatches to earn GTA$200,000.",
+    "startsOn": "2026-12-23",
+    "endsOn": "2026-12-29",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "intel",
+        "scope": "weekly",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/"
+      },
+      {
+        "kind": "holdtoreset",
+        "scope": "weekly",
+        "url": "https://holdtoreset.com/gta-online-weekly-reset/"
+      }
+    ],
+    "confidence": "corroborated",
+    "targetCount": 5
+  },
+  {
+    "section": "challenge",
+    "entity": "Pizza Deliveries",
+    "offer": "Complete 10 Pizza Deliveries to earn GTA$200,000.",
+    "startsOn": "2026-12-30",
+    "endsOn": "2027-01-06",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "intel",
+        "scope": "weekly",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/"
+      },
+      {
+        "kind": "holdtoreset",
+        "scope": "weekly",
+        "url": "https://holdtoreset.com/gta-online-weekly-reset/"
+      }
+    ],
+    "confidence": "corroborated",
+    "targetCount": 10
+  },
+  {
+    "section": "free-vehicles",
+    "entity": "Holiday login gifts",
+    "offer": "Log in to receive 20 Firework Rockets, full snacks, armor and ammo, the Brown Festive Reindeer Hat, Silver Reindeer Pendant, Champagne Pop Fitted Jacket and Pants.",
+    "startsOn": "2026-12-23",
+    "endsOn": "2026-12-29",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "intel",
+        "scope": "weekly",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/"
+      },
+      {
+        "kind": "holdtoreset",
+        "scope": "weekly",
+        "url": "https://holdtoreset.com/gta-online-weekly-reset/"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "free-vehicles",
+    "entity": "White Festive Reindeer Hat",
+    "offer": "Rockstar Mailing List subscribers only. Log in to receive the hat within 72 hours.",
+    "startsOn": "2026-12-23",
+    "endsOn": "2026-12-29",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "intel",
+        "scope": "weekly",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/"
+      },
+      {
+        "kind": "holdtoreset",
+        "scope": "weekly",
+        "url": "https://holdtoreset.com/gta-online-weekly-reset/"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "Festive events",
+    "offer": "Look for The Gooch, Weazel Plaza Shootout and Yeti Hunt during the holiday event.",
+    "startsOn": "2026-12-17",
+    "endsOn": "2027-01-06",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "scope": "weekly",
+        "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
+      }
+    ],
+    "confidence": "official"
+  },
+  {
+    "section": "discounts",
+    "entity": "HSW Upgrades",
+    "offer": "40% off",
+    "startsOn": "2026-12-17",
+    "endsOn": "2027-01-06",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "enhanced",
+    "sources": [
+      {
+        "kind": "rockstar",
+        "scope": "weekly",
+        "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
+      }
+    ],
+    "confidence": "official"
+  }
+]

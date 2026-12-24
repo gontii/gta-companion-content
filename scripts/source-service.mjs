@@ -1,5 +1,6 @@
+import { extractHoldToReset } from './hold-to-reset.mjs';
 import { extractWeeklyRotations } from './weekly-rotations.mjs';
-import { resolveIgtaSource, resolveGtaBossSource, resolveRedditSource } from './additional-sources.mjs';
+import { resolveIgtaSource, resolveGtaBossSource, resolveRedditSource, resolveHoldToResetSource } from './additional-sources.mjs';
 import { extractRockstarFacts } from './rockstar-facts.mjs';
 import { resolveRockstarNewswireSource, resolveRockstarMonthlySource, resolveRockstarIntelSource, resolveGtabaseSource, cleanText, thursdayWeekId } from './weekly-core.mjs';
 import { articleDocument, hash, validateFacts, FACT_VALIDATION_VERSION } from './facts.mjs';
@@ -14,6 +15,7 @@ export const WEBSITE_SOURCES = [
   ['intel', resolveRockstarIntelSource, 'weekly'],
   ['gtabase', resolveGtabaseSource, 'weekly'],
   ['rockstar', resolveRockstarMonthlySource, 'membership'],
+  ['holdtoreset', resolveHoldToResetSource, 'weekly'],
   ['igta', resolveIgtaSource, 'weekly'],
   ['gtaboss', resolveGtaBossSource, 'weekly'],
   ['reddit', resolveRedditSource, 'weekly'],
@@ -163,13 +165,14 @@ export class SourceService {
         doc.current = current;
         // A current article alone does not establish a complete edition.
         const officialSufficient = documents.some(d => d.source.kind === 'rockstar' && d.source.scope === 'weekly' && new Set(d.facts.map(f => f.section)).size >= 4);
-        const rotations = current ? extractWeeklyRotations(doc) : { facts: [], rejected: [] };
+        const extractRotations = kind === 'holdtoreset' ? extractHoldToReset : extractWeeklyRotations;
+        const rotations = current ? extractRotations(doc) : { facts: [], rejected: [] };
         if (current && kind === 'rockstar') {
           const official = extractRockstarFacts(doc);
           rotations.facts.push(...official.facts);
           rotations.rejected.push(...official.rejected);
         }
-        if (['igta', 'gtaboss', 'reddit'].includes(kind)) {
+        if (['igta', 'gtaboss', 'reddit', 'holdtoreset'].includes(kind)) {
           // New sources do not add billable extraction calls. Their narrow parser
           // can confirm rotations; budget and transcript limits remain unchanged.
           await this.diagnostic(doc, rotations);

@@ -55,3 +55,21 @@ test('ongoing general bonuses cross the Thursday reset with original validity an
   assert.ok(after.sections.find(s => s.id === 'bonuses').items.some(i => i.entity === 'All Contact Missions' && i.expiresAt.startsWith('2026-12-02')));
   assert.equal(after.sections.find(s => s.id === 'free-vehicles').items.length,0);
 });
+
+test('Dec 31 accepts the verified Wednesday rotation on six platforms, never last week’s snapshot', async () => {
+  const now = Date.parse('2026-12-31T10:05Z');
+  const shifted = date => fixture({index:{date,updated:Date.parse(date+'T10:00:11Z')/1000}});
+  const { storage, read } = shifted('2026-12-30');
+  const previous = shifted('2026-12-23');
+  await weeklyRotationFallback(storage, [], Date.parse('2026-12-24T10:05Z'), previous.read);
+  await assert.rejects(weeklyRotationFallback(storage, [], now, previous.read), /reset_unconfirmed/);
+  const facts = await weeklyRotationFallback(storage, [], now, read);
+  assert.deepEqual(facts.map(f => f.entity), ['Gallivanter Baller ST-D','Benefactor SM722']);
+  assert.ok(facts.every(f => f.startsOn === '2026-12-30' && f.endsOn === '2027-01-06'));
+  const snap = projectContent(await mergeFacts(null, facts, now), now);
+  snap.generatedAt = new Date(now).toISOString(); snap.revision = 'c'.repeat(64);
+  const [article, app] = (await createBundle(snap, null, now)).values;
+  assert.equal(article.issue, '2653');
+  assert.ok(app.sections.flatMap(s => s.items).every(i => i.sourceUrl.endsWith('/2653#sources')));
+  await assert.rejects(weeklyRotationFallback(storage, [], Date.parse('2027-01-07T10:05Z'), read), /reset_unconfirmed/);
+});

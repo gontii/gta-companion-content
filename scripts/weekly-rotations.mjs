@@ -51,7 +51,7 @@ export function extractDatedBonuses(doc, fallbackEvidence = '') {
 export function extractWeeklyRotations(doc) {
   if (!['intel', 'gtabase', 'igta', 'gtaboss', 'reddit'].includes(doc.source.kind) || !doc.period) return { facts: [], rejected: [] };
   const text = stripTags(doc.html);
-  const dates = doc.periodEvidence || doc.text.match(/(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:st|nd|rd|th)?\s*(?:[-–—]|to|through)\s*(?:(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+)?\d{1,2}(?:st|nd|rd|th)?(?:,?\s+20\d{2})?/i)?.[0];
+  const dates = doc.periodEvidence || (doc.text.includes(doc.period.quote) && doc.period.quote) || doc.text.match(/(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:st|nd|rd|th)?\s*(?:[-–—]|to|through)\s*(?:(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+)?\d{1,2}(?:st|nd|rd|th)?(?:,?\s+20\d{2})?/i)?.[0];
   if (!dates) return { facts: [], rejected: [] };
   const raw = [];
   const make = (section, entity, offer, evidence) => raw.push({ section, entity: bareName(entity), offer, evidence,
@@ -90,7 +90,7 @@ export function extractWeeklyRotations(doc) {
   let stockSection = doc.html.match(/<h[1-6][^>]*>\s*Gun Van(?: Contents| Primary Discounts| Inventory(?: and Discounts)?)?\s*<\/h[1-6]>([\s\S]*?)(?=<h[1-6]|$)/i)?.[1];
   if (doc.source.kind === 'gtabase' && stockSection) stockSection = stockSection.split(/<\/ul>/i)[0];
   const stock = (stockSection ? stripTags(stockSection) : null) || /Gun Van (?:Contents|Inventory)([\s\S]*?)(?=Premium Race|Rotating Content|Gun Van exclusive|$)/i.exec(text)?.[1];
-  if (stock) for (const entity of ['Sweeper Shotgun', 'Knuckle Dusters', 'Knife', 'Combat Shotgun', 'Precision Rifle', 'Pipe Bombs', 'Railgun', 'Stun Gun', 'Heavy Rifle', 'Grenade Launcher', 'Vintage Pistol', 'Nightstick', 'Baseball Bat', 'The Shocker', 'Service Carbine', 'Widowmaker', 'Up-n-Atomizer', 'Unholy Hellbringer', 'Tactical SMG', 'Battle Rifle', 'Compact EMP Launcher', 'Heavy Sniper', 'Pump Shotgun', 'Pipe Wrench', 'Assault Shotgun', 'Combat MG', 'SMG', 'Micro SMG', 'Carbine Rifle', 'Sniper Rifle', 'Molotovs', 'Grenades', 'Sticky Bombs', 'Tear Gas', 'Proximity Mines', 'Super Light Armor', 'Light Armor', 'Standard Armor', 'Heavy Armor', 'Super Heavy Armor']) {
+  if (stock) for (const entity of ['Candy Cane', 'Snowball Launcher', 'Firework Launcher', 'Sweeper Shotgun', 'Knuckle Dusters', 'Knife', 'Combat Shotgun', 'Precision Rifle', 'Pipe Bombs', 'Railgun', 'Stun Gun', 'Heavy Rifle', 'Grenade Launcher', 'Vintage Pistol', 'Nightstick', 'Baseball Bat', 'The Shocker', 'Service Carbine', 'Widowmaker', 'Up-n-Atomizer', 'Unholy Hellbringer', 'Tactical SMG', 'Battle Rifle', 'Compact EMP Launcher', 'Heavy Sniper', 'Pump Shotgun', 'Pipe Wrench', 'Assault Shotgun', 'Combat MG', 'SMG', 'Micro SMG', 'Carbine Rifle', 'Sniper Rifle', 'Molotovs', 'Grenades', 'Sticky Bombs', 'Tear Gas', 'Proximity Mines', 'Super Light Armor', 'Light Armor', 'Standard Armor', 'Heavy Armor', 'Super Heavy Armor']) {
     const names = entity.replaceAll(' ', '\\s+');
     const match = [...stock.matchAll(new RegExp(`(?<![\\w-])${names}(?![\\w-])`, 'gi'))].find(candidate =>
       !(['SMG', 'Carbine Rifle', 'Sniper Rifle', 'Light Armor', 'Heavy Armor', 'Grenades'].includes(entity) &&
@@ -109,12 +109,12 @@ export function extractWeeklyRotations(doc) {
     const evidence = stripTags(row);
     const free = /^([A-Za-z][A-Za-z0-9’' -]+)\s*\(\s*FREE\s*\)$/i.exec(evidence);
     if (free) { pushGunOffer(free[1].trim(), 'FREE', evidence, 'all'); continue; }
-    const pair = /^([A-Za-z][A-Za-z0-9’' -]+)\s*\((\d{1,2})%,\s*GTA\+\s*(\d{1,2})%\)$/.exec(evidence);
+    const pair = /^([A-Za-z][A-Za-z0-9’' -]+)\s*\(([1-9]\d?%),\s*GTA\+\s*([1-9]\d?%|FREE)\)$/.exec(evidence);
     if (!pair || pair[1].trim() === 'El Strickler') continue;
     const entity = pair[1].trim();
-    if (!inStock(entity) || +pair[2] <= 0 || +pair[3] <= 0) continue;
-    pushGunOffer(entity, `${pair[2]}% off at the Gun Van`, `${entity} (${pair[2]}%`, 'all');
-    pushGunOffer(entity, `${pair[3]}% off at the Gun Van`, evidence, 'gta-plus');
+    if (!inStock(entity)) continue;
+    pushGunOffer(entity, `${pair[2]} off at the Gun Van`, `${entity} (${pair[2]}`, 'all');
+    pushGunOffer(entity, pair[3] === 'FREE' ? 'FREE' : `${pair[3]} off at the Gun Van`, evidence, 'gta-plus');
   }
   if (stockSection && doc.source.kind === 'igta') for (const [, row] of stockSection.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)) {
     const evidence = stripTags(row).replace(/\.$/, '');
@@ -175,6 +175,11 @@ export function extractWeeklyRotations(doc) {
           make('discounts', entity, `${percent}% off`, evidence);
         }
       }
+    }
+  }
+  if (doc.source.kind === 'intel') {
+    for (const match of text.matchAll(/This week's (Premium Race|Time Trial) is ([A-Za-z '’-]+?)\s*\./gi)) {
+      make('other', match[2], match[1], match[0]);
     }
   }
   const challenge = /Weekly Challenge(?: for this week is)?(?:[: ]+)"?(Win (?:an?|any) Adversary Mode)"?(?:\. You'll earn| to receive) GTA\$([\d,]+)/i.exec(text);

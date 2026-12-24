@@ -1,6 +1,7 @@
 import { readBounded, safeFetch } from './http.mjs';
-import { addDays, localParts, MINUTE } from './temporal.mjs';
+import { addDays, atLocal, localParts, MINUTE } from './temporal.mjs';
 import { currentWeeklyWindow } from './source-service.mjs';
+import { holidayRotation } from './reviewed-weekly.mjs';
 import { rotationSlot } from './section-coverage.mjs';
 
 const platforms = ['ps5', 'xboxsx', 'pcrosalt', 'ps4', 'xboxone', 'pcros'];
@@ -31,7 +32,7 @@ async function readPlatform(platform, week, reset, now, read) {
   return { platform, values, event: latest.weekly_event_id, source: { kind: 'game-settings', scope: 'weekly', publishedOn: week, url } };
 }
 
-function readFacts(records, labels, objectives, startsOn) {
+function readFacts(records, labels, objectives, startsOn, endsOn) {
   if (!records.every(r => r.event === records[0].event)) throw new Error('game_settings_event_mismatch');
   const shared = key => {
     const value = records[0].values[key];
@@ -44,7 +45,7 @@ function readFacts(records, labels, objectives, startsOn) {
   // leave room for independent sources in the public edition's source limit.
   const sources = records.filter(r => ['ps5', 'xboxsx', 'pcrosalt'].includes(r.platform)).map(r => r.source);
   const add = (section, entity, offer, extra = {}) => result.push({ section, entity, offer, startsOn,
-    endsOn: addDays(startsOn, 6), eligibility: 'all', platform: 'all', confidence: 'corroborated',
+    endsOn, eligibility: 'all', platform: 'all', confidence: 'corroborated',
     sources, ...extra });
   const podium = name(shared('CASINO_PRIZE_VEHICLE_MODEL_HASH'));
   if (podium) add('free-vehicles', podium, 'Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.');
@@ -72,16 +73,19 @@ function readFacts(records, labels, objectives, startsOn) {
 }
 
 export async function weeklyRotationFallback(storage, approved, now, read = getJson) {
-  const reset = Date.parse(currentWeeklyWindow(now).startsAt);
+  const holiday = holidayRotation(now);
+  const reset = holiday ? atLocal(holiday.startsOn, 660) : Date.parse(currentWeeklyWindow(now).startsAt);
   const week = localParts(reset).date;
-  const present = new Set(approved.filter(f => f.startsOn === week && f.endsOn === addDays(week, 6)).map(f => rotationSlot(f)).filter(Boolean));
+  const endsOn = holiday?.endsOn || addDays(week, 6);
+  const present = new Set(approved.filter(f => f.startsOn === week && f.endsOn === endsOn).map(f => rotationSlot(f)).filter(Boolean));
+  if (holiday) present.add('challenge');
   if (present.size === 3) return [];
   let saved = await storage.get('game-settings-weekly');
-  if (saved?.week !== week || now >= saved.retryAt) {
+  if (saved?.week !== week || saved.endsOn !== endsOn || now >= saved.retryAt) {
     const records = await Promise.all(platforms.map(p => readPlatform(p, week, reset, now, read)));
     const [labels, objectives] = await Promise.all([read(dictionary + '/labels.json'), read(dictionary + '/weekly_objectives.json')]);
-    const facts = readFacts(records, labels, objectives, week);
-    saved = { week, facts, retryAt: now + (facts.length === 3 ? 60 : 15) * MINUTE };
+    const facts = readFacts(records, labels, objectives, week, endsOn);
+    saved = { week, endsOn, facts, retryAt: now + (facts.length === 3 ? 60 : 15) * MINUTE };
     await storage.put('game-settings-weekly', saved);
   }
   return saved.facts.filter(f => !present.has(rotationSlot(f)));

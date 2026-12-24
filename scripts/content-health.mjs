@@ -1,6 +1,20 @@
 import { reportedSectionCoverage } from './section-coverage.mjs';
 import { atLocal, localParts, addDays, projectContent } from './temporal.mjs';
 import { validatePublicPage } from '../schemas/public-weekly.mjs';
+// A rotation can begin on Wednesday and remain active across the Thursday
+// edition boundary. Only that final day can bridge into the following issue.
+export function weeklyOfferFilter(week, now) {
+  const earliest = atLocal(addDays(week, -1), 660);
+  const wednesday = atLocal(addDays(week, 6), 660);
+  const reset = atLocal(addDays(week, 7), 660);
+  const following = atLocal(addDays(week, 14), 660);
+  return item => {
+    const start = Date.parse(item.startsAt), end = Date.parse(item.expiresAt);
+    return start >= earliest && start <= now && now < end &&
+      (end <= reset || (start === wednesday && end <= following));
+  };
+}
+
 export function inspectContentStatus({ app, page, article, receipt }, now = Date.now()) {
   const today = localParts(now).date;
   const weekday = new Date(today+'T12:00:00Z').getUTCDay();
@@ -14,10 +28,10 @@ export function inspectContentStatus({ app, page, article, receipt }, now = Date
   catch { reasons.push('public_document_invalid'); }
   let projected;
   try { projected = app && projectContent(app, now); } catch { reasons.push('app_document_invalid'); }
-  const weeklyWindow = i => i.startsAt && i.expiresAt && Date.parse(i.startsAt) >= expectedAt && Date.parse(i.expiresAt) <= atLocal(addDays(expectedWeek, 7), 660);
-  const appFacts = projected?.sections?.filter(s => !['gta-plus', 'dlc'].includes(s.id)).flatMap(s => s.items).filter(weeklyWindow) || [];
+  const weeklyWindow = weeklyOfferFilter(expectedWeek, now);
+  const appFacts = projected?.sections?.filter(s => !['gta-plus', 'dlc'].includes(s.id)).flatMap(s => s.items).filter(i => i.eligibility !== 'gta-plus' && weeklyWindow(i)) || [];
   const currentApp = app?.weekId === expectedWeek && now >= Date.parse(app.startsAt) && now < Date.parse(app.expiresAt) && appFacts.length > 0;
-  const publicFacts = edition?.sections?.filter(s => s.id !== 'gta-plus').flatMap(s => s.items).filter(i => i.status === 'confirmed' && weeklyWindow(i) && now >= Date.parse(i.startsAt) && now < Date.parse(i.expiresAt)) || [];
+  const publicFacts = edition?.sections?.filter(s => s.id !== 'gta-plus').flatMap(s => s.items).filter(i => i.status === 'confirmed' && weeklyWindow(i)) || [];
   const currentPublic = edition?.weekId === expectedWeek && edition.status === 'active' && publicFacts.length > 0 && now < Date.parse(edition.expiresAt);
   if (!currentApp) reasons.push('app_week_not_current');
   if (!currentPublic) reasons.push('public_week_not_current');

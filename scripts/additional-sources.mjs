@@ -36,6 +36,16 @@ export async function resolveGtaBossSource(fetchImpl = safeFetch) {
   const sourceUrl = 'https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates';
   return { sourceUrl, html: await read(sourceUrl, fetchImpl) };
 }
+export async function resolveHoldToResetSource(fetchImpl = safeFetch) {
+  const sourceUrl = 'https://holdtoreset.com/gta-online-weekly-reset/';
+  const html = await read(sourceUrl, fetchImpl);
+  // This evergreen URL retains the first publication date across all editions.
+  const modified = html.match(/<meta[^>]+property=["']article:modified_time["'][^>]+content=["']([^"']+)["']/i)?.[1];
+  const body = html.match(/<h1\b[^>]*>GTA Online Weekly Update[\s\S]*?(?=<h2[^>]*>Stay Updated|<footer\b|<section[^>]*id="comments")/i)?.[0];
+  if (!body || !Number.isFinite(Date.parse(modified))) throw new Error('holdtoreset_edition_missing');
+  return { sourceUrl, html: `<meta property="article:published_time" content="${new Date(modified).toISOString()}"><article>${body}</article>` };
+}
+
 export function findRedditWeekly(xml) {
   for (const [, entry] of String(xml).matchAll(/<entry\b[^>]*>([\s\S]*?)<\/entry>/gi)) {
     const title = stripTags(entry.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '');

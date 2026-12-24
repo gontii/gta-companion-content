@@ -1,4 +1,4 @@
-import { hasReviewedEditionSources } from './reviewed-weekly.mjs';
+import { holidayRotation, hasReviewedEditionSources } from './reviewed-weekly.mjs';
 import { hash, validateSnapshot } from './facts.mjs';
 import { parseWeeklyContent } from '../schemas/app-weekly-parser.mjs';
 import { validatePublicWeekly, validatePublicPage, issueNumber, SECTIONS, PLATFORMS } from '../schemas/public-weekly.mjs';
@@ -6,10 +6,11 @@ import { localParts, addDays } from './temporal.mjs';
 const sections = { bonuses: 'bonuses', challenge: 'rewards', 'free-vehicles': 'rewards', discounts: 'discounts', 'gun-van': 'rotations', other: 'events', 'gta-plus': 'gta-plus' };
 const period = item => ({ startsOn: localParts(Date.parse(item.startsAt)).date,
   endsOn: addDays(localParts(Date.parse(item.expiresAt)).date, item.timingConfidence === 'confirmed' && localParts(Date.parse(item.expiresAt)).minutes > 0 ? 0 : -1) });
-function hasPlatformEvidence(sources, weekId) {
+function hasPlatformEvidence(sources, weekId, now) {
+  const holiday = holidayRotation(now);
   const platforms = new Set();
   for (const source of sources || []) {
-    if (source.kind !== 'game-settings' || source.publishedOn !== weekId) continue;
+    if (source.kind !== 'game-settings' || source.publishedOn !== (holiday?.startsOn || weekId)) continue;
     const match = /^https:\/\/api\.rdo\.gg\/tunables\/gta\/(ps5|xboxsx|pcrosalt)\/[A-F0-9]{40}\.json$/.exec(source.url);
     if (match) platforms.add(match[1]);
   }
@@ -27,13 +28,13 @@ export function compatibleAppSnapshot(snapshot) {
     const original = snapshot.sections.flatMap(s => s.items).find(i => i.id === item.id);
     if (item.sources?.length) item.sourceUrl = item.sources[0].url;
     else if (original.sources?.length) {
-      if (!hasPlatformEvidence(original.sources, snapshot.weekId) && !hasReviewedEditionSources(original, snapshot.weekId)) throw new Error('app_compatible_source_missing');
+      if (!hasPlatformEvidence(original.sources, snapshot.weekId, Date.parse(item.startsAt)) && !hasReviewedEditionSources(original, snapshot.weekId)) throw new Error('app_compatible_source_missing');
       // Installed clients can open our edition, where all immutable records are cited.
       item.sourceUrl = editionSources;
     }
   }
   if (result.sources?.length) result.sourceUrl = result.sources[0].url;
-  else if (hasPlatformEvidence(snapshot.sources, snapshot.weekId)) result.sourceUrl = editionSources;
+  else if (hasPlatformEvidence(snapshot.sources, snapshot.weekId, Date.parse(snapshot.generatedAt))) result.sourceUrl = editionSources;
   return result;
 }
 export function publicEdition(snapshot, now) {
@@ -46,7 +47,7 @@ export function publicEdition(snapshot, now) {
     const sourceIds = (item.sources || snapshot.sources || []).map(source => {
       const platform = { ps5: 'PS5', xboxsx: 'Xbox Series X|S', pcrosalt: 'PC Enhanced', ps4: 'PS4', xboxone: 'Xbox One', pcros: 'PC Legacy' }[source.url.split('/')[5]];
       const title = source.kind === 'game-settings' ? `GTA Online game settings (${platform}) via RDO.GG` :
-        ({rockstar:'Rockstar Games Newswire',intel:'RockstarINTEL',gtabase:'GTABase',igta:'IGrandTheftAuto',gtaboss:'GTA Boss',reddit:'r/gtaonline'})[source.kind] || 'Source';
+        ({rockstar:'Rockstar Games Newswire',intel:'RockstarINTEL',gtabase:'GTABase',igta:'IGrandTheftAuto',gtaboss:'GTA Boss',holdtoreset:'Hold To Reset',reddit:'r/gtaonline'})[source.kind] || 'Source';
       if (!sources.has(source.url)) sources.set(source.url, { id: `ref-${sources.size + 1}`, title, url: source.url, verifiedAt: snapshot.generatedAt });
       return sources.get(source.url).id;
     });

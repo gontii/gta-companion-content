@@ -252,3 +252,23 @@ Podczas alarmu sprawdź w logu `content_update` pola `expectedWeek`,
 `publishedWeek`, `unresolved` i `sourceFailures`. Odbiór wymaga aktualnego
 tygodnia, zgodnej potwierdzonej rewizji, odczytu sekcji aplikacji oraz
 strony bieżącego wydania. Przekaźnik GCP zapisuje kopię historii po publikacji.
+
+## Świąteczne rotacje 23 i 30 grudnia 2026
+
+Wydanie zmienia numer w czwartek o 11:00 czasu warszawskiego. Dwa wyzwania
+w `events/reviewed-weekly-2652.json` wyznaczają także środowe pobrania źródeł.
+Dla dat 23–29.12 i 30.12–06.01 koniec rotacji szacujemy na 11:00 następnego
+dnia po ostatniej podanej dacie. Oddzielne terminy prezentów, GTA+ i oferty
+z jawną godziną zachowują własne okna. Braki uruchamiają ponowienia po 5
+i 10 minutach również w środę. Czwartkowa kontrola nadal działa niezależnie.
+
+Hold To Reset potwierdza zgodne oferty z datowanego artykułu. Samodzielnie
+nie wystarcza do publikacji. Zapowiedź kolejnego wyzwania nie zmienia daty
+artykułu. Awaryjne odczyty RDO.GG w obu oknach wymagają zgodnego zdarzenia na
+sześciu platformach oraz zapisu po rozpoczęciu właściwej rotacji.
+
+W logach Workera `content_sources` podaje okres, liczby kandydatów i kody błędów
+źródeł. Wynik publikacji i kolejny termin są w `content_update`. Przy odbiorze
+należy porównać rewizje, `current`, `sectionCoverage.receiptCurrent` i listę
+`unresolved` z `/api/content-status`. Publiczny próg GCP to nadal 15 minut po
+resecie. Wewnętrzny incydent Workera ma własny próg o 13:00.

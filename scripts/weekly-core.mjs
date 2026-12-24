@@ -135,6 +135,9 @@ function rangeFromMatch(match, publishedWeekId, maxSpanDays = MAX_WEEK_SPAN_DAYS
   let startYear = parsedYear ?? publishedYear;
   // Article published in January about an event that began the prior December.
   if (parsedYear == null && publishedMonth === 0 && startMonth === 11) startYear -= 1;
+  // In “December 30–January 6, 2027” the stated year belongs to January.
+  if (parsedYear != null && endMonth < startMonth &&
+      (parsedYear === publishedYear + 1 || (publishedMonth === endMonth && parsedYear === publishedYear))) startYear = parsedYear - 1;
   const endYear = endMonth < startMonth ? startYear + 1 : startYear;
 
   const startId = dayId(startYear, startMonth, startDay);
