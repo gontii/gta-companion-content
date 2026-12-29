@@ -5,11 +5,11 @@
   "startsOn": "2026-12-24",
   "endsOn": "2026-12-30",
   "status": "active",
-  "verifiedAt": "2026-12-29T09:50:00.041Z",
-  "confirmedAt": "2026-12-29T09:50:00.041Z",
+  "verifiedAt": "2026-12-29T23:00:00.044Z",
+  "confirmedAt": "2026-12-29T23:00:00.044Z",
   "startsAt": "2026-12-24T10:00:00.000Z",
   "expiresAt": "2026-12-31T10:00:00.000Z",
-  "revision": "abf8170282b55f1d850bd72e8d23286dc256342cb7b3aecf1281034255e6f6be",
+  "revision": "245994b17b01494f064e880837b8f5e88b9efe1d52c3b0f2cebacb8e0aadb758",
   "platforms": [
     "PC Enhanced",
     "PS5",
@@ -124,40 +124,6 @@
           "gtaPlus": false,
           "sourceIds": [
             "ref-3"
-          ]
-        },
-        {
-          "id": "auto-86ee5f9e7703342611",
-          "name": "Holiday login gifts",
-          "status": "confirmed",
-          "offer": "Holiday login gifts — Log in to receive 20 Firework Rockets, full snacks, armor and ammo, the Brown Festive Reindeer Hat, Silver Reindeer Pendant, Champagne Pop Fitted Jacket and Pants.",
-          "requirements": "Log in to receive 20 Firework Rockets, full snacks, armor and ammo, the Brown Festive Reindeer Hat, Silver Reindeer Pendant, Champagne Pop Fitted Jacket and Pants.",
-          "startsOn": "2026-12-23",
-          "endsOn": "2026-12-29",
-          "startsAt": "2026-12-23T10:00:00.000Z",
-          "expiresAt": "2026-12-29T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
-          ]
-        },
-        {
-          "id": "auto-a8f62d95899eebcfd6",
-          "name": "White Festive Reindeer Hat",
-          "status": "confirmed",
-          "offer": "White Festive Reindeer Hat — Rockstar Mailing List subscribers only. Log in to receive the hat within 72 hours.",
-          "requirements": "Rockstar Mailing List subscribers only. Log in to receive the hat within 72 hours.",
-          "startsOn": "2026-12-23",
-          "endsOn": "2026-12-29",
-          "startsAt": "2026-12-23T10:00:00.000Z",
-          "expiresAt": "2026-12-29T23:00:00.000Z",
-          "claim": null,
-          "gtaPlus": false,
-          "sourceIds": [
-            "ref-1",
-            "ref-2"
           ]
         },
         {
@@ -1090,31 +1056,31 @@
       "id": "ref-1",
       "title": "RockstarINTEL",
       "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
-      "verifiedAt": "2026-12-29T09:50:00.041Z"
+      "verifiedAt": "2026-12-29T23:00:00.044Z"
     },
     {
       "id": "ref-2",
       "title": "Hold To Reset",
       "url": "https://holdtoreset.com/gta-online-weekly-reset/",
-      "verifiedAt": "2026-12-29T09:50:00.041Z"
+      "verifiedAt": "2026-12-29T23:00:00.044Z"
     },
     {
       "id": "ref-3",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
-      "verifiedAt": "2026-12-29T09:50:00.041Z"
+      "verifiedAt": "2026-12-29T23:00:00.044Z"
     },
     {
       "id": "ref-4",
       "title": "GTABase",
       "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
-      "verifiedAt": "2026-12-29T09:50:00.041Z"
+      "verifiedAt": "2026-12-29T23:00:00.044Z"
     },
     {
       "id": "ref-5",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
-      "verifiedAt": "2026-12-29T09:50:00.041Z"
+      "verifiedAt": "2026-12-29T23:00:00.044Z"
     }
   ]
 }

@@ -456,56 +456,6 @@
           "progressGroup": "primary"
         },
         {
-          "id": "auto-86ee5f9e7703342611",
-          "label": "Holiday login gifts — Log in to receive 20 Firework Rockets, full snacks, armor and ammo, the Brown Festive Reindeer Hat, Silver Reindeer Pendant, Champagne Pop Fitted Jacket and Pants.",
-          "factKey": "free-vehicles:holiday login gifts:all:all",
-          "startsAt": "2026-12-23T10:00:00.000Z",
-          "expiresAt": "2026-12-29T23:00:00.000Z",
-          "originalZone": "Europe/Warsaw",
-          "precision": "date",
-          "timingConfidence": "estimated",
-          "windowPolicy": "independent",
-          "confidence": "corroborated",
-          "sources": [
-            {
-              "kind": "intel",
-              "scope": "weekly",
-              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/"
-            }
-          ],
-          "entity": "Holiday login gifts",
-          "offer": "Log in to receive 20 Firework Rockets, full snacks, armor and ammo, the Brown Festive Reindeer Hat, Silver Reindeer Pendant, Champagne Pop Fitted Jacket and Pants.",
-          "eligibility": "all",
-          "platform": "all",
-          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
-          "progressGroup": "none"
-        },
-        {
-          "id": "auto-a8f62d95899eebcfd6",
-          "label": "White Festive Reindeer Hat — Rockstar Mailing List subscribers only. Log in to receive the hat within 72 hours.",
-          "factKey": "free-vehicles:white festive reindeer hat:all:all",
-          "startsAt": "2026-12-23T10:00:00.000Z",
-          "expiresAt": "2026-12-29T23:00:00.000Z",
-          "originalZone": "Europe/Warsaw",
-          "precision": "date",
-          "timingConfidence": "estimated",
-          "windowPolicy": "independent",
-          "confidence": "corroborated",
-          "sources": [
-            {
-              "kind": "intel",
-              "scope": "weekly",
-              "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/"
-            }
-          ],
-          "entity": "White Festive Reindeer Hat",
-          "offer": "Rockstar Mailing List subscribers only. Log in to receive the hat within 72 hours.",
-          "eligibility": "all",
-          "platform": "all",
-          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
-          "progressGroup": "none"
-        },
-        {
           "id": "auto-d095c5978ef86891ec",
           "label": "Nagasaki Shinobi — Podium vehicle: chance to win at the Lucky Wheel; winning is not guaranteed",
           "factKey": "free-vehicles:nagasaki shinobi:all:all",
@@ -1914,12 +1864,12 @@
     }
   ],
   "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
-  "nextBoundaryAt": "2026-12-29T23:00:00.000Z",
+  "nextBoundaryAt": "2026-12-30T10:00:00.000Z",
   "completeness": "complete",
   "missingAreas": [],
   "resolvedAreas": 11,
   "requiredAreas": 11,
   "completenessNote": "Weekly update 2026-12-24: 11/11 required areas confirmed or explicitly absent.",
-  "revision": "abf8170282b55f1d850bd72e8d23286dc256342cb7b3aecf1281034255e6f6be",
-  "generatedAt": "2026-12-29T09:50:00.041Z"
+  "revision": "245994b17b01494f064e880837b8f5e88b9efe1d52c3b0f2cebacb8e0aadb758",
+  "generatedAt": "2026-12-29T23:00:00.044Z"
 }
