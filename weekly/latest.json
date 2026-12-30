@@ -244,9 +244,9 @@
       "activity": "Prize Ride",
       "name": "Los Santos Car Meet",
       "area": "Cypress Flats → LS Car Meet map icon",
-      "note": "Enter the Car Meet and check Prize Ride Challenge in the Interaction Menu. Join the required LS Car Meet race series and check your progress after each result. Consecutive-day requirements need separate qualifying days; collect the reward from the Prize Ride menu after completion.\n\nThis week: Ubermacht SC1 — Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1.",
+      "note": "Enter the Car Meet and check Prize Ride Challenge in the Interaction Menu. Join the required LS Car Meet race series and check your progress after each result. Consecutive-day requirements need separate qualifying days; collect the reward from the Prize Ride menu after completion.\n\nThis week: Übermacht SC1 — Place top 4 in an LS Car Meet race for 3 days in a row to unlock the Übermacht SC1",
       "itemIds": [
-        "auto-f5d253cde25e6d58a6"
+        "auto-df93f30a49c3c5a273"
       ],
       "startsAt": "2026-12-30T10:00:00.000Z",
       "expiresAt": "2027-01-07T10:00:00.000Z",
@@ -259,7 +259,7 @@
       "activity": "Casino Podium",
       "name": "The Diamond Casino & Resort",
       "area": "East Vinewood → Casino map icon",
-      "note": "Enter the casino and use the Lucky Wheel in the main lobby. The podium car is a chance reward, not a guaranteed free claim. Check the wheel for your next available spin; availability can depend on your region.\n\nThis week: Nagasaki Shinobi — Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+      "note": "Enter the casino and use the Lucky Wheel in the main lobby. The podium car is a chance reward, not a guaranteed free claim. Check the wheel for your next available spin; availability can depend on your region.\n\nThis week: Nagasaki Shinobi — Podium vehicle: chance to win at the Lucky Wheel; winning is not guaranteed",
       "itemIds": [
         "auto-d095c5978ef86891ec"
       ],
@@ -507,7 +507,7 @@
         },
         {
           "id": "auto-d095c5978ef86891ec",
-          "label": "Nagasaki Shinobi — Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+          "label": "Nagasaki Shinobi — Podium vehicle: chance to win at the Lucky Wheel; winning is not guaranteed",
           "factKey": "free-vehicles:nagasaki shinobi:all:all",
           "startsAt": "2026-12-30T10:00:00.000Z",
           "expiresAt": "2027-01-07T10:00:00.000Z",
@@ -515,13 +515,45 @@
           "precision": "date",
           "timingConfidence": "estimated",
           "confidence": "corroborated",
-          "sources": [],
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-30"
+            }
+          ],
           "entity": "Nagasaki Shinobi",
-          "offer": "Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+          "offer": "Podium vehicle: chance to win at the Lucky Wheel; winning is not guaranteed",
           "eligibility": "all",
           "platform": "all",
-          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2652#sources",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
           "progressGroup": "none"
+        },
+        {
+          "id": "auto-df93f30a49c3c5a273",
+          "label": "Übermacht SC1 — Place top 4 in an LS Car Meet race for 3 days in a row to unlock the Übermacht SC1",
+          "factKey": "free-vehicles:bermacht sc1:all:all",
+          "startsAt": "2026-12-30T10:00:00.000Z",
+          "expiresAt": "2027-01-07T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-30"
+            }
+          ],
+          "entity": "Übermacht SC1",
+          "offer": "Place top 4 in a LS Car Meet Race for 3 days in a row to unlock the Übermacht SC1",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
+          "progressGroup": "extra"
         },
         {
           "id": "auto-f5d253cde25e6d58a6",
@@ -1006,6 +1038,31 @@
           "progressGroup": "none"
         },
         {
+          "id": "auto-25ccda783bc3c89d53",
+          "label": "Snowball Launcher — FREE",
+          "factKey": "gun-van:snowball launcher:all:all",
+          "startsAt": "2026-12-30T10:00:00.000Z",
+          "expiresAt": "2027-01-07T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-30"
+            }
+          ],
+          "entity": "Snowball Launcher",
+          "offer": "FREE",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
+          "progressGroup": "primary"
+        },
+        {
           "id": "auto-3e46da396eaeeb91c7",
           "label": "Up-n-Atomizer — FREE (GTA+ only)",
           "factKey": "gun-van:up n atomizer:gta-plus:all",
@@ -1156,6 +1213,31 @@
           "progressGroup": "none"
         },
         {
+          "id": "auto-8696d77619f969d318",
+          "label": "Molotovs — 10% off at the Gun Van",
+          "factKey": "gun-van:molotovs:all:all",
+          "startsAt": "2026-12-30T10:00:00.000Z",
+          "expiresAt": "2027-01-07T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-30"
+            }
+          ],
+          "entity": "Molotovs",
+          "offer": "10% off at the Gun Van",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
+          "progressGroup": "none"
+        },
+        {
           "id": "auto-98918b1a4db29e2376",
           "label": "Stun Gun — FREE (GTA+ only)",
           "factKey": "gun-van:stun gun:gta-plus:all",
@@ -1179,6 +1261,31 @@
           "platform": "all",
           "sourceUrl": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
           "progressGroup": "none"
+        },
+        {
+          "id": "auto-9b4b1daa4792192d85",
+          "label": "Candy Cane — FREE",
+          "factKey": "gun-van:candy cane:all:all",
+          "startsAt": "2026-12-30T10:00:00.000Z",
+          "expiresAt": "2027-01-07T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-30"
+            }
+          ],
+          "entity": "Candy Cane",
+          "offer": "FREE",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
+          "progressGroup": "primary"
         },
         {
           "id": "auto-9f30eddedaa4c24e3d",
@@ -1229,6 +1336,31 @@
           "platform": "all",
           "sourceUrl": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
           "progressGroup": "primary"
+        },
+        {
+          "id": "auto-cf8fdc73dd8fc5eaea",
+          "label": "Molotovs — FREE (GTA+ only)",
+          "factKey": "gun-van:molotovs:gta-plus:all",
+          "startsAt": "2026-12-30T10:00:00.000Z",
+          "expiresAt": "2027-01-07T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-30"
+            }
+          ],
+          "entity": "Molotovs",
+          "offer": "FREE",
+          "eligibility": "gta-plus",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
+          "progressGroup": "none"
         },
         {
           "id": "auto-e3f5f6fd44a4f09615",
@@ -1312,6 +1444,31 @@
           "progressGroup": "none"
         },
         {
+          "id": "auto-09135e80cac000332a",
+          "label": "A Sign of Things to Come — Premium Race",
+          "factKey": "other:a sign of things to come:all:all",
+          "startsAt": "2026-12-30T10:00:00.000Z",
+          "expiresAt": "2027-01-07T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-30"
+            }
+          ],
+          "entity": "A Sign of Things to Come",
+          "offer": "Premium Race",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
+          "progressGroup": "none"
+        },
+        {
           "id": "auto-0d4769c2f9d249ef52",
           "label": "Kortz Center Heist — Primary targets: What Are Melons?, Breathless and Twindifference.",
           "factKey": "other:kortz center heist:all:all",
@@ -1358,6 +1515,31 @@
           "eligibility": "all",
           "platform": "all",
           "sourceUrl": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+          "progressGroup": "none"
+        },
+        {
+          "id": "auto-aabd0906ab1674bbef",
+          "label": "Stab City — Time Trial",
+          "factKey": "other:stab city:all:all",
+          "startsAt": "2026-12-30T10:00:00.000Z",
+          "expiresAt": "2027-01-07T10:00:00.000Z",
+          "originalZone": "Europe/Warsaw",
+          "precision": "date",
+          "timingConfidence": "estimated",
+          "confidence": "corroborated",
+          "sources": [
+            {
+              "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
+              "kind": "intel",
+              "scope": "weekly",
+              "publishedOn": "2026-12-30"
+            }
+          ],
+          "entity": "Stab City",
+          "offer": "Time Trial",
+          "eligibility": "all",
+          "platform": "all",
+          "sourceUrl": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
           "progressGroup": "none"
         }
       ]
@@ -1713,9 +1895,10 @@
   ],
   "sources": [
     {
+      "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
       "kind": "intel",
       "scope": "weekly",
-      "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/"
+      "publishedOn": "2026-12-30"
     },
     {
       "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
@@ -1747,6 +1930,6 @@
   "resolvedAreas": 11,
   "requiredAreas": 11,
   "completenessNote": "Weekly update 2026-12-24: 11/11 required areas confirmed or explicitly absent.",
-  "revision": "77756ec89d57e9b7a2bc601b120223a77743dff37582a637504af191dda0f625",
-  "generatedAt": "2026-12-30T13:05:00.039Z"
+  "revision": "a6c0a7821c75b39483c60584fc90647f4dc9b54f9fcec908b06b9c9d12b3b6dc",
+  "generatedAt": "2026-12-30T17:35:00.150Z"
 }

@@ -5,11 +5,11 @@
   "startsOn": "2026-12-24",
   "endsOn": "2026-12-30",
   "status": "active",
-  "verifiedAt": "2026-12-30T13:05:00.039Z",
-  "confirmedAt": "2026-12-30T13:05:00.039Z",
+  "verifiedAt": "2026-12-30T17:35:00.150Z",
+  "confirmedAt": "2026-12-30T17:35:00.150Z",
   "startsAt": "2026-12-24T10:00:00.000Z",
   "expiresAt": "2026-12-31T10:00:00.000Z",
-  "revision": "77756ec89d57e9b7a2bc601b120223a77743dff37582a637504af191dda0f625",
+  "revision": "a6c0a7821c75b39483c60584fc90647f4dc9b54f9fcec908b06b9c9d12b3b6dc",
   "platforms": [
     "PC Enhanced",
     "PS5",
@@ -107,7 +107,7 @@
           "gtaPlus": false,
           "sourceIds": [
             "ref-3",
-            "ref-4"
+            "ref-2"
           ]
         },
         {
@@ -123,7 +123,7 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-5"
+            "ref-4"
           ]
         },
         {
@@ -140,7 +140,7 @@
           "gtaPlus": false,
           "sourceIds": [
             "ref-1",
-            "ref-2"
+            "ref-5"
           ]
         },
         {
@@ -157,14 +157,14 @@
           "gtaPlus": false,
           "sourceIds": [
             "ref-1",
-            "ref-2"
+            "ref-5"
           ]
         },
         {
           "id": "auto-d095c5978ef86891ec",
           "name": "Nagasaki Shinobi",
           "status": "confirmed",
-          "offer": "Nagasaki Shinobi — Podium vehicle: spin the Lucky Wheel at the Diamond Casino & Resort for a chance to win.",
+          "offer": "Nagasaki Shinobi — Podium vehicle: chance to win at the Lucky Wheel; winning is not guaranteed",
           "requirements": "East Vinewood → Casino map icon. Enter the casino and use the Lucky Wheel in the main lobby. The podium car is a chance reward, not a guaranteed free claim. Check the wheel for your next available spin; availability can depend on your region.",
           "startsOn": "2026-12-30",
           "endsOn": "2027-01-06",
@@ -173,9 +173,25 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-6",
-            "ref-7",
-            "ref-8"
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-df93f30a49c3c5a273",
+          "name": "Übermacht SC1",
+          "status": "confirmed",
+          "offer": "Übermacht SC1 — Place top 4 in an LS Car Meet race for 3 days in a row to unlock the Übermacht SC1",
+          "requirements": "Cypress Flats → LS Car Meet map icon. Enter the Car Meet and check Prize Ride Challenge in the Interaction Menu. Join the required LS Car Meet race series and check your progress after each result. Consecutive-day requirements need separate qualifying days; collect the reward from the Prize Ride menu after completion.",
+          "startsOn": "2026-12-30",
+          "endsOn": "2027-01-06",
+          "startsAt": "2026-12-30T10:00:00.000Z",
+          "expiresAt": "2027-01-07T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
           ]
         },
         {
@@ -183,7 +199,7 @@
           "name": "Ubermacht SC1",
           "status": "confirmed",
           "offer": "Ubermacht SC1 — Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1.",
-          "requirements": "Cypress Flats → LS Car Meet map icon. Enter the Car Meet and check Prize Ride Challenge in the Interaction Menu. Join the required LS Car Meet race series and check your progress after each result. Consecutive-day requirements need separate qualifying days; collect the reward from the Prize Ride menu after completion.",
+          "requirements": "Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1.",
           "startsOn": "2026-12-30",
           "endsOn": "2027-01-06",
           "startsAt": "2026-12-30T10:00:00.000Z",
@@ -367,7 +383,7 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-5"
+            "ref-4"
           ]
         },
         {
@@ -491,6 +507,23 @@
           "gtaPlus": false,
           "sourceIds": [
             "ref-1",
+            "ref-5"
+          ]
+        },
+        {
+          "id": "auto-09135e80cac000332a",
+          "name": "A Sign of Things to Come",
+          "status": "confirmed",
+          "offer": "A Sign of Things to Come — Premium Race",
+          "requirements": "Premium Race",
+          "startsOn": "2026-12-30",
+          "endsOn": "2027-01-06",
+          "startsAt": "2026-12-30T10:00:00.000Z",
+          "expiresAt": "2027-01-07T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
             "ref-2"
           ]
         },
@@ -508,7 +541,7 @@
           "gtaPlus": false,
           "sourceIds": [
             "ref-1",
-            "ref-2"
+            "ref-5"
           ]
         },
         {
@@ -524,7 +557,24 @@
           "claim": null,
           "gtaPlus": false,
           "sourceIds": [
-            "ref-5"
+            "ref-4"
+          ]
+        },
+        {
+          "id": "auto-aabd0906ab1674bbef",
+          "name": "Stab City",
+          "status": "confirmed",
+          "offer": "Stab City — Time Trial",
+          "requirements": "Time Trial",
+          "startsOn": "2026-12-30",
+          "endsOn": "2027-01-06",
+          "startsAt": "2026-12-30T10:00:00.000Z",
+          "expiresAt": "2027-01-07T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
           ]
         }
       ]
@@ -605,6 +655,23 @@
           "name": "Stun Gun",
           "status": "confirmed",
           "offer": "Stun Gun — FREE (GTA+ only)",
+          "requirements": "Active GTA+ membership required. FREE",
+          "startsOn": "2026-12-30",
+          "endsOn": "2027-01-06",
+          "startsAt": "2026-12-30T10:00:00.000Z",
+          "expiresAt": "2027-01-07T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": true,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-cf8fdc73dd8fc5eaea",
+          "name": "Molotovs",
+          "status": "confirmed",
+          "offer": "Molotovs — FREE (GTA+ only)",
           "requirements": "Active GTA+ membership required. FREE",
           "startsOn": "2026-12-30",
           "endsOn": "2027-01-06",
@@ -881,6 +948,23 @@
           ]
         },
         {
+          "id": "auto-25ccda783bc3c89d53",
+          "name": "Snowball Launcher",
+          "status": "confirmed",
+          "offer": "Snowball Launcher — FREE",
+          "requirements": "FREE",
+          "startsOn": "2026-12-30",
+          "endsOn": "2027-01-06",
+          "startsAt": "2026-12-30T10:00:00.000Z",
+          "expiresAt": "2027-01-07T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
           "id": "auto-5eab6888aa2fb6395f",
           "name": "Railgun",
           "status": "confirmed",
@@ -920,6 +1004,40 @@
           "status": "confirmed",
           "offer": "Stun Gun — 10% off at the Gun Van",
           "requirements": "10% off at the Gun Van",
+          "startsOn": "2026-12-30",
+          "endsOn": "2027-01-06",
+          "startsAt": "2026-12-30T10:00:00.000Z",
+          "expiresAt": "2027-01-07T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-8696d77619f969d318",
+          "name": "Molotovs",
+          "status": "confirmed",
+          "offer": "Molotovs — 10% off at the Gun Van",
+          "requirements": "10% off at the Gun Van",
+          "startsOn": "2026-12-30",
+          "endsOn": "2027-01-06",
+          "startsAt": "2026-12-30T10:00:00.000Z",
+          "expiresAt": "2027-01-07T10:00:00.000Z",
+          "claim": null,
+          "gtaPlus": false,
+          "sourceIds": [
+            "ref-1",
+            "ref-2"
+          ]
+        },
+        {
+          "id": "auto-9b4b1daa4792192d85",
+          "name": "Candy Cane",
+          "status": "confirmed",
+          "offer": "Candy Cane — FREE",
+          "requirements": "FREE",
           "startsOn": "2026-12-30",
           "endsOn": "2027-01-06",
           "startsAt": "2026-12-30T10:00:00.000Z",
@@ -990,55 +1108,55 @@
       "id": "ref-1",
       "title": "RockstarINTEL",
       "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
-      "verifiedAt": "2026-12-30T13:05:00.039Z"
+      "verifiedAt": "2026-12-30T17:35:00.150Z"
     },
     {
       "id": "ref-2",
-      "title": "GTA Boss",
-      "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
-      "verifiedAt": "2026-12-30T13:05:00.039Z"
+      "title": "Hold To Reset",
+      "url": "https://holdtoreset.com/gta-online-weekly-reset/",
+      "verifiedAt": "2026-12-30T17:35:00.150Z"
     },
     {
       "id": "ref-3",
       "title": "RockstarINTEL",
       "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
-      "verifiedAt": "2026-12-30T13:05:00.039Z"
+      "verifiedAt": "2026-12-30T17:35:00.150Z"
     },
     {
       "id": "ref-4",
-      "title": "Hold To Reset",
-      "url": "https://holdtoreset.com/gta-online-weekly-reset/",
-      "verifiedAt": "2026-12-30T13:05:00.039Z"
+      "title": "Rockstar Games Newswire",
+      "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+      "verifiedAt": "2026-12-30T17:35:00.150Z"
     },
     {
       "id": "ref-5",
-      "title": "Rockstar Games Newswire",
-      "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
-      "verifiedAt": "2026-12-30T13:05:00.039Z"
+      "title": "GTA Boss",
+      "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
+      "verifiedAt": "2026-12-30T17:35:00.150Z"
     },
     {
       "id": "ref-6",
       "title": "GTA Online game settings (PS5) via RDO.GG",
       "url": "https://api.rdo.gg/tunables/gta/ps5/CE0B6C483B69E9BE117C733CF6FF04C84821C021.json",
-      "verifiedAt": "2026-12-30T13:05:00.039Z"
+      "verifiedAt": "2026-12-30T17:35:00.150Z"
     },
     {
       "id": "ref-7",
       "title": "GTA Online game settings (Xbox Series X|S) via RDO.GG",
       "url": "https://api.rdo.gg/tunables/gta/xboxsx/14281121BCDE7D08967EA79B1583041E1E4151DA.json",
-      "verifiedAt": "2026-12-30T13:05:00.039Z"
+      "verifiedAt": "2026-12-30T17:35:00.150Z"
     },
     {
       "id": "ref-8",
       "title": "GTA Online game settings (PC Enhanced) via RDO.GG",
       "url": "https://api.rdo.gg/tunables/gta/pcrosalt/A392DB45A7BC1A892F6D3EA81194C7F28BC4A4EB.json",
-      "verifiedAt": "2026-12-30T13:05:00.039Z"
+      "verifiedAt": "2026-12-30T17:35:00.150Z"
     },
     {
       "id": "ref-9",
       "title": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
-      "verifiedAt": "2026-12-30T13:05:00.039Z"
+      "verifiedAt": "2026-12-30T17:35:00.150Z"
     }
   ]
 }
