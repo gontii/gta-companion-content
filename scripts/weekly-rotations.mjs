@@ -46,10 +46,47 @@ export function extractDatedBonuses(doc, fallbackEvidence = '') {
   return rows;
 }
 
+// GTA Boss uses a dated weekly page with separate columns for amounts,
+// items and reward units. Only accept complete rows in the weekly tables.
+function extractGtaBossRows(doc) {
+  const { periodEvidence: dateEvidence, period: { startId: startsOn, endId: endsOn } } = doc;
+  const facts = [];
+  const add = (section, entity, offer, evidence, eligibility = 'all') =>
+    facts.push({ section, entity, offer, evidence, eligibility, platform: 'all', startsOn, endsOn, dateEvidence });
+  const bonuses = doc.html.match(/<section\b[^>]*id="bonuses"[^>]*>([\s\S]*?)<\/section>/i)?.[1] || '';
+  for (const [, row] of bonuses.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)) {
+    if (!row.includes('data-testid="multiplier-seal"')) continue;
+    const evidence = stripTags(row);
+    const bonus = /^([1-9]\d?X) (.+?) (GTA\$(?: & RP)?|RP)$/.exec(evidence);
+    if (bonus) add('bonuses', bonus[2], `${bonus[1]} ${bonus[3]}`, evidence);
+  }
+  for (const [, row] of doc.html.matchAll(/<div\b[^>]*data-testid="weekly-discount-row"[^>]*>([\s\S]*?)<\/li>/gi)) {
+    const evidence = stripTags(row);
+    const model = stripTags(row.match(/<a\b[^>]*data-testid="weekly-discount-link"[^>]*>([\s\S]*?)<\/a>/i)?.[1] || '');
+    const price = /[−-]([1-9]\d?)% \$[\d,]+ \$[\d,]+$/.exec(evidence);
+    const name = evidence.split(` ${model} `)[0];
+    if (model && price && evidence.startsWith(`${name} ${model} ${model} `) && evidence.includes(`· ${name} `))
+      add('discounts', `${name} ${model}`, `${price[1]}% off`, evidence);
+  }
+  for (const [, row] of doc.html.matchAll(/<a\b[^>]*data-testid="weekly-gun-van-row"[^>]*>([\s\S]*?)<\/a>/gi)) {
+    const evidence = stripTags(row);
+    const price = /^([A-Za-z][A-Za-z0-9’' -]+?) (FREE|[−-]([1-9]\d?)% \$[\d,]+ \$[\d,]+)(?: GTA\+ (FREE|[−-]([1-9]\d?)% · \$[\d,]+))?$/.exec(evidence);
+    if (!price || price[1] === 'El Strickler') continue;
+    const [, entity, regular, rate, member, memberRate] = price;
+    const offer = percent => percent ? `${percent}% off at the Gun Van` : 'FREE';
+    if (row.includes('data-testid="gta-plus-chip"') !== Boolean(member)) continue;
+    add('gun-van', entity, offer(rate), `${entity} ${regular}`);
+    if (member)
+      add('gun-van', entity, offer(memberRate), evidence, 'gta-plus');
+  }
+  return validateFacts({ facts }, doc);
+}
+
 // Narrow, cost-free extraction from explicit rotation sections. Unknown formats
 // supply no facts; headings, dates and acquisition conditions remain evidence.
 export function extractWeeklyRotations(doc) {
   if (!['intel', 'gtabase', 'igta', 'gtaboss', 'reddit'].includes(doc.source.kind) || !doc.period) return { facts: [], rejected: [] };
+  if (doc.source.kind === 'gtaboss' && doc.periodEvidence) return extractGtaBossRows(doc);
   const text = stripTags(doc.html);
   const dates = doc.periodEvidence || (doc.text.includes(doc.period.quote) && doc.period.quote) || doc.text.match(/(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:st|nd|rd|th)?\s*(?:[-–—]|to|through)\s*(?:(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+)?\d{1,2}(?:st|nd|rd|th)?(?:,?\s+20\d{2})?/i)?.[0];
   if (!dates) return { facts: [], rejected: [] };

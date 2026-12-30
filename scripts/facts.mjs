@@ -58,6 +58,16 @@ export function articleDocument(source, now = new Date()) {
     extractDateRange(headline, { publishedWeekId: publishedOn, now });
   let period = datedHeadline || extractDateRange(html, { publishedWeekId: publishedOn, now });
   let periodEvidence;
+  // The GTA Boss headline may name Thursday even for a Wednesday reset.
+  // Read both explicit years from the weekly range, never a teaser or FAQ.
+  if (source.kind === 'gtaboss' && html.includes('data-testid="weekly-week-range"')) {
+    const range = html.match(/<span\b[^>]*data-testid="weekly-week-range"[^>]*>([^<]+)<\/span>/i)?.[1];
+    periodEvidence = stripTags(range || '');
+    period = extractDateRange(periodEvidence.replace(/, 20\d\d to /, ' to '), { publishedWeekId: publishedOn, now });
+    const fullDate = day => new Date(day).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' });
+    if (!period || periodEvidence !== `Week of ${fullDate(period.startId)} to ${fullDate(period.endId)}` ||
+        !publishedOn || publishedOn < period.startId || publishedOn > period.endId) period = null;
+  }
   // iGTA dates the named weekly edition, not its Wednesday publication. A
   // Thursday weekly title defines the seven-day window; retain the exact title
   // as evidence and never synthesize a quote claiming an explicit end date.

@@ -126,5 +126,95 @@
       }
     ],
     "confidence": "official"
+  },
+  {
+    "section": "free-vehicles",
+    "entity": "Holiday login gifts",
+    "offer": "Log in to receive 20 Firework Rockets, full snacks, armor and ammo, the Brown Festive Reindeer Hat, Silver Reindeer Pendant, Champagne Pop Fitted Jacket and Pants.",
+    "startsOn": "2026-12-30",
+    "endsOn": "2027-01-06",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "intel",
+        "scope": "weekly",
+        "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/"
+      },
+      {
+        "kind": "gtaboss",
+        "scope": "weekly",
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "free-vehicles",
+    "entity": "White Festive Reindeer Hat",
+    "offer": "Rockstar Mailing List subscribers only. Log in to receive the hat within 72 hours.",
+    "startsOn": "2026-12-30",
+    "endsOn": "2027-01-06",
+    "windowPolicy": "independent",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "intel",
+        "scope": "weekly",
+        "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/"
+      },
+      {
+        "kind": "gtaboss",
+        "scope": "weekly",
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "Kortz Center Heist",
+    "offer": "Primary targets: What Are Melons?, Breathless and Twindifference.",
+    "startsOn": "2026-12-30",
+    "endsOn": "2027-01-06",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "intel",
+        "scope": "weekly",
+        "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/"
+      },
+      {
+        "kind": "gtaboss",
+        "scope": "weekly",
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates"
+      }
+    ],
+    "confidence": "corroborated"
+  },
+  {
+    "section": "other",
+    "entity": "Salvage Yard Robberies",
+    "offer": "The Gangbanger Robbery: Pfister Comet Safari (claimable). The Cargo Ship Robbery: Annis ZR350. The McTony Robbery: Pegassi Zorrusso.",
+    "startsOn": "2026-12-30",
+    "endsOn": "2027-01-06",
+    "eligibility": "all",
+    "platform": "all",
+    "sources": [
+      {
+        "kind": "intel",
+        "scope": "weekly",
+        "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/"
+      },
+      {
+        "kind": "gtaboss",
+        "scope": "weekly",
+        "url": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates"
+      }
+    ],
+    "confidence": "corroborated"
   }
 ]

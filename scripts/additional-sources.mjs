@@ -34,7 +34,13 @@ export async function resolveIgtaSource(fetchImpl = safeFetch) {
 }
 export async function resolveGtaBossSource(fetchImpl = safeFetch) {
   const sourceUrl = 'https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates';
-  return { sourceUrl, html: await read(sourceUrl, fetchImpl) };
+  // Keep the full vehicle name and membership label visible to the same
+  // evidence checks as the surrounding prices. Both are image alt text.
+  const html = (await read(sourceUrl, fetchImpl)).replace(/<img\b[^>]*>/gi, image => {
+    const alt = image.match(/\salt="([^"<>]+)"/i)?.[1];
+    return alt && (alt === 'GTA+' || /\/vehicles\//.test(image)) ? ` ${alt} ` : image;
+  });
+  return { sourceUrl, html };
 }
 export async function resolveHoldToResetSource(fetchImpl = safeFetch) {
   const sourceUrl = 'https://holdtoreset.com/gta-online-weekly-reset/';
