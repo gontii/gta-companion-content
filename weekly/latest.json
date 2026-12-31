@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "weekId": "2026-12-24",
-  "range": "2026-12-24 – 2026-12-30",
+  "weekId": "2026-12-31",
+  "range": "2026-12-31 – 2027-01-06",
   "headline": "This week in GTA Online",
-  "startsAt": "2026-12-24T10:00:00.000Z",
-  "expiresAt": "2026-12-31T10:00:00.000Z",
+  "startsAt": "2026-12-31T10:00:00.000Z",
+  "expiresAt": "2027-01-07T10:00:00.000Z",
   "originalZone": "Europe/Warsaw",
   "precision": "date",
   "timingConfidence": "estimated",
@@ -570,7 +570,7 @@
           "offer": "Prize Ride: Place in the top 4 in a race in the LS Car Meet Series on 3 consecutive days to claim the Ubermacht SC1.",
           "eligibility": "all",
           "platform": "all",
-          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2652#sources",
+          "sourceUrl": "https://gtacompanion.net/gta-online/weekly-update/2653#sources",
           "progressGroup": "extra"
         }
       ]
@@ -1901,21 +1901,14 @@
       "publishedOn": "2026-12-30"
     },
     {
-      "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
       "kind": "intel",
       "scope": "weekly",
-      "publishedOn": "2026-12-23"
+      "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/"
     },
     {
       "kind": "rockstar",
       "scope": "weekly",
       "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
-    },
-    {
-      "url": "https://www.gtabase.com/grand-theft-auto-v/news-updates/gta-online-weekly-update-december-17-january-6-christmas-event-bonuses-discounts",
-      "kind": "gtabase",
-      "scope": "weekly",
-      "publishedOn": "2026-12-16"
     },
     {
       "kind": "rockstar",
@@ -1924,12 +1917,12 @@
     }
   ],
   "sourceUrl": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
-  "nextBoundaryAt": "2026-12-31T10:00:00.000Z",
+  "nextBoundaryAt": "2027-01-06T23:00:00.000Z",
   "completeness": "complete",
   "missingAreas": [],
   "resolvedAreas": 11,
   "requiredAreas": 11,
-  "completenessNote": "Weekly update 2026-12-24: 11/11 required areas confirmed or explicitly absent.",
-  "revision": "a6c0a7821c75b39483c60584fc90647f4dc9b54f9fcec908b06b9c9d12b3b6dc",
-  "generatedAt": "2026-12-30T17:35:00.150Z"
+  "completenessNote": "Weekly update 2026-12-31: 11/11 required areas confirmed or explicitly absent.",
+  "revision": "5461e85ff85a2bc836035de0a18fed3aeed047f88e2b9c171db233002f52938e",
+  "generatedAt": "2026-12-31T10:00:00.051Z"
 }
